@@ -3857,7 +3857,7 @@ const CKI_PART1_DATA = [
       "Từ 10/3/1975 đến 2/5/1975.",
       "Từ 04/3/1975 đến 2/5/1975.",
     ],
-    answer: 0,
+    answer: 3,
     explanation: "",
   },
   {
@@ -4021,7 +4021,7 @@ const CKI_PART1_DATA = [
       "Sự lãnh đạo đúng đắn của Đảng là nhân tố quan trọng hàng đầu quyết định mọi thắng lợi của cách mạng.",
       "Bao gồm tất cả các đáp án.",
     ],
-    answer: 0,
+    answer: 3,
     explanation: "",
   },
   {
@@ -4499,7 +4499,7 @@ const CKI_PART1_DATA = [
       "Đảng phải tăng cường công tác lãnh đạo của mình về tự phê bình và phê bình.",
       "Đảng phải nhạy bén với quá trình hội nhập kinh tế quốc tế.",
     ],
-    answer: 2,
+    answer: 0,
     explanation: "",
   },
   {
@@ -4617,7 +4617,7 @@ const CKI_PART1_DATA = [
       "Xây dựng nền dân chủ xã hội chủ nghĩa.",
       "Phân định rõ và thực hiện đúng cơ chế: Đảng lãnh đạo, Nhà nước quản lý, nhân dân làm chủ.",
     ],
-    answer: 2,
+    answer: 3,
     explanation: "",
   },
   {
@@ -5252,7 +5252,7 @@ const CKI_PART1_DATA = [
       "Lực lượng cách mạng là toàn bộ quần chúng nhân dân",
       "Tất cả đáp án đều đúng",
     ],
-    answer: 1,
+    answer: 3,
     explanation: "",
   },
   {
@@ -5321,7 +5321,7 @@ const CKI_PART1_DATA = [
       "Đảng Cộng sản trở thành Đảng cầm quyền lãnh đạo cách mạng trong cả nước",
       "Nhân dân đoàn kết, tin tưởng vào sự lãnh đạo của Đảng, của Chủ tịch Hồ Chí Minh",
     ],
-    answer: 2,
+    answer: 0,
     explanation: "",
   },
   {
@@ -5684,7 +5684,7 @@ const CKI_PART1_DATA = [
     part: "cki",
     chapter: "Bài tập trắc nghiệm Chương 2-I (CKI)",
     question:
-      "65. Nội dung nào sau đây không phải là ngyên nhân chủ quan làm nên thắng lợi của cuộc kháng chiến chống thực dân Pháp (1945 1954)?",
+      "65. Nội dung nào sau đây không phải là nguyên nhân chủ quan làm nên thắng lợi của cuộc kháng chiến chống thực dân Pháp (1945 1954)?",
     options: [
       "Xây dựng được căn cứ hậu phương rộng lớn, vững chắc về mọi mặt",
       "Nhân dân ba nước Đông Dương đoàn kết chiến đấu",
