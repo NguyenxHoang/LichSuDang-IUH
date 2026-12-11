@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn Tập & Thi Thử Trắc Nghiệm</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="shortcut icon" type="image/png" href="favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="favicon.png" alt="Logo" class="brand-logo" />
+        <h1>Ôn Tập & Thi Thử Trắc Nghiệm</h1>
+      </div>
+      <button id="btn-home" class="btn btn-outline hidden">← Về màn hình chọn đề</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- MÀN HÌNH 1: CẤU HÌNH BÀI ÔN / THI THỬ -->
+    <section id="setup-screen" class="card setup-card">
+      <h2>Thiết lập bài luyện tập</h2>
+
+      <!-- Bước 1: Chọn học phần -->
+      <div class="form-group">
+        <label class="section-label">1. Chọn phạm vi học phần</label>
+        <div class="part-tabs" id="part-tabs">
+          <button type="button" class="part-tab active" data-part="all">Tất cả (<span id="count-all">0</span> câu)</button>
+          <button type="button" class="part-tab" data-part="gki">Giữa kỳ - GKI (<span id="count-gki">0</span> câu)</button>
+          <button type="button" class="part-tab" data-part="cki">Cuối kỳ - CKI (<span id="count-cki">0</span> câu)</button>
+        </div>
+      </div>
+
+      <!-- Bước 2: Chọn file ôn tập -->
+      <div class="form-group">
+        <div class="label-row">
+          <label class="section-label">2. Chọn file tài liệu ôn tập</label>
+          <div class="file-actions">
+            <button type="button" id="btn-select-all-files" class="btn-link">Chọn tất cả</button>
+            <span>•</span>
+            <button type="button" id="btn-clear-files" class="btn-link">Bỏ chọn hết</button>
+          </div>
+        </div>
+        <div id="file-list" class="file-list"></div>
+        <div class="selected-summary">
+          Đã chọn: <strong id="selected-files-count">0</strong> file — Tổng nguồn câu hỏi: <strong id="available-questions-count">0</strong> câu
+        </div>
+      </div>
+
+      <!-- Bước 3: Chọn chế độ làm bài -->
+      <div class="form-group">
+        <label class="section-label">3. Chọn chế độ làm bài</label>
+        <div class="mode-grid">
+          <label class="mode-card active" id="mode-card-practice">
+            <input type="radio" name="quiz-mode" value="practice" checked />
+            <div class="mode-title">📖 Chế độ Ôn tập</div>
+          </label>
+
+          <label class="mode-card" id="mode-card-exam">
+            <input type="radio" name="quiz-mode" value="exam" />
+            <div class="mode-title">⏱️ Chế độ Thi thử</div>
+          </label>
+        </div>
+      </div>
+
+      <!-- Tùy chọn riêng cho Thi thử -->
+      <div id="exam-options" class="exam-options hidden">
+        <div class="form-group">
+          <label for="exam-question-count" class="section-label">
+            Số lượng câu hỏi thi thử (tối thiểu 20 câu)
+          </label>
+          <div class="quick-counts" id="quick-counts">
+            <button type="button" class="quick-btn active" data-count="20">20 câu</button>
+            <button type="button" class="quick-btn" data-count="30">30 câu</button>
+            <button type="button" class="quick-btn" data-count="40">40 câu</button>
+            <button type="button" class="quick-btn" data-count="50">50 câu</button>
+            <button type="button" class="quick-btn" data-count="60">60 câu</button>
+          </div>
+          <div class="custom-count-row">
+            <span>Hoặc nhập số câu tùy ý:</span>
+            <input type="number" id="exam-question-count" min="20" value="20" step="1" />
+            <span>câu (Thời gian: <strong id="estimated-time">15</strong> phút)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tùy chọn trộn câu / trộn đáp án -->
+      <div class="form-group checkbox-options">
+        <label class="checkbox-inline">
+          <input type="checkbox" id="opt-shuffle-questions" checked />
+          <span>Trộn ngẫu nhiên thứ tự câu hỏi</span>
+        </label>
+        <label class="checkbox-inline">
+          <input type="checkbox" id="opt-shuffle-options" checked />
+          <span>Trộn ngẫu nhiên vị trí đáp án A, B, C, D</span>
+        </label>
+      </div>
+
+      <div id="setup-error" class="error-banner hidden"></div>
+
+      <button type="button" id="btn-start" class="btn btn-primary btn-lg">Bắt đầu làm bài</button>
+    </section>
+
+    <!-- MÀN HÌNH 2: LÀM BÀI -->
+    <section id="quiz-screen" class="quiz-layout hidden">
+      <div class="quiz-main card">
+        <div class="quiz-topbar">
+          <div class="quiz-meta">
+            <span id="badge-mode" class="badge">Ôn tập</span>
+            <span id="question-progress" class="progress-text">Câu 1 / 20</span>
+          </div>
+          <div id="timer-box" class="timer-box">00:00</div>
+        </div>
+
+        <div class="progress-bar-wrap">
+          <div id="progress-bar" class="progress-bar"></div>
+        </div>
+
+        <div id="question-source" class="question-source">Nguồn file</div>
+        <h3 id="question-text" class="question-text">Nội dung câu hỏi</h3>
+
+        <div id="options-container" class="options-container"></div>
+
+        <div id="explanation-box" class="explanation-box hidden"></div>
+
+        <div class="quiz-nav">
+          <button type="button" id="btn-prev" class="btn btn-outline">← Câu trước</button>
+          <button type="button" id="btn-next" class="btn btn-primary">Câu tiếp theo →</button>
+          <button type="button" id="btn-submit" class="btn btn-danger">Nộp bài & Xem điểm</button>
+        </div>
+      </div>
+
+      <!-- Bảng danh sách câu hỏi -->
+      <aside class="quiz-sidebar card">
+        <div class="sidebar-header">
+          <h4>Danh sách câu hỏi</h4>
+          <span id="answered-stat">Đã làm: 0/0</span>
+        </div>
+        <div class="legend">
+          <span><i class="dot dot-current"></i> Đang xem</span>
+          <span><i class="dot dot-answered"></i> Đã chọn</span>
+          <span class="practice-only"><i class="dot dot-correct"></i> Đúng</span>
+          <span class="practice-only"><i class="dot dot-wrong"></i> Sai</span>
+        </div>
+        <div id="question-palette" class="question-palette"></div>
+      </aside>
+    </section>
+
+    <!-- MÀN HÌNH 3: KẾT QUẢ -->
+    <section id="result-screen" class="card result-card hidden">
+      <h2>Kết quả bài làm</h2>
+      <div class="score-grid">
+        <div class="score-box primary">
+          <div class="score-label">Điểm số (Thang 10)</div>
+          <div id="result-score" class="score-value">0.00</div>
+        </div>
+        <div class="score-box">
+          <div class="score-label">Số câu đúng</div>
+          <div id="result-correct" class="score-value">0 / 0</div>
+        </div>
+        <div class="score-box">
+          <div class="score-label">Thời gian hoàn thành</div>
+          <div id="result-time" class="score-value">00:00</div>
+        </div>
+      </div>
+
+      <div class="result-actions">
+        <button type="button" id="btn-retry-wrong" class="btn btn-warning hidden">Ôn lại các câu làm sai</button>
+        <button type="button" id="btn-retry-same" class="btn btn-primary">Làm lại đề mới cùng cấu hình</button>
+        <button type="button" id="btn-back-setup" class="btn btn-outline">Chọn file / cấu hình khác</button>
+      </div>
+
+      <hr class="divider" />
+
+      <div class="review-header">
+        <h3>Chi tiết bài làm</h3>
+        <div class="review-filters">
+          <button type="button" class="filter-btn active" data-filter="all">Tất cả</button>
+          <button type="button" class="filter-btn" data-filter="wrong">Chỉ câu sai / chưa làm</button>
+          <button type="button" class="filter-btn" data-filter="correct">Chỉ câu đúng</button>
+        </div>
+      </div>
+      <div id="review-list" class="review-list"></div>
+    </section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
