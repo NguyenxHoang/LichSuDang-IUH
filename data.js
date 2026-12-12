@@ -7661,7 +7661,7 @@ const CKI_PART2_DATA = [
       "Sản xuất đủ tiêu dùng và tiến lên chủ nghĩa xã hội không kinh qua chủ nghĩa tư bản",
       "Thực hiện 3 chương trình kinh tế lớn: Lương thực-thực phẩm, hàng tiêu dùng và hàng xuất khẩu",
     ],
-    answer: 2,
+    answer: 3,
     explanation: "",
   },
   {
@@ -7751,7 +7751,7 @@ const CKI_PART2_DATA = [
       "Dịch vụ",
       "Công nghiệp và dịch vụ",
     ],
-    answer: 3,
+    answer: 1,
     explanation: "",
   },
 ];
