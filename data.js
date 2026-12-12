@@ -12,7 +12,7 @@ const GKI_DATA = [
       "Bao gồm tất cả các phương án trên.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Ba phương án lần lượt nêu các giá trị giáo dục lòng yêu nước, nhận thức chính trị và đạo đức, nên chức năng của môn học bao gồm cả ba.",
   },
   {
     id: "gki_ss_02",
@@ -27,7 +27,7 @@ const GKI_DATA = [
       "Hệ thống tổ chức của Đảng.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Môn học tập trung vào sự kiện, cương lĩnh, đường lối, tổ chức và hoạt động lãnh đạo của Đảng; nghệ thuật quân sự thuộc lĩnh vực nghiên cứu khác.",
   },
   {
     id: "gki_ss_03",
@@ -42,7 +42,7 @@ const GKI_DATA = [
       "Bao gồm tất cả các phương án.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Lịch sử Đảng nghiên cứu cả sự kiện, đường lối và quá trình Đảng lãnh đạo, tổ chức thực tiễn cách mạng, nên các nội dung đều thuộc đối tượng nghiên cứu.",
   },
   {
     id: "gki_ss_04",
@@ -56,7 +56,7 @@ const GKI_DATA = [
       "Bao gồm tất cả các phương án.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Nhiệm vụ của khoa học Lịch sử Đảng vừa tái hiện tiến trình lãnh đạo, vừa hệ thống hóa đường lối và tổng kết lịch sử, tổ chức của Đảng.",
   },
   {
     id: "gki_ss_05",
@@ -71,7 +71,7 @@ const GKI_DATA = [
       "Tổng kết thực tiễn lịch sử.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Phương pháp lịch sử tái hiện sự kiện theo tiến trình, còn phương pháp logic khái quát bản chất và quy luật; hai phương pháp bổ sung cho nhau.",
   },
   {
     id: "gki_ss_06",
@@ -86,7 +86,7 @@ const GKI_DATA = [
       "Cách mạng Việt Nam lâm vào tình trạng khủng hoảng sâu sắc về đường lối và giai cấp lãnh đạo.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Câu hỏi hỏi về bối cảnh thế giới; khủng hoảng đường lối và giai cấp lãnh đạo là tình hình bên trong cách mạng Việt Nam.",
   },
   {
     id: "gki_ss_07",
@@ -101,7 +101,7 @@ const GKI_DATA = [
       "Tư bản chủ nghĩa.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Trước khi Pháp xâm lược năm 1858, Việt Nam là một quốc gia phong kiến độc lập, chưa trở thành thuộc địa.",
   },
   {
     id: "gki_ss_08",
@@ -116,7 +116,7 @@ const GKI_DATA = [
       "Bao gồm tất cả các phương án.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Chính quyền Pháp vừa khai thác tài nguyên, vừa tìm thị trường tiêu thụ và bóc lột lao động, thuế khóa để phục vụ chính quốc.",
   },
   {
     id: "gki_ss_09",
@@ -126,7 +126,7 @@ const GKI_DATA = [
       "Câu 9. Thực dân Pháp nổ súng xâm lược Việt Nam lần thứ nhất tại địa điểm nào?",
     options: ["Hà Nội.", "Thừa Thiên - Huế.", "Đà Nẵng.", "Sài Gòn."],
     answer: 2,
-    explanation: "",
+    explanation: "Liên quân Pháp - Tây Ban Nha nổ súng mở đầu cuộc xâm lược tại Đà Nẵng ngày 1/9/1858.",
   },
   {
     id: "gki_ss_10",
@@ -141,7 +141,7 @@ const GKI_DATA = [
       "Ruộng đất.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Dù có nhiều yêu cầu dân sinh, dưới ách thuộc địa, nhiệm vụ cấp bách nhất là giành lại quyền độc lập cho dân tộc.",
   },
   {
     id: "gki_ss_11",
@@ -156,7 +156,7 @@ const GKI_DATA = [
       "Thực hiện khẩu hiệu: tự do, bình đẳng, bác ái.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Khai thác thuộc địa là chính sách kinh tế; chia nước ta thành các kỳ là thủ đoạn chính trị, còn duy trì hủ tục thuộc lĩnh vực văn hóa - xã hội.",
   },
   {
     id: "gki_ss_12",
@@ -171,7 +171,7 @@ const GKI_DATA = [
       "Tất cả các phương án đều sai.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Chia cắt lãnh thổ và áp dụng chế độ cai trị khác nhau nhằm khoét sâu chia rẽ, phá khối đoàn kết dân tộc để dễ thống trị.",
   },
   {
     id: "gki_ss_13",
@@ -181,7 +181,7 @@ const GKI_DATA = [
       'Câu 13. “Nhà tù nhiều hơn trường học" là chính sách cai trị của thực dân Pháp đối với nhân dân ta trên lĩnh vực nào?',
     options: ["Kinh tế.", "Chính trị.", "Văn hoá - xã hội.", "Quân sự."],
     answer: 2,
-    explanation: "",
+    explanation: "Ưu tiên nhà tù hơn trường học thể hiện chính sách đàn áp và ngu dân, thuộc lĩnh vực văn hóa - xã hội.",
   },
   {
     id: "gki_ss_14",
@@ -196,7 +196,7 @@ const GKI_DATA = [
       "Bao gồm tất cả các phương án.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Nông dân vừa bị địa chủ bóc lột, vừa chịu sự áp bức của thực dân Pháp, nên có thêm mâu thuẫn dân tộc với kẻ xâm lược.",
   },
   {
     id: "gki_ss_15",
@@ -211,7 +211,7 @@ const GKI_DATA = [
       "Toàn thể dân tộc Việt Nam với thực dân Pháp và phong kiến phản động.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Mâu thuẫn dân tộc giữa nhân dân Việt Nam với thực dân Pháp và lực lượng phong kiến phản động ngày càng gay gắt, chi phối xã hội thuộc địa.",
   },
   {
     id: "gki_ss_16",
@@ -226,7 +226,7 @@ const GKI_DATA = [
       "Chống đế quốc, giải phóng dân tộc là nhiệm vụ hàng đầu.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Sự xuất hiện của công nhân, tư sản dân tộc và tiểu tư sản cho thấy cơ cấu giai cấp Việt Nam biến đổi dưới tác động khai thác thuộc địa.",
   },
   {
     id: "gki_ss_17",
@@ -240,7 +240,7 @@ const GKI_DATA = [
       "Ra đời trước tầng lớp tiểu tư sản, vừa lớn lên đã sớm tiếp thu ánh sáng của chủ nghĩa Mác - Lênin.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Giai cấp công nhân hình thành trong quá trình khai thác thuộc địa, sớm hơn tư sản dân tộc và nhanh chóng tiếp thu chủ nghĩa Mác - Lênin.",
   },
   {
     id: "gki_ss_18",
@@ -255,7 +255,7 @@ const GKI_DATA = [
       "Giai cấp công nhân.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Tầng lớp tiểu tư sản, nhất là trí thức và học sinh, có tinh thần yêu nước, nhạy bén với tư tưởng và biến động chính trị.",
   },
   {
     id: "gki_ss_19",
@@ -264,7 +264,7 @@ const GKI_DATA = [
     question: "Câu 19. Phong trào Cần Vương diễn ra thời gian nào?",
     options: ["1885-1896.", "1884-1913.", "1884-1896.", "1885-1913."],
     answer: 0,
-    explanation: "",
+    explanation: "Phong trào Cần Vương bắt đầu năm 1885 sau chiếu Cần Vương và kết thúc năm 1896 khi khởi nghĩa Hương Khê thất bại.",
   },
   {
     id: "gki_ss_20",
@@ -279,7 +279,7 @@ const GKI_DATA = [
       "Cách mạng Cu Ba (1959).",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Cách mạng Tháng Mười năm 1917 mở ra nhà nước xã hội chủ nghĩa đầu tiên và cổ vũ mạnh mẽ phong trào giải phóng dân tộc thuộc địa.",
   },
   {
     id: "gki_ss_21",
@@ -293,7 +293,7 @@ const GKI_DATA = [
       "Tất cả các phương án đều sai.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Cần Vương dựa trên lời kêu gọi phò vua cứu nước và mục tiêu khôi phục chế độ quân chủ, nên thuộc khuynh hướng phong kiến.",
   },
   {
     id: "gki_ss_22",
@@ -307,7 +307,7 @@ const GKI_DATA = [
       "Phan Châu Trinh.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Vua Hàm Nghi ban chiếu Cần Vương; Tôn Thất Thuyết là người khởi xướng phong trào và tổ chức phò vua chống Pháp.",
   },
   {
     id: "gki_ss_23",
@@ -322,7 +322,7 @@ const GKI_DATA = [
       "Nguyễn Thái Học.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Hoàng Hoa Thám, còn gọi là Đề Thám, là thủ lĩnh tiêu biểu của cuộc khởi nghĩa nông dân Yên Thế.",
   },
   {
     id: "gki_ss_24",
@@ -332,7 +332,7 @@ const GKI_DATA = [
       "Câu 24. Phong trào khởi nghĩa Yên Thế thuộc khuynh hướng cứu nước nào?",
     options: ["Cải lương.", "Phong kiến.", "Dân chủ tư sản.", "Vô sản."],
     answer: 1,
-    explanation: "",
+    explanation: "Theo cách phân loại của bộ đề, Yên Thế được xếp vào phong trào yêu nước cuối thế kỷ XIX; đây là cuộc khởi nghĩa nông dân chống Pháp do Hoàng Hoa Thám lãnh đạo.",
   },
   {
     id: "gki_ss_25",
@@ -342,7 +342,7 @@ const GKI_DATA = [
       "Câu 25. Phong trào yêu nước do Phan Bội Châu khởi xướng và lãnh đao thuộc khuynh hướng cứu nước nào?",
     options: ["Cải lương.", "Phong kiến.", "Dân chủ tư sản.", "Vô sản."],
     answer: 2,
-    explanation: "",
+    explanation: "Phan Bội Châu chủ trương canh tân và giành độc lập theo khuynh hướng dân chủ tư sản, tiêu biểu là phong trào Đông Du.",
   },
   {
     id: "gki_ss_26",
@@ -357,7 +357,7 @@ const GKI_DATA = [
       "Đông Dương Cộng sản Đáng.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "“Không thành công cũng thành nhân” là khẩu hiệu gắn với Việt Nam Quốc dân Đảng và tinh thần khởi nghĩa chống thực dân Pháp.",
   },
   {
     id: "gki_ss_27",
@@ -372,7 +372,7 @@ const GKI_DATA = [
       "Dám hi sinh vì nền độc lập, tự do của Tổ quốc.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Nhận xét của Lê Duẩn nhấn mạnh tính nóng vội, thiếu bền vững và hạn chế về cơ sở xã hội của phong trào tiểu tư sản.",
   },
   {
     id: "gki_ss_28",
@@ -387,7 +387,7 @@ const GKI_DATA = [
       "Đánh đổ chế độ thực dân và phong kiến, thành lập Nhà nước của dân, do dân và vì dân.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Việt Nam Quốc dân Đảng đặt mục tiêu đánh đuổi Pháp, giành độc lập và xây dựng chính thể cộng hòa theo khuynh hướng tư sản.",
   },
   {
     id: "gki_ss_29",
@@ -402,7 +402,7 @@ const GKI_DATA = [
       "Thành lập nhà nước của dân, do dân và vì dân.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Dù khác nhau về đường lối và lực lượng lãnh đạo, các phong trào yêu nước đều hướng tới mục tiêu chung là độc lập dân tộc.",
   },
   {
     id: "gki_ss_30",
@@ -417,7 +417,7 @@ const GKI_DATA = [
       "Khởi nghĩa Hồng Lĩnh của Tống Duy Tân ở Thanh Hoá (1892).",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Khởi nghĩa Hương Khê do Phan Đình Phùng lãnh đạo thất bại năm 1896, thường được xem là mốc kết thúc vai trò lãnh đạo phong kiến trong phong trào chống Pháp.",
   },
   {
     id: "gki_ss_31",
@@ -432,7 +432,7 @@ const GKI_DATA = [
       "Bao gồm tất cả các phương án.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Các phong trào trước khi Đảng ra đời khơi dậy lòng yêu nước, tập hợp lực lượng và để lại kinh nghiệm, đồng thời cho thấy những hạn chế cần khắc phục.",
   },
   {
     id: "gki_ss_32",
@@ -442,7 +442,7 @@ const GKI_DATA = [
       "Câu 32. Năm 1911, Nguyễn Ái Quốc ra đi tìm đường cứu nước lấy tên là gì?",
     options: ["Hồ Chí Minh.", "Nguyễn Ái Quốc.", "Nguyễn Văn Ba.", "Văn Ba."],
     answer: 3,
-    explanation: "",
+    explanation: "Năm 1911, Nguyễn Tất Thành lấy tên Văn Ba khi làm việc trên tàu Amiral Latouche-Tréville để bắt đầu hành trình tìm đường cứu nước.",
   },
   {
     id: "gki_ss_33",
@@ -456,7 +456,7 @@ const GKI_DATA = [
       "cách mạng Tháng Mười Nga (1917).",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Nguyễn Ái Quốc đánh giá Cách mạng Tháng Mười là cuộc cách mạng đã thành công trong việc trao chính quyền cho người lao động và mở hướng giải phóng dân tộc.",
   },
   {
     id: "gki_ss_34",
@@ -471,7 +471,7 @@ const GKI_DATA = [
       "Tháng 12/1920.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "V.I. Lênin thành lập Quốc tế Cộng sản vào tháng 3/1919 nhằm thúc đẩy phong trào cộng sản và cách mạng quốc tế.",
   },
   {
     id: "gki_ss_35",
@@ -480,7 +480,7 @@ const GKI_DATA = [
     question: "Câu 35. Nguyễn Ái Quốc tham gia Đảng Xã hội Pháp thời gian nào?",
     options: ["Năm 1918.", "Năm 1919.", "Năm 1920.", "Năm 1921."],
     answer: 1,
-    explanation: "",
+    explanation: "Nguyễn Ái Quốc tham gia Đảng Xã hội Pháp năm 1919; tại đây Người đưa vấn đề thuộc địa vào phong trào chính trị Pháp.",
   },
   {
     id: "gki_ss_36",
@@ -495,7 +495,7 @@ const GKI_DATA = [
       "Tháng 6/1925.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Đọc luận cương của Lênin vào tháng 7/1920 giúp Nguyễn Ái Quốc tìm thấy con đường giải phóng dân tộc gắn với cách mạng vô sản.",
   },
   {
     id: "gki_ss_37",
@@ -510,7 +510,7 @@ const GKI_DATA = [
       "Bao gồm tất cả các phương án.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Phân chia xã hội thành người bóc lột và người bị bóc lột giúp xác định đối tượng đấu tranh và thấy được khả năng liên minh giữa những người bị áp bức.",
   },
   {
     id: "gki_ss_38",
@@ -525,7 +525,7 @@ const GKI_DATA = [
       "Chủ nghĩa phát-xít.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Nguyễn Ái Quốc xác định chủ nghĩa thực dân là lực lượng áp bức chung của các dân tộc thuộc địa và người lao động.",
   },
   {
     id: "gki_ss_39",
@@ -540,7 +540,7 @@ const GKI_DATA = [
       "Thành lập Thanh niên cao vọng Đáng",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Đảng ra đời thống nhất phong trào cách mạng và xác lập lực lượng lãnh đạo, tạo bước ngoặt cho cách mạng Việt Nam.",
   },
   {
     id: "gki_ss_40",
@@ -555,7 +555,7 @@ const GKI_DATA = [
       "cách mạng dân tộc dân chủ nhân dân.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Nguyễn Ái Quốc khẳng định giải phóng dân tộc phải đi theo con đường cách mạng vô sản, gắn độc lập với giải phóng người lao động.",
   },
   {
     id: "gki_ss_41",
@@ -570,7 +570,7 @@ const GKI_DATA = [
       "Đường Cách mệnh (1927).",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Đường Kách mệnh hệ thống hóa tư tưởng, đường lối và phương pháp tổ chức cách mạng, góp phần chuẩn bị cho sự thành lập Đảng.",
   },
   {
     id: "gki_ss_42",
@@ -585,7 +585,7 @@ const GKI_DATA = [
       "Giống người bóc lột và giống người bị bóc lột.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Câu nói phân biệt hai vị trí xã hội theo quan hệ bóc lột, qua đó nhấn mạnh lợi ích chung của những người bị áp bức.",
   },
   {
     id: "gki_ss_43",
@@ -600,7 +600,7 @@ const GKI_DATA = [
       "Viết tác phẩm Đường Cách mệnh.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Hội Việt Nam Cách mạng Thanh niên đào tạo cán bộ và truyền bá chủ nghĩa Mác - Lênin, tạo tiền đề tổ chức cho các đảng cộng sản.",
   },
   {
     id: "gki_ss_44",
@@ -615,7 +615,7 @@ const GKI_DATA = [
       "Tiểu tư sản, trí thức, trùng nông",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Cương lĩnh chủ trương đoàn kết rộng rãi với tiểu tư sản, trí thức và trung nông bên cạnh công nhân, nông dân để tập hợp lực lượng cách mạng.",
   },
   {
     id: "gki_ss_45",
@@ -630,7 +630,7 @@ const GKI_DATA = [
       "Tư sản và nông dân.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Trong Đường Kách mệnh, Nguyễn Ái Quốc xác định công nhân và nông dân là lực lượng nền tảng, gắn bó trực tiếp với cách mạng.",
   },
   {
     id: "gki_ss_46",
@@ -645,7 +645,7 @@ const GKI_DATA = [
       "Thành lập Đảng Cộng sản Việt Nam (1930).",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Sự thành lập Đảng năm 1930 chứng tỏ giai cấp công nhân đã có chính đảng tiên phong và đủ khả năng lãnh đạo cách mạng.",
   },
   {
     id: "gki_ss_47",
@@ -659,7 +659,7 @@ const GKI_DATA = [
       "Luận cương chính trị tháng 10/1930.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Đường Kách mệnh (1927) là tác phẩm chính trị quan trọng đầu tiên trình bày có hệ thống con đường cách mạng Việt Nam.",
   },
   {
     id: "gki_ss_48",
@@ -668,7 +668,7 @@ const GKI_DATA = [
     question: "Câu 48. Hội liên hiệp thuộc địa được thành lập vào năm nào?",
     options: ["Năm 1920.", "Năm 1921.", "Năm 1923.", "Năm 1924."],
     answer: 1,
-    explanation: "",
+    explanation: "Hội Liên hiệp thuộc địa được thành lập tại Pháp năm 1921 để liên kết các dân tộc thuộc địa đấu tranh chống chủ nghĩa thực dân.",
   },
   {
     id: "gki_ss_49",
@@ -683,7 +683,7 @@ const GKI_DATA = [
       "Năm 1929, Ma Cao.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Nguyễn Ái Quốc thành lập Hội Việt Nam Cách mạng Thanh niên tại Quảng Châu năm 1925 để đào tạo cán bộ, truyền bá lý luận cách mạng.",
   },
   {
     id: "gki_ss_50",
@@ -698,7 +698,7 @@ const GKI_DATA = [
       "Công nhân, nông dân, học trò, điền chủ nhỏ.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Đường Kách mệnh xác định lực lượng cách mạng rộng hơn công - nông, bao gồm cả học trò và điền chủ nhỏ có tinh thần cách mạng.",
   },
   {
     id: "gki_ss_51",
@@ -713,7 +713,7 @@ const GKI_DATA = [
       '"Đường cách mệnh" của Nguyễn Ái Quốc (1927).',
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Bản án chế độ thực dân Pháp (1925) vạch trần chính sách áp bức, bóc lột và bản chất của chế độ thực dân.",
   },
   {
     id: "gki_ss_52",
@@ -728,7 +728,7 @@ const GKI_DATA = [
       "Phùng Chí Kiên.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Nguyễn Ái Quốc trực tiếp tổ chức và giảng dạy các lớp huấn luyện chính trị ở Quảng Châu cho hội viên Thanh niên.",
   },
   {
     id: "gki_ss_53",
@@ -743,7 +743,7 @@ const GKI_DATA = [
       "Tháng 9/1929, tại Huế.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Chi bộ cộng sản đầu tiên ở Việt Nam ra đời tại nhà số 5D phố Hàm Long, Hà Nội, vào tháng 3/1929.",
   },
   {
     id: "gki_ss_54",
@@ -758,7 +758,7 @@ const GKI_DATA = [
       "Việt Nam quang phục hội.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Đông Dương Cộng sản Liên đoàn hình thành từ sự chuyển biến cách mạng của Tân Việt Cách mạng Đảng.",
   },
   {
     id: "gki_ss_55",
@@ -773,7 +773,7 @@ const GKI_DATA = [
       "Việt Nam quốc dân Đảng.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Sự phân hóa của Hội Việt Nam Cách mạng Thanh niên dẫn tới sự ra đời của Đông Dương Cộng sản Đảng và An Nam Cộng sản Đảng.",
   },
   {
     id: "gki_ss_56",
@@ -788,7 +788,7 @@ const GKI_DATA = [
       "Matxcơva (Liên Xô).",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Hội nghị hợp nhất các tổ chức cộng sản đầu năm 1930 do Nguyễn Ái Quốc triệu tập tại Cửu Long, Hồng Kông.",
   },
   {
     id: "gki_ss_57",
@@ -803,7 +803,7 @@ const GKI_DATA = [
       "Đông Dương Cộng sản Đảng và Đông Dương Cộng sản Liên đoàn.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Hội nghị hợp nhất có đại biểu Đông Dương Cộng sản Đảng và An Nam Cộng sản Đảng; Đông Dương Cộng sản Liên đoàn xin gia nhập sau đó.",
   },
   {
     id: "gki_ss_58",
@@ -818,7 +818,7 @@ const GKI_DATA = [
       "Lãnh đạo quần chúng lao khổ đánh đổ đế quốc, đánh đổ phong kiến thực hiện người cày có ruộng.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Tôn chỉ của Đảng hướng tới tổ chức quần chúng lao khổ đấu tranh chống tư bản và đế quốc, tiến tới xã hội cộng sản.",
   },
   {
     id: "gki_ss_59",
@@ -832,8 +832,8 @@ const GKI_DATA = [
       "Bạo lực cách mạng của quần chúng.",
       "Đấu tranh ngoại giao.",
     ],
-    answer: 1,
-    explanation: "",
+    answer: 2,
+    explanation: "Cương lĩnh xác định dùng bạo lực cách mạng của quần chúng để giành chính quyền; chỉ nói “đấu tranh quân sự” là chưa đầy đủ.",
   },
   {
     id: "gki_ss_60",
@@ -848,7 +848,7 @@ const GKI_DATA = [
       "Đảng Lao động Việt Nam.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Hội nghị hợp nhất tháng 2/1930 quyết định thành lập một đảng thống nhất mang tên Đảng Cộng sản Việt Nam.",
   },
   {
     id: "gki_ss_61",
@@ -863,7 +863,7 @@ const GKI_DATA = [
       "Ngày 24/2/193.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Đông Dương Cộng sản Liên đoàn được chấp nhận gia nhập Đảng Cộng sản Việt Nam ngày 24/2/1930.",
   },
   {
     id: "gki_ss_62",
@@ -878,7 +878,7 @@ const GKI_DATA = [
       "Ngày 24/2/1930.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Các đại biểu dự hội nghị hợp nhất trở về Việt Nam ngày 8/2/1930 sau khi hoàn thành việc thống nhất các tổ chức cộng sản.",
   },
   {
     id: "gki_ss_63",
@@ -893,7 +893,7 @@ const GKI_DATA = [
       "Tinh thần đoàn kết quốc tế.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Mục tiêu chiến lược trong Cương lĩnh đặt cách mạng giải phóng dân tộc vào tiến trình cách mạng tư sản dân quyền và cách mạng vô sản.",
   },
   {
     id: "gki_ss_64",
@@ -908,7 +908,7 @@ const GKI_DATA = [
       "Chủ nghĩa Mác-Lênin với phong trào công nhân và phong trào yêu nước.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Đảng ra đời từ sự kết hợp chủ nghĩa Mác - Lênin với phong trào công nhân và truyền thống yêu nước Việt Nam.",
   },
   {
     id: "gki_ss_65",
@@ -923,7 +923,7 @@ const GKI_DATA = [
       "làm cách mạng tư sản dân quyền có tính chất thổ địa.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Cương lĩnh nêu con đường làm cách mạng tư sản dân quyền và cách mạng ruộng đất để tiến tới xã hội cộng sản.",
   },
   {
     id: "gki_ss_66",
@@ -938,7 +938,7 @@ const GKI_DATA = [
       "Chánh cương vắn tắt của Đảng và Lời kêu gọi nhân dịp thành lập Đảng.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Luận cương tháng 10/1930 được thông qua sau Cương lĩnh đầu tiên, thay thế các văn kiện Chánh cương vắn tắt và Sách lược vắn tắt.",
   },
   {
     id: "gki_ss_67",
@@ -953,7 +953,7 @@ const GKI_DATA = [
       "Tự do, cơm áo và hòa bình.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Luận cương nhấn mạnh đấu tranh giai cấp và cách mạng ruộng đất, đặt nhiệm vụ giải phóng giai cấp ở vị trí nổi bật.",
   },
   {
     id: "gki_ss_68",
@@ -968,7 +968,7 @@ const GKI_DATA = [
       "Dân tộc cách mạng và giai cấp cách mạng.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Luận cương xác định cách mạng Đông Dương ban đầu là cách mạng tư sản dân quyền, có tính chất thổ địa và phản đế.",
   },
   {
     id: "gki_ss_69",
@@ -983,7 +983,7 @@ const GKI_DATA = [
       '"Không có gì quý hơn độc lập, tự do".',
     ],
     answer: 0,
-    explanation: "",
+    explanation: "“Hãy giữ vững chí khí chiến đấu” là lời căn dặn của Trần Phú trước khi hy sinh, thể hiện tinh thần kiên định cách mạng.",
   },
   {
     id: "gki_ss_70",
@@ -998,7 +998,7 @@ const GKI_DATA = [
       "Tháng 8/1932.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Chương trình hành động của Đảng Cộng sản Đông Dương được công bố tháng 6/1932 nhằm khôi phục phong trào sau khủng bố trắng.",
   },
   {
     id: "gki_ss_71",
@@ -1008,7 +1008,7 @@ const GKI_DATA = [
       "Câu 71. Đại hội đại biểu toàn quốc lần thứ 1 (3/1935) của Đảng Cộng sản Đông Dương đã bầu ai làm Tổng Bí thư?",
     options: ["Hà Huy Tập.", "Nguyễn Văn Cừ.", "Lê Hồng Phong.", "Trần Phú."],
     answer: 2,
-    explanation: "",
+    explanation: "Đại hội I năm 1935 bầu Lê Hồng Phong làm Tổng Bí thư trong quá trình khôi phục tổ chức Đảng.",
   },
   {
     id: "gki_ss_72",
@@ -1023,7 +1023,7 @@ const GKI_DATA = [
       "Tháng 7/1935, tại Matxcova (Liên Xô).",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Đại hội đại biểu toàn quốc lần thứ I diễn ra tại Ma Cao, Trung Quốc, vào tháng 3/1935.",
   },
   {
     id: "gki_ss_73",
@@ -1038,7 +1038,7 @@ const GKI_DATA = [
       "Nguyễn Thị Minh Khai.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Lê Hồng Phong được bầu vào Ban Chấp hành Quốc tế Cộng sản tại Đại hội VII năm 1935.",
   },
   {
     id: "gki_ss_74",
@@ -1053,7 +1053,7 @@ const GKI_DATA = [
       "Bảo vệ dân chủ và hòa bình thế giới.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội VII Quốc tế Cộng sản chủ trương tập hợp lực lượng chống phát xít và chiến tranh, bảo vệ dân chủ và hòa bình.",
   },
   {
     id: "gki_ss_75",
@@ -1068,7 +1068,7 @@ const GKI_DATA = [
       "Bao gồm tất cả các đáp án.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Đại hội I đề ra các nhiệm vụ củng cố Đảng, vận động quần chúng và tuyên truyền chống đế quốc, chống chiến tranh; các phương án đều phản ánh các nhiệm vụ đó.",
   },
   {
     id: "gki_ss_76",
@@ -1082,7 +1082,7 @@ const GKI_DATA = [
       "Hà Huy Tập.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Nguyễn Văn Cừ viết Tự chỉ trích năm 1939 để tự phê bình và củng cố sự đoàn kết, năng lực lãnh đạo của Đảng.",
   },
   {
     id: "gki_ss_77",
@@ -1097,7 +1097,7 @@ const GKI_DATA = [
       "Chống đế quốc, phát-xít Pháp - Nhật, giành độc lập dân tộc.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Trong bối cảnh Mặt trận Bình dân Pháp, nhiệm vụ trước mắt là chống phát xít, phản động thuộc địa và đòi các quyền dân sinh, dân chủ, hòa bình.",
   },
   {
     id: "gki_ss_78",
@@ -1112,7 +1112,7 @@ const GKI_DATA = [
       "công khai, kết hợp đấu tranh chính trị với đấu tranh vũ trang",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Điều kiện vận động hợp pháp giai đoạn 1936-1939 cho phép kết hợp hoạt động công khai, nửa công khai, hợp pháp và nửa hợp pháp.",
   },
   {
     id: "gki_ss_79",
@@ -1127,7 +1127,7 @@ const GKI_DATA = [
       "Hội liên hiệp quốc dân Việt Nam (Mặt trận Liên Việt).",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 6 năm 1939 lập Mặt trận Thống nhất dân tộc phản đế Đông Dương để tập hợp lực lượng chống đế quốc.",
   },
   {
     id: "gki_ss_80",
@@ -1142,7 +1142,7 @@ const GKI_DATA = [
       "Hội nghị toàn quốc của Đảng (8/1945).",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 8 (5/1941) đặt giải phóng dân tộc lên hàng đầu và chủ trương giải quyết vấn đề dân tộc trong từng nước Đông Dương.",
   },
   {
     id: "gki_ss_81",
@@ -1157,7 +1157,7 @@ const GKI_DATA = [
       "Đấu tranh đòi quyền dân sinh, dân chủ.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Trong giai đoạn Mặt trận Dân chủ, nhiệm vụ trọng tâm là xây dựng mặt trận thống nhất để tập hợp các lực lượng đấu tranh rộng rãi.",
   },
   {
     id: "gki_ss_82",
@@ -1172,7 +1172,7 @@ const GKI_DATA = [
       "Hội nghị Ban Chấp hành Trung ương lần thứ 8 (5/1941).",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 8 do Nguyễn Ái Quốc chủ trì, xác định cách mạng trước mắt tập trung vào nhiệm vụ giải phóng dân tộc.",
   },
   {
     id: "gki_ss_83",
@@ -1187,7 +1187,7 @@ const GKI_DATA = [
       "giải phóng dân tộc.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Trước nguy cơ mất nước vào tay phát xít, Hội nghị Trung ương 8 xác định giải phóng dân tộc là nhiệm vụ cấp bách nhất.",
   },
   {
     id: "gki_ss_84",
@@ -1202,7 +1202,7 @@ const GKI_DATA = [
       "Bao gồm tất cả các đáp án",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Đội Việt Nam Tuyên truyền Giải phóng quân vừa tuyên truyền, giác ngộ quần chúng, vừa xây dựng lực lượng và chiến đấu; các phương án bổ trợ nhau.",
   },
   {
     id: "gki_ss_85",
@@ -1217,7 +1217,7 @@ const GKI_DATA = [
       "Bao gồm tất cả các đáp án.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đề cương văn hóa Việt Nam năm 1943 nêu nhiệm vụ chống văn hóa nô dịch, ngu dân và xây dựng văn hóa dân tộc, khoa học, đại chúng.",
   },
   {
     id: "gki_ss_86",
@@ -1232,7 +1232,7 @@ const GKI_DATA = [
       "Đại hội quốc dân tại Tân Trào (8/1945).",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Sau khi Nhật đảo chính Pháp tháng 3/1945, chỉ thị chuyển khẩu hiệu sang đánh đuổi phát xít Nhật vì Nhật trở thành kẻ thù trực tiếp.",
   },
   {
     id: "gki_ss_87",
@@ -1247,7 +1247,7 @@ const GKI_DATA = [
       "Phong kiến phản động.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Sau cuộc đảo chính ngày 9/3/1945, phát xít Nhật là kẻ thù cụ thể, trước mắt và duy nhất ở Đông Dương.",
   },
   {
     id: "gki_ss_88",
@@ -1257,7 +1257,7 @@ const GKI_DATA = [
       "Câu 88. Các tổ chức quần chúng trong mặt trận Việt Minh có tên gọi là gì?",
     options: ["Cứu quốc", "Phản để.", "Cứu tế đó.", "Công hội đó."],
     answer: 0,
-    explanation: "",
+    explanation: "Việt Minh tổ chức các đoàn thể cứu quốc theo giới và địa bàn để vận động quần chúng tham gia mặt trận.",
   },
   {
     id: "gki_ss_89",
@@ -1272,7 +1272,7 @@ const GKI_DATA = [
       "Đồng bằng Trung Bộ.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Phong trào phá kho thóc phát triển mạnh ở đồng bằng Bắc Bộ và Bắc Trung Bộ, nơi nạn đói 1945 đặc biệt nghiêm trọng.",
   },
   {
     id: "gki_ss_90",
@@ -1287,7 +1287,7 @@ const GKI_DATA = [
       "Ủy ban khởi nghĩa toàn quốc.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội Quốc dân Tân Trào quyết định thành lập Ủy ban Dân tộc Giải phóng Việt Nam để lãnh đạo khởi nghĩa và xây dựng chính quyền.",
   },
   {
     id: "gki_ss_91",
@@ -1302,7 +1302,7 @@ const GKI_DATA = [
       "Võ Nguyên Giáp.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Đại hội Quốc dân Tân Trào cử Hồ Chí Minh làm Chủ tịch Ủy ban Dân tộc Giải phóng Việt Nam.",
   },
   {
     id: "gki_ss_92",
@@ -1317,7 +1317,7 @@ const GKI_DATA = [
       "Hội nghị Ban Thường vụ Trung ương Đảng.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Theo đáp án gốc của bộ đề, nội dung này được quy cho Hội nghị Ban Thường vụ Trung ương Đảng trong thời điểm chuẩn bị Tổng khởi nghĩa.",
   },
   {
     id: "gki_ss_93",
@@ -1332,7 +1332,7 @@ const GKI_DATA = [
       "Ngày 23/8/1945.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Ủy ban Khởi nghĩa toàn quốc ban bố Quân lệnh số 1 ngày 13/8/1945, phát lệnh tổng khởi nghĩa trên cả nước.",
   },
   {
     id: "gki_ss_94",
@@ -1347,7 +1347,7 @@ const GKI_DATA = [
       "Đấu tranh chính trị và đấu tranh vũ trang kết hợp với ngoại giao.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Cách mạng Tháng Tám kết hợp lực lượng chính trị quần chúng với lực lượng vũ trang, trong đó đấu tranh chính trị giữ vai trò chủ yếu.",
   },
   {
     id: "gki_ss_95",
@@ -1362,7 +1362,7 @@ const GKI_DATA = [
       "Võ Nguyên Giáp và Lê Duẩn.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Hội nghị toàn quốc của Đảng họp tại Tân Trào ngày 14-15/8/1945 dưới sự chủ trì của Hồ Chí Minh và Trường Chinh.",
   },
 
   // ================= CHƯƠNG NHẬP MÔN LSD (10 CÂU) =================
@@ -1378,7 +1378,7 @@ const GKI_DATA = [
       "Hoạt động của Đảng Cộng sản Việt Nam từ 1930 đến nay",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Môn học nghiên cứu sự ra đời, phát triển và quá trình Đảng lãnh đạo cách mạng Việt Nam, không chỉ riêng các sự kiện hay văn kiện.",
   },
   {
     id: "gki_nm_02",
@@ -1392,7 +1392,7 @@ const GKI_DATA = [
       "Khoa học quân sự",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Lịch sử Đảng nghiên cứu các sự kiện và quy luật lịch sử nên là một bộ phận của khoa học lịch sử.",
   },
   {
     id: "gki_nm_03",
@@ -1406,7 +1406,7 @@ const GKI_DATA = [
       "Tất cả các đáp án trên",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Môn học vừa cung cấp nhận thức lịch sử, vừa giáo dục và góp phần dự báo, phê phán trên cơ sở khoa học.",
   },
   {
     id: "gki_nm_04",
@@ -1420,7 +1420,7 @@ const GKI_DATA = [
       "Nhiệm vụ nâng cao tầm ảnh hưởng của Đảng Cộng sản Việt Nam",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Một nhiệm vụ quan trọng là tổng kết lịch sử để rút ra kinh nghiệm, quy luật và bài học cho công tác cách mạng.",
   },
   {
     id: "gki_nm_05",
@@ -1435,7 +1435,7 @@ const GKI_DATA = [
       "Không có mối quan hệ",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Tính đảng định hướng lập trường và mục tiêu nghiên cứu; tính khoa học đòi hỏi tôn trọng sự thật, vì vậy hai yêu cầu phải thống nhất.",
   },
   {
     id: "gki_nm_06",
@@ -1450,7 +1450,7 @@ const GKI_DATA = [
       "Nhiệm vụ đối ngoại",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Nghiên cứu lịch sử Đảng phục vụ nhiệm vụ chính trị bằng tri thức lịch sử có căn cứ, không thay thế việc kiểm chứng tư liệu.",
   },
   {
     id: "gki_nm_07",
@@ -1465,7 +1465,7 @@ const GKI_DATA = [
       "Làm rõ nguyên nhân khách quan, chủ quan của sự kiện lịch sử",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Tính khoa học đòi hỏi kết luận dựa trên chứng cứ và phản ánh chân lý khách quan, thay vì suy diễn theo định kiến.",
   },
   {
     id: "gki_nm_08",
@@ -1480,7 +1480,7 @@ const GKI_DATA = [
       "Không có đáp án",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Lập trường Mác - Lênin và tư tưởng Hồ Chí Minh thể hiện tính đảng cộng sản trong nghiên cứu lịch sử Đảng.",
   },
   {
     id: "gki_nm_09",
@@ -1495,7 +1495,7 @@ const GKI_DATA = [
       "Phương pháp vận dụng lý luận vào thực tiễn",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Phương pháp này yêu cầu nắm vững lý luận rồi vận dụng để phân tích thực tiễn lịch sử, thay vì chỉ nhắc lại khái niệm.",
   },
   {
     id: "gki_nm_10",
@@ -1510,7 +1510,7 @@ const GKI_DATA = [
       "Nắm vững nguyên lý về sự phát triển",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Chủ nghĩa duy vật biện chứng và lịch sử cung cấp cơ sở phương pháp luận để xem xét sự kiện trong quan hệ và điều kiện lịch sử cụ thể.",
   },
 
   // ================= NỘI DUNG ÔN TẬP CHƯƠNG 1-1 (40 CÂU) =================
@@ -1527,7 +1527,7 @@ const GKI_DATA = [
       "Chuyển từ giai đoạn đế quốc chủ nghĩa sang giai đoạn phát xít chủ nghĩa",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Cuối thế kỷ XIX, tích tụ tư bản và tập trung sản xuất làm xuất hiện độc quyền, chuyển chủ nghĩa tư bản sang giai đoạn đế quốc chủ nghĩa.",
   },
   {
     id: "gki_c11_02",
@@ -1542,7 +1542,7 @@ const GKI_DATA = [
       "Anh là một nước có nhiều thuộc địa",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Câu nói chỉ ra phạm vi rộng của Đế quốc Anh: các thuộc địa trải khắp thế giới nên ở nơi nào đó luôn có ánh nắng.",
   },
   {
     id: "gki_c11_03",
@@ -1557,7 +1557,7 @@ const GKI_DATA = [
       "Cách mạng Tư sản Pháp (1789)",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Cách mạng Tháng Mười năm 1917 mở ra nhà nước công nông và con đường giải phóng mới, được Hồ Chí Minh đánh giá có ý nghĩa sâu rộng.",
   },
   {
     id: "gki_c11_04",
@@ -1572,7 +1572,7 @@ const GKI_DATA = [
       "Cách mạng tư sản Mỹ",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Trong tác phẩm Đường Kách mệnh, Nguyễn Ái Quốc nêu Cách mệnh Nga là cuộc cách mạng thành công đến nơi, đem quyền lợi cho dân chúng.",
   },
   {
     id: "gki_c11_05",
@@ -1587,7 +1587,7 @@ const GKI_DATA = [
       "Hiệp ước Patanotre (1884)",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Hiệp ước Patenôtre năm 1884 đặt Việt Nam dưới chế độ bảo hộ của Pháp, hoàn tất căn bản quá trình xâm lược cuối thế kỷ XIX.",
   },
   {
     id: "gki_c11_06",
@@ -1602,7 +1602,7 @@ const GKI_DATA = [
       "Chia dân tộc Việt Nam thành nhiều tầng lớp chính trị để dễ cai trị.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Chia Bắc Kỳ, Trung Kỳ và Nam Kỳ với chế độ cai trị khác nhau giúp Pháp chia rẽ nhân dân và dễ kiểm soát.",
   },
   {
     id: "gki_c11_07",
@@ -1612,11 +1612,11 @@ const GKI_DATA = [
       "Câu 7: Dưới tác động của Chính sách khai thác thuộc địa của Pháp, tính chất xã hội Việt Nam đã thay đổi như thế nào?",
     options: [
       "Từ chế độ phong kiến chuyển sang chế độ thuộc địa",
-      "Từ chế độ phong kiến thuần túy chuyển sang phong kiến nửa thuộc địa",
+      "Từ một nước phong kiến độc lập trở thành xã hội thuộc địa nửa phong kiến",
       "Từ một nước phong kiến độc lập, tự chủ chuyển thành một nước thuộc địa",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Sau khai thác thuộc địa, xã hội Việt Nam chuyển từ phong kiến độc lập thành xã hội thuộc địa nửa phong kiến.",
   },
   {
     id: "gki_c11_08",
@@ -1631,7 +1631,7 @@ const GKI_DATA = [
       "Nông dân, công nhân, tiểu tư sản",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Khai thác thuộc địa làm xuất hiện công nhân, tư sản và tiểu tư sản; nông dân và địa chủ đã tồn tại trước đó.",
   },
   {
     id: "gki_c11_09",
@@ -1646,7 +1646,7 @@ const GKI_DATA = [
       "Nhân dân Việt Nam và Đế quốc Pháp",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Áp bức dân tộc của Pháp khiến mâu thuẫn giữa toàn thể nhân dân Việt Nam với đế quốc Pháp trở thành mâu thuẫn chủ yếu.",
   },
   {
     id: "gki_c11_10",
@@ -1660,7 +1660,7 @@ const GKI_DATA = [
       "Vấn đề giải quyết mâu thuẫn giai cấp",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Mọi cuộc cách mạng đều phải giải quyết vấn đề chính quyền: lực lượng nào nắm quyền và tổ chức quyền lực theo lợi ích nào.",
   },
   {
     id: "gki_c11_11",
@@ -1670,7 +1670,7 @@ const GKI_DATA = [
       "Câu 11: Phong trào Đông Du (1905-1908) thuộc khuynh hướng cứu nước nào sau đây?",
     options: ["Phong kiến", "Tư sản", "Vô sản", "Dân chủ tư sản"],
     answer: 1,
-    explanation: "",
+    explanation: "Đông Du do Phan Bội Châu khởi xướng, hướng tới canh tân và độc lập theo khuynh hướng dân chủ tư sản.",
   },
   {
     id: "gki_c11_12",
@@ -1685,7 +1685,7 @@ const GKI_DATA = [
       "Yên Bái (2/1930)",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Nguyễn Ái Quốc phê phán Đông Du vì dựa vào Nhật để chống Pháp, tức thay một thế lực đế quốc bằng một thế lực khác.",
   },
   {
     id: "gki_c11_13",
@@ -1700,7 +1700,7 @@ const GKI_DATA = [
       "Yên Bái (2/1930)",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Lời phê phán nhắm vào chủ trương Duy Tân dựa vào Pháp để cải cách, vì kẻ thống trị khó tự nguyện xóa bỏ ách áp bức.",
   },
   {
     id: "gki_c11_14",
@@ -1714,7 +1714,7 @@ const GKI_DATA = [
       "Hoàng Hoa Thám",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Hoàng Hoa Thám, tức Đề Thám, là thủ lĩnh khởi nghĩa Yên Thế kéo dài chống Pháp ở Bắc Giang.",
   },
   {
     id: "gki_c11_15",
@@ -1729,7 +1729,7 @@ const GKI_DATA = [
       "Yên Bái (2/1930",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "“Chấn dân khí, khai dân trí, hậu dân sinh” là chủ trương cải cách xã hội gắn với phong trào Duy Tân.",
   },
   {
     id: "gki_c11_16",
@@ -1744,7 +1744,7 @@ const GKI_DATA = [
       "Chủ nghĩa tư bản",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Tam dân của Tôn Trung Sơn gồm dân tộc, dân quyền và dân sinh, có ảnh hưởng tới các nhà yêu nước Việt Nam đầu thế kỷ XX.",
   },
   {
     id: "gki_c11_17",
@@ -1759,7 +1759,7 @@ const GKI_DATA = [
       "Phan Châu Trinh",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Phan Bội Châu tiêu biểu cho xu hướng quốc gia chủ nghĩa, đặt mục tiêu giành độc lập dân tộc lên hàng đầu.",
   },
   {
     id: "gki_c11_18",
@@ -1774,7 +1774,7 @@ const GKI_DATA = [
       "Phan Châu Trinh",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Phan Châu Trinh chủ trương cải cách, nâng cao dân trí và dân quyền thay vì khởi nghĩa vũ trang.",
   },
   {
     id: "gki_c11_19",
@@ -1784,7 +1784,7 @@ const GKI_DATA = [
       "Câu 19: Nguyễn Tất Thành đã ra đi tìm đường cứu nước vào thời gian nào?",
     options: ["5/5/1911", "6/5/1911", "5/6/1911", "28/1/1911"],
     answer: 2,
-    explanation: "",
+    explanation: "Nguyễn Tất Thành rời Bến Nhà Rồng ngày 5/6/1911 để tìm con đường giải phóng dân tộc.",
   },
   {
     id: "gki_c11_20",
@@ -1794,7 +1794,7 @@ const GKI_DATA = [
       "Câu 20: Nguyễn Tất Thành đã lấy tên gọi là gì khi làm việc tại con tàu Latuts Terevin?",
     options: ["Nguyễn Văn Ba", "Văn Ba", "Nguyễn Ái Quốc", "Nguyễn Sinh Cung"],
     answer: 1,
-    explanation: "",
+    explanation: "Khi làm việc trên tàu Amiral Latouche-Tréville, Nguyễn Tất Thành dùng tên Văn Ba.",
   },
   {
     id: "gki_c11_21",
@@ -1809,7 +1809,7 @@ const GKI_DATA = [
       "Đảng Dân chủ Pháp",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Quốc tế Cộng sản III điều phối phong trào cộng sản thế giới và định hướng cách mạng thuộc địa theo đường lối quốc tế.",
   },
   {
     id: "gki_c11_22",
@@ -1824,7 +1824,7 @@ const GKI_DATA = [
       "Bản yêu sách 8 điểm của nhân dân An Nam (1919)",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Luận cương của Lênin về dân tộc và thuộc địa giúp Nguyễn Ái Quốc tìm thấy con đường giải phóng phù hợp cho các dân tộc bị áp bức.",
   },
   {
     id: "gki_c11_23",
@@ -1839,7 +1839,7 @@ const GKI_DATA = [
       "Cách mạng Tháng 10 Nga (1917)",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Nguyễn Ái Quốc kết luận phải đi theo cách mạng vô sản để giải phóng dân tộc một cách triệt để.",
   },
   {
     id: "gki_c11_24",
@@ -1854,7 +1854,7 @@ const GKI_DATA = [
       "An Nam Cộng sản Đảng (1929)",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Hội Việt Nam Cách mạng Thanh niên đào tạo cán bộ, truyền bá chủ nghĩa Mác - Lênin và thúc đẩy sự ra đời của Đảng.",
   },
   {
     id: "gki_c11_25",
@@ -1867,7 +1867,7 @@ const GKI_DATA = [
       "Từ chính sách khai thác thuộc địa lần thứ hai của Pháp",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Giai cấp công nhân hình thành cùng các cuộc khai thác thuộc địa của Pháp, khi công nghiệp, hầm mỏ và giao thông được mở rộng.",
   },
   {
     id: "gki_c11_26",
@@ -1882,7 +1882,7 @@ const GKI_DATA = [
       "Phong trào bãi công của Công nhân Ba Son (8/1925)",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Bãi công Ba Son năm 1925 kết hợp yêu sách kinh tế với mục tiêu chính trị, thường được xem là bước chuyển từ tự phát lên tự giác.",
   },
   {
     id: "gki_c11_27",
@@ -1896,7 +1896,7 @@ const GKI_DATA = [
       "Tháng 6/1925, Trung Quốc",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Chi bộ cộng sản đầu tiên thành lập tại Hà Nội tháng 3/1929, mở đầu cho quá trình hình thành các tổ chức cộng sản.",
   },
   {
     id: "gki_c11_28",
@@ -1911,7 +1911,7 @@ const GKI_DATA = [
       "Hội Việt Nam cách mạng thanh niên",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đông Dương Cộng sản Đảng ra đời tháng 6/1929 từ sự phân hóa của Hội Việt Nam Cách mạng Thanh niên.",
   },
   {
     id: "gki_c11_29",
@@ -1926,7 +1926,7 @@ const GKI_DATA = [
       "ĐHĐB lần thứ VI (12/1986)",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Đại hội III năm 1960 quyết định lấy ngày 3/2/1930 làm ngày kỷ niệm thành lập Đảng.",
   },
   {
     id: "gki_c11_30",
@@ -1941,7 +1941,7 @@ const GKI_DATA = [
       "Phong trào công nhân, chủ nghĩa Mác-Lê, phong trào yêu nước",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Sự kết hợp chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào yêu nước tạo nên cơ sở xã hội, tư tưởng và chính trị của Đảng.",
   },
   {
     id: "gki_c11_31",
@@ -1956,7 +1956,7 @@ const GKI_DATA = [
       "Việt Nam Quốc dân Đảng",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đông Dương Cộng sản Liên đoàn chưa kịp cử đại biểu dự hội nghị hợp nhất đầu năm 1930; tổ chức này gia nhập sau.",
   },
   {
     id: "gki_c11_32",
@@ -1970,7 +1970,7 @@ const GKI_DATA = [
       "An Nam Cộng sản Đảng, Đông Dương cộng sản liên đoàn, Hội Việt Nam cách mạng thanh niên",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Hội nghị hợp nhất trực tiếp thống nhất Đông Dương Cộng sản Đảng và An Nam Cộng sản Đảng; Liên đoàn gia nhập ngày 24/2/1930.",
   },
   {
     id: "gki_c11_33",
@@ -1985,7 +1985,7 @@ const GKI_DATA = [
       "Ngày 3/2/1930",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Đông Dương Cộng sản Liên đoàn gia nhập Đảng Cộng sản Việt Nam ngày 24/2/1930, hoàn tất việc hợp nhất ba tổ chức.",
   },
   {
     id: "gki_c11_34",
@@ -1995,7 +1995,7 @@ const GKI_DATA = [
       "Câu 34: Cương lĩnh chính trị đầu tiên của Đảng là do ai soạn thảo?",
     options: ["Nguyễn Ái Quốc", "Trần Phú", "Lê Hồng Phong", "Trịnh Đình Cửu"],
     answer: 0,
-    explanation: "",
+    explanation: "Nguyễn Ái Quốc soạn thảo các văn kiện cốt lõi tại Hội nghị hợp nhất, hình thành Cương lĩnh chính trị đầu tiên.",
   },
   {
     id: "gki_c11_35",
@@ -2005,7 +2005,7 @@ const GKI_DATA = [
       "Câu 35: Trong Hội nghị hợp nhất Đảng (6/1-7/2/1930), ai là người được bầu giữ chức vụ Phụ trách Ban chấp hành Trung Ương lâm thời?",
     options: ["Nguyễn Ái Quốc", "Trần Phú", "Trịnh Đình Cửu", "Châu Văn Liêm"],
     answer: 2,
-    explanation: "",
+    explanation: "Trịnh Đình Cửu được phân công phụ trách Ban Chấp hành Trung ương lâm thời sau hội nghị thành lập Đảng.",
   },
   {
     id: "gki_c11_36",
@@ -2020,7 +2020,7 @@ const GKI_DATA = [
       "Chương trình tóm tắt, sách lược vắn tắt, chánh cương tóm tắt, điều lệ tóm tắt",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Cương lĩnh đầu tiên được cấu thành từ Chánh cương vắn tắt, Sách lược vắn tắt và Chương trình tóm tắt.",
   },
   {
     id: "gki_c11_37",
@@ -2035,7 +2035,7 @@ const GKI_DATA = [
       "Công- nông là gốc của cách mạng",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Cương lĩnh đặt nhiệm vụ chống đế quốc, giải phóng dân tộc lên hàng đầu, đồng thời nêu các nhiệm vụ dân chủ và ruộng đất.",
   },
   {
     id: "gki_c11_38",
@@ -2050,7 +2050,7 @@ const GKI_DATA = [
       "Mục tiêu của cách mạng",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Độc lập dân tộc gắn với chủ nghĩa xã hội xác định hướng phát triển lâu dài của cách mạng Việt Nam.",
   },
   {
     id: "gki_c11_39",
@@ -2065,7 +2065,7 @@ const GKI_DATA = [
       "Giai cấp công nhân",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Cương lĩnh xác định giai cấp công nhân lãnh đạo cách mạng thông qua đội tiên phong là Đảng Cộng sản.",
   },
   {
     id: "gki_c11_40",
@@ -2080,7 +2080,7 @@ const GKI_DATA = [
       "Toàn dân (trừ lực lượng phản động)",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Cương lĩnh tập hợp rộng rãi các giai cấp, tầng lớp yêu nước và cách mạng, loại trừ lực lượng phản cách mạng.",
   },
 
   // ================= NỘI DUNG ÔN TẬP CHƯƠNG 1-2 (37 CÂU) =================
@@ -2096,7 +2096,7 @@ const GKI_DATA = [
       "Quốc tế Cộng sản III",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Trần Phú khởi thảo Luận cương Chính trị tháng 10/1930 sau khi được đào tạo tại Liên Xô.",
   },
   {
     id: "gki_c12_02",
@@ -2111,7 +2111,7 @@ const GKI_DATA = [
       "Đảng Dân chủ Việt Nam",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Hội nghị Trung ương lần thứ nhất tháng 10/1930 đổi tên Đảng thành Đảng Cộng sản Đông Dương, phù hợp phạm vi hoạt động ở Đông Dương.",
   },
   {
     id: "gki_c12_03",
@@ -2121,7 +2121,7 @@ const GKI_DATA = [
       "Câu 3: Tại HNBCH TW lần thứ nhất (tháng 10/1930) đã bầu ai là Tổng Bí thư chính thức đầu tiên của Đảng Cộng sản Việt Nam?",
     options: ["Nguyễn Ái Quốc", "Trịnh Đình Cửu", "Trần Phú", "Lê Hồng Phong"],
     answer: 2,
-    explanation: "",
+    explanation: "Hội nghị tháng 10/1930 bầu Trần Phú làm Tổng Bí thư đầu tiên của Đảng.",
   },
   {
     id: "gki_c12_04",
@@ -2136,7 +2136,7 @@ const GKI_DATA = [
       "Phương pháp cách mạng",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Câu “vấn đề thổ địa là cái cốt” thể hiện trọng tâm nhiệm vụ cách mạng ruộng đất trong Luận cương.",
   },
   {
     id: "gki_c12_05",
@@ -2151,7 +2151,7 @@ const GKI_DATA = [
       "Tiểu tư sản trí thức, trung nông",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Luận cương xác định công nhân và nông dân là lực lượng, động lực chủ yếu của cách mạng.",
   },
   {
     id: "gki_c12_06",
@@ -2161,7 +2161,7 @@ const GKI_DATA = [
       "Câu 6: Hoàn thành câu: Cương lĩnh chính trị (tháng 2/1930) xác định : “Sự áp bức và bóc lột vô nhân đạo của đế quốc Pháp đã làm cho đồng bào ta hiểu rằng có ....thì sống, không có ....thì chết”.",
     options: ["Đấu tranh", "Cách mạng", "Đường lối", "Cách mệnh"],
     answer: 3,
-    explanation: "",
+    explanation: "Cương lĩnh nhấn mạnh cách mệnh là điều kiện sống còn để thoát khỏi áp bức, bóc lột của đế quốc.",
   },
   {
     id: "gki_c12_07",
@@ -2176,7 +2176,7 @@ const GKI_DATA = [
       "Cao trào kháng Nhật cứu nước",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Xô viết Nghệ - Tĩnh năm 1930-1931 là cao trào quần chúng rộng lớn, cung cấp kinh nghiệm cho Tổng khởi nghĩa.",
   },
   {
     id: "gki_c12_08",
@@ -2186,7 +2186,7 @@ const GKI_DATA = [
       "Câu 8: “Con đường của thanh niên chỉ có thể là con đường cách mạng là câu nói của chiến sĩ nào?",
     options: ["Trần Phú", "Nguyễn Đức Cảnh", "Võ Thị Sáu", "Lý Tự Trọng"],
     answer: 3,
-    explanation: "",
+    explanation: "Lý Tự Trọng nêu câu nói này trước khi hy sinh, thể hiện lựa chọn dứt khoát con đường cách mạng của thanh niên.",
   },
   {
     id: "gki_c12_09",
@@ -2196,7 +2196,7 @@ const GKI_DATA = [
       "Câu 9: “Hãy giữ vũng chí khí chiến đấu” là câu nói nổi tiếng của ai?",
     options: ["Trần Phú", "Nguyễn Đức Cảnh", "Võ Thị Sáu", "Lý Tự Trọng"],
     answer: 0,
-    explanation: "",
+    explanation: "Trần Phú căn dặn đồng chí “Hãy giữ vững chí khí chiến đấu” trước khi hy sinh năm 1931.",
   },
   {
     id: "gki_c12_10",
@@ -2211,7 +2211,7 @@ const GKI_DATA = [
       "Bọn phản động tay sai",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Đại hội VII Quốc tế Cộng sản xác định chủ nghĩa phát xít là kẻ thù chính, thúc đẩy mặt trận nhân dân chống phát xít.",
   },
   {
     id: "gki_c12_11",
@@ -2226,7 +2226,7 @@ const GKI_DATA = [
       "Mặt trận Phản đế Đông Dương",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Tháng 11/1938, mặt trận được đổi tên thành Mặt trận Thống nhất Dân chủ Đông Dương để phù hợp nhiệm vụ dân chủ.",
   },
   {
     id: "gki_c12_12",
@@ -2241,7 +2241,7 @@ const GKI_DATA = [
       "Đức tấn công Liên Xô",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Chiến tranh thế giới thứ hai bùng nổ khi Đức tấn công Ba Lan ngày 1/9/1939, dẫn tới Anh và Pháp tuyên chiến với Đức.",
   },
   {
     id: "gki_c12_13",
@@ -2255,7 +2255,7 @@ const GKI_DATA = [
       "Ngày 9/5/1945",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Quân Nhật tiến vào miền Bắc Việt Nam ngày 22/9/1940, mở đầu thời kỳ Pháp - Nhật cùng áp bức nhân dân.",
   },
   {
     id: "gki_c12_14",
@@ -2265,7 +2265,7 @@ const GKI_DATA = [
       "Câu 14: Nguyễn Ái Quốc trở về, trực tiếp lãnh đạo cách mạng Việt Nam vào thời gian nào?",
     options: ["22/12/1940", "28/1/1940", "28/1/1941", "19/5/1941"],
     answer: 2,
-    explanation: "",
+    explanation: "Nguyễn Ái Quốc trở về Pác Bó ngày 28/1/1941 để trực tiếp lãnh đạo cách mạng trong nước.",
   },
   {
     id: "gki_c12_15",
@@ -2280,7 +2280,7 @@ const GKI_DATA = [
       "HNTW 8 (5-1941)",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 8 tháng 5/1941 hoàn chỉnh chuyển hướng, đặt giải phóng dân tộc lên trên hết.",
   },
   {
     id: "gki_c12_16",
@@ -2295,7 +2295,7 @@ const GKI_DATA = [
       "Vừa chống đế quốc vừa chống phong kiến",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Khác với Cương lĩnh đầu tiên, Luận cương nhấn mạnh cách mạng ruộng đất và nhiệm vụ chống phong kiến; đáp án cần hiểu trong cách đặt trọng tâm của văn kiện.",
   },
   {
     id: "gki_c12_17",
@@ -2310,7 +2310,7 @@ const GKI_DATA = [
       "Nhà tù Côn Đảo",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Nhà tù Côn Đảo nổi tiếng với chế độ giam cầm, tra tấn hà khắc nên được gọi là “địa ngục trần gian”.",
   },
   {
     id: "gki_c12_18",
@@ -2325,7 +2325,7 @@ const GKI_DATA = [
       "Nguyễn Hữu Cảnh – Trịnh Đình Cửu",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Lê Hồng Phong và Nguyễn Thị Minh Khai tham dự Đại hội VII Quốc tế Cộng sản; Lê Hồng Phong được bầu vào Ban Chấp hành Quốc tế Cộng sản.",
   },
   {
     id: "gki_c12_19",
@@ -2340,7 +2340,7 @@ const GKI_DATA = [
       "22/9/1940 Nhật tấn công Việt Nam",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Đức tấn công Liên Xô tháng 6/1941 khiến Liên Xô tham chiến, làm thay đổi tương quan và mở rộng liên minh chống phát xít.",
   },
   {
     id: "gki_c12_20",
@@ -2355,7 +2355,7 @@ const GKI_DATA = [
       "Nhân dân Việt Nam - Đế quốc phát xít Pháp Nhật",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Khi Pháp và Nhật cùng áp bức Việt Nam, mâu thuẫn dân tộc chủ yếu là giữa nhân dân Việt Nam với khối đế quốc Pháp - Nhật.",
   },
   {
     id: "gki_c12_21",
@@ -2370,7 +2370,7 @@ const GKI_DATA = [
       "Nhân dân Việt Nam",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 8 xác định quyền lợi dân tộc giải phóng phải đặt cao hơn quyền lợi giai cấp trong tình thế mất nước.",
   },
   {
     id: "gki_c12_22",
@@ -2379,7 +2379,7 @@ const GKI_DATA = [
     question: "Câu 22: Nguyễn Ái Quốc đã trở về nước tại cột mốc nào?",
     options: ["Cột mốc 108", "Cột mốc 118", "Cột mốc 208", "Cột mốc 281"],
     answer: 0,
-    explanation: "",
+    explanation: "Nguyễn Ái Quốc về nước qua cột mốc 108 ở biên giới Việt - Trung để trực tiếp chỉ đạo phong trào.",
   },
   {
     id: "gki_c12_23",
@@ -2393,7 +2393,7 @@ const GKI_DATA = [
       "Mặt trận Dân tộc giải phóng Việt Nam",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Việt Minh là tên gọi tắt của Việt Nam Độc lập Đồng minh Hội, thành lập để tập hợp lực lượng cứu nước.",
   },
   {
     id: "gki_c12_24",
@@ -2408,7 +2408,7 @@ const GKI_DATA = [
       "Việt Minh và Cứu quốc quân",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Tháng 5/1945, Việt Nam Tuyên truyền Giải phóng quân hợp nhất với Cứu quốc quân thành Việt Nam Giải phóng quân.",
   },
   {
     id: "gki_c12_25",
@@ -2417,7 +2417,7 @@ const GKI_DATA = [
     question: "Câu 25: Mặt trận Việt Minh được thành lập vào thời gian nào?",
     options: ["25/10/1941", "19/5/1940", "19/5/1941", "25/10/1940"],
     answer: 2,
-    explanation: "",
+    explanation: "Mặt trận Việt Minh thành lập ngày 19/5/1941 theo quyết định của Hội nghị Trung ương 8.",
   },
   {
     id: "gki_c12_26",
@@ -2426,7 +2426,7 @@ const GKI_DATA = [
     question: "Câu 26: Sự kiện Nhật đảo chính Pháp xẩy ra khi nào?",
     options: ["09/03/1945", "12/03/1945", "09/05/1945", "19/08/1945"],
     answer: 0,
-    explanation: "",
+    explanation: "Nhật đảo chính Pháp ở Đông Dương vào đêm 9/3/1945, làm thay đổi kẻ thù trực tiếp của cách mạng.",
   },
   {
     id: "gki_c12_27",
@@ -2441,7 +2441,7 @@ const GKI_DATA = [
       "Pháp - Tưởng",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Sau đảo chính, Nhật độc chiếm Đông Dương nên trở thành kẻ thù chính, trực tiếp trước mắt.",
   },
   {
     id: "gki_c12_28",
@@ -2456,7 +2456,7 @@ const GKI_DATA = [
       "Xô Viết Nghệ Tĩnh (1930) thành công.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội I năm 1935 đánh dấu Đảng khôi phục được hệ thống tổ chức sau thời kỳ bị khủng bố.",
   },
   {
     id: "gki_c12_29",
@@ -2471,7 +2471,7 @@ const GKI_DATA = [
       "Bắc Giang, Hải Dương, Hà Tĩnh, Quảng Nam",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Bắc Giang, Hải Dương, Hà Tĩnh và Quảng Nam là những địa phương giành chính quyền sớm trong cao trào tháng Tám.",
   },
   {
     id: "gki_c12_30",
@@ -2486,7 +2486,7 @@ const GKI_DATA = [
       "Kết hợp đấu tranh chính trị và đấu tranh vũ trang",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Giai đoạn Mặt trận Dân chủ cho phép kết hợp hoạt động công khai, bí mật, hợp pháp và bất hợp pháp tùy điều kiện.",
   },
   {
     id: "gki_c12_31",
@@ -2496,7 +2496,7 @@ const GKI_DATA = [
       "Câu 31: Chương trình hành động của ĐCS Đông Dương được công bố vào thời gian nào?",
     options: ["Tháng 5/1932", "Tháng 6/1932", "Tháng 7/1932", "Tháng 8/1932"],
     answer: 1,
-    explanation: "",
+    explanation: "Chương trình hành động của Đảng Cộng sản Đông Dương được công bố tháng 6/1932 trong quá trình khôi phục phong trào.",
   },
   {
     id: "gki_c12_32",
@@ -2506,7 +2506,7 @@ const GKI_DATA = [
       "Câu 32: Cuộc tổng khởi nghĩa giành chính quyền tháng 8/1945 diễn ra trong thời gian bao lâu?",
     options: ["15 ngày", "20 ngày", "25 ngày", "30 ngày"],
     answer: 0,
-    explanation: "",
+    explanation: "Từ ngày 14 đến 28/8/1945, Tổng khởi nghĩa diễn ra nhanh trên cả nước, thường được tóm lược là 15 ngày.",
   },
   {
     id: "gki_c12_33",
@@ -2521,7 +2521,7 @@ const GKI_DATA = [
       "Cả a,b,c đều đúng",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Trong điều kiện Mặt trận Bình dân, khẩu hiệu trước mắt tập trung vào hòa bình, dân sinh và dân chủ, chưa phải ruộng đất hay độc lập.",
   },
   {
     id: "gki_c12_34",
@@ -2536,7 +2536,7 @@ const GKI_DATA = [
       "Quốc dân Đại hội tại Tân Trào (16/8/1945)",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Hội nghị toàn quốc của Đảng tại Tân Trào quyết định phát động tổng khởi nghĩa trước khi quân Đồng minh vào Đông Dương.",
   },
   {
     id: "gki_c12_35",
@@ -2551,7 +2551,7 @@ const GKI_DATA = [
       "Cả a,b,c đều sai",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Các hội nghị 1939-1941 chuyển trọng tâm sang giải phóng dân tộc vì nguy cơ mất nước trở thành cấp bách nhất.",
   },
   {
     id: "gki_c12_36",
@@ -2566,7 +2566,7 @@ const GKI_DATA = [
       "Việt Minh",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Việt Nam Giải phóng quân được thành lập tháng 5/1945 sau khi hợp nhất hai lực lượng vũ trang cách mạng.",
   },
   {
     id: "gki_c12_37",
@@ -2581,7 +2581,7 @@ const GKI_DATA = [
       "Chung quanh vấn đề chiến sách mới của Đảng (10/1936)",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Văn kiện năm 1936 điều chỉnh quan hệ giữa nhiệm vụ dân tộc và ruộng đất, không buộc giải phóng dân tộc phải gắn chặt ngay với cách mạng điền địa.",
   },
 
   // ================= NỘI DUNG ÔN TẬP CHƯƠNG 2-I (35 CÂU) =================
@@ -2598,7 +2598,7 @@ const GKI_DATA = [
       "Cải thiện đời sống cho nhân dân",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Chỉ thị Kháng chiến kiến quốc đặt lợi ích dân tộc và Tổ quốc lên trên hết để tập hợp toàn dân bảo vệ chính quyền mới.",
   },
   {
     id: "gki_c21_02",
@@ -2608,7 +2608,7 @@ const GKI_DATA = [
       "Câu 2: Quốc hội đầu tiên của nước ta được bầu vào thời gian nào?",
     options: ["6/1/1945", "6/1/1946", "6/1/1947", "3/11/1946"],
     answer: 1,
-    explanation: "",
+    explanation: "Cuộc tổng tuyển cử bầu Quốc hội đầu tiên diễn ra ngày 6/1/1946, tạo cơ sở chính danh cho nhà nước mới.",
   },
   {
     id: "gki_c21_03",
@@ -2623,7 +2623,7 @@ const GKI_DATA = [
       "Về sự thách thức của những người đứng đầu nhà nước VNDCCH non trẻ.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Cụm từ “ngàn cân treo sợi tóc” khái quát đồng thời các khó khăn kinh tế, chính trị và xã hội của nước Việt Nam mới.",
   },
   {
     id: "gki_c21_04",
@@ -2638,7 +2638,7 @@ const GKI_DATA = [
       "Chống giặc ngoại xâm",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Trong tình thế chính quyền còn non trẻ và nhiều lực lượng chống phá, củng cố chính quyền được xác định là nhiệm vụ trọng tâm.",
   },
   {
     id: "gki_c21_05",
@@ -2647,8 +2647,8 @@ const GKI_DATA = [
     question:
       "Câu 5: “Độc lập về chính trị, nhân nhượng về kinh tế là chủ trương Đảng đề ra nhằm đối phó với kẻ thù nào trong giai đoạn 1945-1946?",
     options: ["Nhật", "Pháp", "Tưởng", "Anh"],
-    answer: 2,
-    explanation: "",
+    answer: 1,
+    explanation: "Chủ trương giữ độc lập chính trị nhưng nhân nhượng về kinh tế được áp dụng khi hòa hoãn với Pháp theo Hiệp định Sơ bộ năm 1946.",
   },
   {
     id: "gki_c21_06",
@@ -2663,7 +2663,7 @@ const GKI_DATA = [
       "Chính trị, quân sự, binh vận",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Ba mũi giáp công kết hợp đấu tranh chính trị, quân sự và binh vận để làm suy yếu đối phương trên nhiều mặt.",
   },
   {
     id: "gki_c21_07",
@@ -2678,7 +2678,7 @@ const GKI_DATA = [
       "Địa chủ phong kiến phản động và can thiệp Mỹ",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Chính cương năm 1951 xác định đối tượng đấu tranh gồm thực dân Pháp, can thiệp Mỹ và lực lượng phong kiến phản động.",
   },
   {
     id: "gki_c21_08",
@@ -2693,7 +2693,7 @@ const GKI_DATA = [
       "Cả a,b,c đều đúng",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Đường lối kháng chiến được thể hiện nhất quán trong chỉ thị, lời kêu gọi và tác phẩm tổng kết, nên cả ba văn kiện đều đúng.",
   },
   {
     id: "gki_c21_09",
@@ -2708,7 +2708,7 @@ const GKI_DATA = [
       "Nửa phong kiến nửa thuộc địa",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Chính cương năm 1951 mô tả xã hội có tính chất dân chủ nhân dân, một phần thuộc địa và nửa phong kiến.",
   },
   {
     id: "gki_c21_10",
@@ -2723,7 +2723,7 @@ const GKI_DATA = [
       "ĐHĐB III (9/1960)",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Nghị quyết Trung ương 15 năm 1959 xác định con đường cách mạng miền Nam, mở đường cho phong trào tiến lên.",
   },
   {
     id: "gki_c21_11",
@@ -2738,7 +2738,7 @@ const GKI_DATA = [
       "Mục đích kháng chiến",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Toàn dân, toàn diện, lâu dài, tự lực cánh sinh là các phương châm tổ chức và tiến hành kháng chiến.",
   },
   {
     id: "gki_c21_12",
@@ -2753,7 +2753,7 @@ const GKI_DATA = [
       "Giữ vai trò quyết định nhất, bảo vệ căn cứ địa cả nước, hậu thuẫn cho CMDTDCND ở miền Nam nhanh chóng giành thắng lợi, thực hiện hoà bình thống nhất nước nhà.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Đại hội III xác định miền Bắc có vai trò quyết định nhất đối với cách mạng cả nước và là hậu phương cho miền Nam.",
   },
   {
     id: "gki_c21_13",
@@ -2763,7 +2763,7 @@ const GKI_DATA = [
       "Câu 13: Mỹ đã áp dụng ở miền Nam Việt Nam bao nhiêu chiến lược chiến tranh (1954-1975)?",
     options: ["2 chiến lược", "3 chiến lược", "4 chiến lược", "5 chiến lược"],
     answer: 2,
-    explanation: "",
+    explanation: "Mỹ triển khai bốn chiến lược chính ở miền Nam: chiến tranh đơn phương, đặc biệt, cục bộ và Việt Nam hóa chiến tranh.",
   },
   {
     id: "gki_c21_14",
@@ -2778,7 +2778,7 @@ const GKI_DATA = [
       "Kinh tế- văn hoá- chính trị",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Ba vùng chiến lược là thành thị, nông thôn đồng bằng và rừng núi; mỗi vùng có hình thức đấu tranh phù hợp.",
   },
   {
     id: "gki_c21_15",
@@ -2793,7 +2793,7 @@ const GKI_DATA = [
       "Cả a, b,c đều sai",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Việt Nam hóa chiến tranh tăng cường quân đội Sài Gòn, để người Việt Nam ở phía Mỹ tiến hành chiến tranh với người Việt Nam.",
   },
   {
     id: "gki_c21_16",
@@ -2808,7 +2808,7 @@ const GKI_DATA = [
       "Quân đội Anh",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Chỉ thị Kháng chiến kiến quốc xác định thực dân Pháp là kẻ thù chính vì Pháp quay lại xâm lược Nam Bộ.",
   },
   {
     id: "gki_c21_17",
@@ -2818,7 +2818,7 @@ const GKI_DATA = [
       "Câu 17: Lời kêu gọi toàn quốc kháng chiến (Hồ Chí Minh) đã được phát đi trên sóng radio ở phạm vi toàn quốc vào thời gian nào?",
     options: ["19/12/1946", "20/12/1946", "22/12/1946", "25/12/1946"],
     answer: 1,
-    explanation: "",
+    explanation: "Lời kêu gọi được phát trên Đài Tiếng nói Việt Nam vào tối 20/12/1946, sau khi kháng chiến toàn quốc bùng nổ.",
   },
   {
     id: "gki_c21_18",
@@ -2833,7 +2833,7 @@ const GKI_DATA = [
       "Chiến dịch Điện Biên Phủ (1954)",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Chiến thắng Biên giới năm 1950 giúp quân đội Việt Nam giành quyền chủ động chiến lược trên chiến trường chính Bắc Bộ.",
   },
   {
     id: "gki_c21_19",
@@ -2843,7 +2843,7 @@ const GKI_DATA = [
       "Câu 19: Mỹ đã chính thức can thiệp vào cuộc chiến tranh Việt Nam ở thời gian nào?",
     options: ["1950", "1951", "1952", "1953"],
     answer: 0,
-    explanation: "",
+    explanation: "Năm 1950, Mỹ bắt đầu viện trợ quân sự và kinh tế cho Pháp, đánh dấu sự can thiệp trực tiếp hơn vào chiến tranh Đông Dương.",
   },
   {
     id: "gki_c21_20",
@@ -2858,7 +2858,7 @@ const GKI_DATA = [
       "Hội những người nghiên cứu chủ nghĩa Mác ở Đông Dương",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Đại hội II năm 1951 quyết định Đảng ra hoạt động công khai ở Việt Nam với tên Đảng Lao động Việt Nam.",
   },
   {
     id: "gki_c21_21",
@@ -2873,7 +2873,7 @@ const GKI_DATA = [
       "Hiệp định Thượng Hải",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Thắng lợi Điện Biên Phủ buộc Pháp đàm phán và dẫn tới Hiệp định Genève năm 1954.",
   },
   {
     id: "gki_c21_22",
@@ -2883,7 +2883,7 @@ const GKI_DATA = [
       'Câu 22: “Bây giờ chúng ta có thể nhìn thấy rõ chiến thắng (ở Việt Nam) giống như nhìn thấy ánh sáng cuối đường hầm". Đây là câu nói của ai?',
     options: ["Hồ Chí Minh", "Võ Nguyên Giáp", "Salan", "Navarre"],
     answer: 3,
-    explanation: "",
+    explanation: "Câu nói về “ánh sáng cuối đường hầm” thường được gắn với tướng Pháp Henri Navarre khi đánh giá tình hình chiến tranh.",
   },
   {
     id: "gki_c21_23",
@@ -2898,7 +2898,7 @@ const GKI_DATA = [
       "Một Đảng lãnh đạo hai cuộc cách mạng khác nhau, ở hai miền đất nước có 2 chế độ chính trị khác nhau",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Sau tháng 7/1954, một Đảng lãnh đạo hai nhiệm vụ cách mạng khác nhau trong hai miền có chế độ chính trị khác nhau.",
   },
   {
     id: "gki_c21_24",
@@ -2913,7 +2913,7 @@ const GKI_DATA = [
       "Chiến tranh Việt Nam hoá",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đạo luật 10/59 được ban hành trong thời kỳ Mỹ - chính quyền Sài Gòn đàn áp phong trào bằng chiến lược chiến tranh đơn phương.",
   },
   {
     id: "gki_c21_25",
@@ -2928,7 +2928,7 @@ const GKI_DATA = [
       "Chiến tranh Việt Nam hoá",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Ấp chiến lược là biện pháp dồn dân, tách quần chúng khỏi lực lượng cách mạng, tiêu biểu cho chiến tranh đặc biệt.",
   },
   {
     id: "gki_c21_26",
@@ -2937,7 +2937,7 @@ const GKI_DATA = [
     question: "Câu 26: Vĩ tuyến 17 thuộc tỉnh nào sau đây?",
     options: ["Quảng Bình", "Quảng Trị", "Thừa Thiên Huế", "Đà Nẵng"],
     answer: 1,
-    explanation: "",
+    explanation: "Vĩ tuyến 17 chạy gần sông Bến Hải, thuộc tỉnh Quảng Trị.",
   },
   {
     id: "gki_c21_27",
@@ -2952,7 +2952,7 @@ const GKI_DATA = [
       "Thêm bạn bớt thù",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "“Thêm bạn bớt thù” phản ánh sách lược ngoại giao nhằm tranh thủ lực lượng có thể tranh thủ và hạn chế đối thủ.",
   },
   {
     id: "gki_c21_28",
@@ -2962,7 +2962,7 @@ const GKI_DATA = [
       "Câu 28: Đảng Cộng sản Đông Dương đã ra thông cáo tự ý giải tán vào thời gian nào?",
     options: ["06/01/1945", "11/11/1945", "19/05/1945", "06/03/946"],
     answer: 1,
-    explanation: "",
+    explanation: "Ngày 11/11/1945, Đảng Cộng sản Đông Dương thông báo tự giải tán trên danh nghĩa để tránh sự chống phá, nhưng vẫn duy trì vai trò lãnh đạo.",
   },
   {
     id: "gki_c21_29",
@@ -2977,7 +2977,7 @@ const GKI_DATA = [
       "Đế quốc Mỹ",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Đảng hòa hoãn có nguyên tắc với quân Tưởng để tập trung đối phó thực dân Pháp và lợi dụng mâu thuẫn giữa các đối thủ.",
   },
   {
     id: "gki_c21_30",
@@ -2987,7 +2987,7 @@ const GKI_DATA = [
       'Câu 30: Hoàn thành nhận định sau: “Chúng ta cần .... để xây dựng nước nhà, cho nên chúng ta đã ép lòng mà nhân nhượng đễ giữ " (Hồ Chí Minh)?',
     options: ["Thời gian", "Hoà bình", "Lực lượng", "Độc lập"],
     answer: 1,
-    explanation: "",
+    explanation: "Hồ Chí Minh nhấn mạnh cần hòa bình để xây dựng đất nước, giải thích vì sao phải nhân nhượng có nguyên tắc.",
   },
   {
     id: "gki_c21_31",
@@ -2996,8 +2996,8 @@ const GKI_DATA = [
     question:
       'Câu 31: Phương châm tác chiến: "Tích cực, chủ động, cơ động và linh hoạt; đánh ăn chắc, tiến ăn chắc, chắc thắng thì đánh cho kì thắng, không chắc thắng thì kiên quyết không đánh" đã được Đảng ta sử dụng trong giai đoạn nào?',
     options: ["1945-1946", "1946-1948", "1947-1951", "1951-1954"],
-    answer: 1,
-    explanation: "",
+    answer: 3,
+    explanation: "Phương châm “đánh chắc, tiến chắc” gắn với chiến dịch Điện Biên Phủ năm 1954, thuộc giai đoạn 1951-1954.",
   },
   {
     id: "gki_c21_32",
@@ -3012,7 +3012,7 @@ const GKI_DATA = [
       "HNTW 15 (1959)",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 6 tháng 7/1954 nhận định đế quốc Mỹ trở thành kẻ thù chính của nhân dân Việt Nam.",
   },
   {
     id: "gki_c21_33",
@@ -3021,7 +3021,7 @@ const GKI_DATA = [
     question: "Câu 33: Chiến dịch Hồ Chí Minh đã toàn thắng vào thời gian nào?",
     options: ["07/05/1954", "30/08/1945", "30/04/1975", "30/12/1972"],
     answer: 2,
-    explanation: "",
+    explanation: "Chiến dịch Hồ Chí Minh kết thúc thắng lợi ngày 30/4/1975, giải phóng Sài Gòn và hoàn thành giải phóng miền Nam.",
   },
   {
     id: "gki_c21_34",
@@ -3035,7 +3035,7 @@ const GKI_DATA = [
       "Hiệp định Mỹ- Việt",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Hiệp định Paris năm 1973 quy định Mỹ rút quân và chấm dứt can thiệp quân sự trực tiếp tại Việt Nam.",
   },
   {
     id: "gki_c21_35",
@@ -3050,7 +3050,7 @@ const GKI_DATA = [
       "Sự kết hợp các hình thức đấu tranh khéo léo, lợi dụng thiên thời- địa lợi- nhân hoà",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Chính cương năm 1951 xác định lực lượng cách mạng rộng rãi, trong đó có công nhân, nông dân, tiểu tư sản và tư sản dân tộc.",
   },
 ];
 
@@ -3069,7 +3069,7 @@ const CKI_PART1_DATA = [
       "Hà Giang, Nam Định, Ninh Bình, Gia Lai.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Bắc Giang, Hải Dương, Hà Tĩnh và Quảng Nam thuộc nhóm địa phương giành chính quyền sớm trong cao trào tháng Tám.",
   },
   {
     id: "cki_ss_97",
@@ -3084,7 +3084,7 @@ const CKI_PART1_DATA = [
       "Sự lãnh đạo của Đảng Cộng sản Việt Nam.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Đảng đề ra đường lối và tổ chức lực lượng khởi nghĩa trên toàn quốc; đây là nhân tố quyết định để thắng lợi diễn ra đồng loạt.",
   },
   {
     id: "cki_ss_98",
@@ -3099,7 +3099,7 @@ const CKI_PART1_DATA = [
       "Nước Việt Nam từ một nước thuộc địa trở thành một quốc gia độc lập có chủ quyền",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Cách mạng Tháng Tám giành chính quyền trong nước, không buộc Pháp công nhận chủ quyền; sự công nhận quốc tế liên quan các hiệp định sau này.",
   },
   {
     id: "cki_ss_99",
@@ -3114,7 +3114,7 @@ const CKI_PART1_DATA = [
       "Bao gồm tất cả các phương án.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Độc lập, chính quyền về tay nhân dân và Đảng trở thành đảng cầm quyền đều là thuận lợi sau cách mạng, nên chọn tổng hợp.",
   },
   {
     id: "cki_ss_100",
@@ -3129,7 +3129,7 @@ const CKI_PART1_DATA = [
       "Ngày 9/3/1945.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Chính phủ lâm thời họp phiên đầu tiên ngày 3/9/1945, một ngày sau lễ tuyên bố độc lập.",
   },
   {
     id: "cki_ss_101",
@@ -3144,7 +3144,7 @@ const CKI_PART1_DATA = [
       "Ngày 2/9/1946.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Ngày 23/9/1945, quân Pháp nổ súng ở Sài Gòn, mở đầu cuộc xâm lược Việt Nam lần thứ hai.",
   },
   {
     id: "cki_ss_102",
@@ -3159,7 +3159,7 @@ const CKI_PART1_DATA = [
       "Cải cách ruộng đất.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Chỉ thị Kháng chiến kiến quốc đề ra đường lối đối phó tình thế sau Cách mạng Tháng Tám, kết hợp xây dựng chính quyền với bảo vệ độc lập.",
   },
   {
     id: "cki_ss_103",
@@ -3174,7 +3174,7 @@ const CKI_PART1_DATA = [
       "Ngày 25/11/1945.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Ban Chấp hành Trung ương ban hành Chỉ thị Kháng chiến kiến quốc ngày 25/11/1945.",
   },
   {
     id: "cki_ss_104",
@@ -3189,7 +3189,7 @@ const CKI_PART1_DATA = [
       "“Thư gửi đồng bào Nam bộ, chiến sĩ ở tiền tuyến và Uỷ ban hành chính Nam bộ (10/3/1946).",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Câu trích về chân lý Nam Bộ thuộc thư Hồ Chí Minh gửi đồng bào Nam Bộ ngày 1/6/1946.",
   },
   {
     id: "cki_ss_105",
@@ -3204,7 +3204,7 @@ const CKI_PART1_DATA = [
       "Công việc khẩn cấp bây giờ (1946).",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Lời kêu gọi toàn quốc kháng chiến ngày 19/12/1946 nêu quyết tâm hy sinh để bảo vệ độc lập.",
   },
   {
     id: "cki_ss_106",
@@ -3219,7 +3219,7 @@ const CKI_PART1_DATA = [
       "Võ Nguyên Giáp.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Phạm Văn Đồng dẫn đầu phái đoàn Việt Nam Dân chủ Cộng hòa dự Hội nghị Fontainebleau năm 1946.",
   },
   {
     id: "cki_ss_107",
@@ -3229,7 +3229,7 @@ const CKI_PART1_DATA = [
       'Câu 107. "Độc lập về chính trị, nhân nhượng về kinh tế" là chủ trương Đảng đề ra trong Chỉ thị Kháng chiến kiến quốc (1945) nhằm đối phó với kẻ thù nào?',
     options: ["Pháp.", "Nhật.", "Anh.", "Tưởng Giới Thạch."],
     answer: 0,
-    explanation: "",
+    explanation: "Chủ trương nhân nhượng kinh tế nhưng giữ độc lập chính trị nhằm hòa hoãn với Pháp trong Hiệp định Sơ bộ tháng 3/1946.",
   },
   {
     id: "cki_ss_108",
@@ -3244,7 +3244,7 @@ const CKI_PART1_DATA = [
       "Tháng 11/1948.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Quốc hội khóa I thông qua Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hòa vào tháng 11/1946.",
   },
   {
     id: "cki_ss_109",
@@ -3259,7 +3259,7 @@ const CKI_PART1_DATA = [
       "Anh hùng lao động.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Danh hiệu “Thành đồng Tổ quốc” ghi nhận tinh thần chiến đấu của đồng bào Nam Bộ trong kháng chiến.",
   },
   {
     id: "cki_ss_110",
@@ -3274,7 +3274,7 @@ const CKI_PART1_DATA = [
       "Giàn hòa với Pháp.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Hiệp ước Hoa - Pháp khiến quân Tưởng rút, nên Đảng chủ trương tạm hòa với Pháp để tránh cùng lúc đối đầu nhiều lực lượng.",
   },
   {
     id: "cki_ss_111",
@@ -3289,7 +3289,7 @@ const CKI_PART1_DATA = [
       "Hiệp định Giơnevơ (21/7/1954).",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Hiệp ước Hoa - Pháp được ký tại Trùng Khánh ngày 28/2/1946, làm thay đổi tương quan và buộc ta điều chỉnh sách lược.",
   },
   {
     id: "cki_ss_112",
@@ -3304,7 +3304,7 @@ const CKI_PART1_DATA = [
       "Đấu tranh chống xâm lược, hoàn thành công cuộc giải phóng dân tộc.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Đại hội II xác định nhiệm vụ trước hết là kháng chiến chống xâm lược, hoàn thành giải phóng dân tộc.",
   },
   {
     id: "cki_ss_113",
@@ -3319,7 +3319,7 @@ const CKI_PART1_DATA = [
       "Tất cả các phương án đều sai.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 5 năm 1953 chủ trương giảm tô, giảm tức và tiến hành cải cách ruộng đất để thực hiện người cày có ruộng.",
   },
   {
     id: "cki_ss_114",
@@ -3334,7 +3334,7 @@ const CKI_PART1_DATA = [
       "Quân đội Mỹ.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Chỉ thị Kháng chiến kiến quốc xác định thực dân Pháp là kẻ thù chính vì chúng đã quay lại xâm lược.",
   },
   {
     id: "cki_ss_115",
@@ -3349,7 +3349,7 @@ const CKI_PART1_DATA = [
       "Phong kiến phản động và đế quốc Pháp.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Chính cương năm 1951 xác định chủ nghĩa đế quốc xâm lược, cụ thể là Pháp và lực lượng can thiệp Mỹ, là đối tượng chính.",
   },
   {
     id: "cki_ss_116",
@@ -3364,7 +3364,7 @@ const CKI_PART1_DATA = [
       "Việt Nam độc lập",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Khẩu hiệu “Dân tộc trên hết, Tổ quốc trên hết” đặt nhiệm vụ bảo vệ nền độc lập lên trước các lợi ích khác.",
   },
   {
     id: "cki_ss_117",
@@ -3379,7 +3379,7 @@ const CKI_PART1_DATA = [
       "Tất cả các phương án đều sai.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Chính cương năm 1951 phản ánh đồng thời tính chất dân chủ nhân dân, một phần thuộc địa và nửa phong kiến của xã hội.",
   },
   {
     id: "cki_ss_118",
@@ -3389,12 +3389,12 @@ const CKI_PART1_DATA = [
       "Câu 118.Tại Đại hội đại biểu toàn quốc lần thứ II (2/1951), Đảng xác định động lực của cách mạng Việt Nam gồm những giai cấp, tầng lớp nào?",
     options: [
       "Công nhân, tiểu tư sản, trí thức.",
-      "Công nhân, nông dân, lao động trí thức.",
+      "Công nhân, nông dân, tiểu tư sản, tư sản dân tộc và địa chủ yêu nước, tiến bộ.",
       "Công nhân, nông dân, tiểu tư sản thành thị.",
       "Công nhân, nông dân, địa chủ yêu nước.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Đại hội xác định động lực cách mạng gồm công nhân, nông dân, tiểu tư sản, tư sản dân tộc và địa chủ yêu nước, tiến bộ.",
   },
   {
     id: "cki_ss_119",
@@ -3409,7 +3409,7 @@ const CKI_PART1_DATA = [
       "Chiến dịch Điện Biên Phủ (1954).",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Thắng lợi Điện Biên Phủ làm phá sản kế hoạch Nava và buộc Pháp đàm phán tại Genève.",
   },
   {
     id: "cki_ss_120",
@@ -3419,7 +3419,7 @@ const CKI_PART1_DATA = [
       "Câu 120.Đại hội đại biểu toàn quốc lần thứ II (2/1951) đã quyết định bầu ai làm Tổng Bí thư?",
     options: ["Nguyễn Ái Quốc.", "Trường Chinh.", "Lê Duẩn.", "Lê Hồng Phong."],
     answer: 1,
-    explanation: "",
+    explanation: "Đại hội II năm 1951 bầu Trường Chinh làm Tổng Bí thư.",
   },
   {
     id: "cki_ss_121",
@@ -3434,7 +3434,7 @@ const CKI_PART1_DATA = [
       "Đảng tuyên bố tự ý giải tán",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Đại hội II quyết định đưa Đảng ra hoạt động công khai ở Việt Nam với tên Đảng Lao động Việt Nam.",
   },
   {
     id: "cki_ss_122",
@@ -3449,7 +3449,7 @@ const CKI_PART1_DATA = [
       "Tổng kết Kháng chiến chống Pháp của Đảng Cộng Sản Việt Nam.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Chính cương của Đảng Lao động Việt Nam năm 1951 phân tích ba tính chất của xã hội Việt Nam trong kháng chiến.",
   },
   {
     id: "cki_ss_123",
@@ -3464,7 +3464,7 @@ const CKI_PART1_DATA = [
       "Tất cả các phương án đều sai.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Đại hội II quyết định mỗi nước Việt Nam, Lào và Campuchia có một đảng riêng để phù hợp yêu cầu cách mạng từng nước.",
   },
   {
     id: "cki_ss_124",
@@ -3479,7 +3479,7 @@ const CKI_PART1_DATA = [
       "Hồ Chí Minh.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Phạm Văn Đồng dẫn đầu đoàn Việt Nam tại Hội nghị Genève năm 1954 về Đông Dương.",
   },
   {
     id: "cki_ss_125",
@@ -3494,7 +3494,7 @@ const CKI_PART1_DATA = [
       "chính sách khoán sản phẩm trong nông nghiệp.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 5 tháng 11/1953 thông qua Cương lĩnh ruộng đất, chuẩn bị thực hiện cải cách ruộng đất.",
   },
   {
     id: "cki_ss_126",
@@ -3509,7 +3509,7 @@ const CKI_PART1_DATA = [
       "Kháng chiến toàn dân.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Kháng chiến lâu dài vừa làm tiêu hao lực lượng địch, vừa tạo thời gian xây dựng và phát triển lực lượng ta.",
   },
   {
     id: "cki_ss_127",
@@ -3524,7 +3524,7 @@ const CKI_PART1_DATA = [
       "Cơ động, chủ động, linh hoạt.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Trước hệ thống phòng thủ mạnh ở Điện Biên Phủ, Võ Nguyên Giáp đổi từ đánh nhanh thắng nhanh sang đánh chắc, tiến chắc.",
   },
   {
     id: "cki_ss_128",
@@ -3539,7 +3539,7 @@ const CKI_PART1_DATA = [
       "Thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Chiến thắng Điện Biên Phủ năm 1954 đánh bại tập đoàn cứ điểm và góp phần làm sụp đổ chủ nghĩa thực dân cũ.",
   },
   {
     id: "cki_ss_129",
@@ -3554,7 +3554,7 @@ const CKI_PART1_DATA = [
       "Hiệp định Geneve về chấm dứt chiến tranh ở ba nước Đông Dương Việt Nam.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Tên đầy đủ của văn kiện là Hiệp định Genève về chấm dứt chiến tranh, lập lại hòa bình ở Đông Dương.",
   },
   {
     id: "cki_ss_130",
@@ -3569,7 +3569,7 @@ const CKI_PART1_DATA = [
       "Hội nghị Trung ương 9 mở rộng (4/1956).",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 6 tháng 7/1954 xác định đế quốc Mỹ là kẻ thù chính của nhân dân Việt Nam.",
   },
   {
     id: "cki_ss_131",
@@ -3579,7 +3579,7 @@ const CKI_PART1_DATA = [
       "Câu 131. Ai đã dự thảo Đề cương cách mạng Việt Nam ở miền Nam (8/1956)?",
     options: ["Hồ Chí Minh.", "Võ Nguyên Giáp.", "Trường Chinh.", "Lê Duẩn."],
     answer: 3,
-    explanation: "",
+    explanation: "Lê Duẩn dự thảo Đề cương cách mạng Việt Nam ở miền Nam năm 1956, phân tích tình hình và đề xuất đường lối đấu tranh.",
   },
   {
     id: "cki_ss_132",
@@ -3594,7 +3594,7 @@ const CKI_PART1_DATA = [
       "Bao gồm tất cả các đáp án.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Giai đoạn 1954-1975 có hai miền với nhiệm vụ khác nhau, cùng hướng tới thống nhất đất nước; các phương án đều mô tả đặc điểm đó.",
   },
   {
     id: "cki_ss_133",
@@ -3609,7 +3609,7 @@ const CKI_PART1_DATA = [
       "kết hợp đánh lớn, đánh vừa, đánh nhỏ.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Nghị quyết Trung ương 15 xác định bạo lực cách mạng, kết hợp đấu tranh chính trị với đấu tranh vũ trang, là con đường ở miền Nam.",
   },
   {
     id: "cki_ss_134",
@@ -3624,7 +3624,7 @@ const CKI_PART1_DATA = [
       "mở đường cho từ đấu tranh chính trị sang đấu tranh vũ trang trên phạm vi cả nước.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Nghị quyết Trung ương 15 tháo gỡ bế tắc về đường lối, tạo điều kiện để cách mạng miền Nam chuyển sang thế tiến công.",
   },
   {
     id: "cki_ss_135",
@@ -3638,7 +3638,7 @@ const CKI_PART1_DATA = [
       "Tua 2 (Tây Ninh).",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Phong trào Đồng Khởi bùng lên mạnh đầu tiên tại Mỏ Cày, Bến Tre, đầu năm 1960.",
   },
   {
     id: "cki_ss_136",
@@ -3653,7 +3653,7 @@ const CKI_PART1_DATA = [
       "Tháng 02/1966, Sài Gòn.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Mặt trận Dân tộc Giải phóng miền Nam Việt Nam thành lập ngày 20/12/1960 tại Tây Ninh.",
   },
   {
     id: "cki_ss_137",
@@ -3668,7 +3668,7 @@ const CKI_PART1_DATA = [
       "Bao gồm tất cả các đáp án.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Đại hội III xác định đồng thời xây dựng chủ nghĩa xã hội ở miền Bắc và tiến hành cách mạng dân tộc dân chủ ở miền Nam.",
   },
   {
     id: "cki_ss_138",
@@ -3683,7 +3683,7 @@ const CKI_PART1_DATA = [
       "Ngày 17/7/1966.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Hồ Chí Minh nêu khẩu hiệu “Không có gì quý hơn độc lập, tự do” trong lời kêu gọi ngày 17/7/1966.",
   },
   {
     id: "cki_ss_139",
@@ -3698,7 +3698,7 @@ const CKI_PART1_DATA = [
       "Đường Quốc lộ 1A.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Đường Trường Sơn nối hậu phương miền Bắc với chiến trường miền Nam, vận chuyển lực lượng và vật chất trong kháng chiến.",
   },
   {
     id: "cki_ss_140",
@@ -3713,7 +3713,7 @@ const CKI_PART1_DATA = [
       "Bao gồm tất cả các đáp án.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Nhiều chiến thắng và phong trào trên các chiến trường cùng làm thất bại chiến tranh cục bộ, nên đáp án tổng hợp là phù hợp.",
   },
   {
     id: "cki_ss_141",
@@ -3728,7 +3728,7 @@ const CKI_PART1_DATA = [
       "Kinh tế – văn hóa – chính trị.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Ba mũi giáp công phối hợp quân sự, chính trị và binh vận để tác động đồng thời lên quân đội, chính quyền và binh lính đối phương.",
   },
   {
     id: "cki_ss_142",
@@ -3743,7 +3743,7 @@ const CKI_PART1_DATA = [
       "Chiến tranh đặc biệt, chiến tranh cục bộ, chiến tranh phá hoại.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Học thuyết phản ứng linh hoạt được triển khai qua chiến tranh đặc biệt, chiến tranh cục bộ và Việt Nam hóa chiến tranh.",
   },
   {
     id: "cki_ss_143",
@@ -3758,7 +3758,7 @@ const CKI_PART1_DATA = [
       "Chiến tranh Việt Nam hóa.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Ấp chiến lược nhằm gom dân, tách cách mạng khỏi cơ sở quần chúng; đây là thủ đoạn điển hình của chiến tranh đặc biệt.",
   },
   {
     id: "cki_ss_144",
@@ -3773,7 +3773,7 @@ const CKI_PART1_DATA = [
       "Việt Nam hóa chiến tranh.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Từ năm 1965, chính quyền Johnson đưa quân Mỹ và đồng minh trực tiếp tham chiến, mở chiến tranh cục bộ.",
   },
   {
     id: "cki_ss_145",
@@ -3788,7 +3788,7 @@ const CKI_PART1_DATA = [
       "Đêm Mùng một, rạng sáng Mùng hai (âm lịch) Tết Mậu Thân.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Tổng tiến công Mậu Thân mở màn đêm giao thừa, từ đêm 30 rạng ngày 31/1/1968.",
   },
   {
     id: "cki_ss_146",
@@ -3803,7 +3803,7 @@ const CKI_PART1_DATA = [
       "Lê Đức Thọ.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Nguyễn Thị Bình là trưởng đoàn đại biểu Mặt trận Dân tộc Giải phóng miền Nam tại đàm phán Paris.",
   },
   {
     id: "cki_ss_147",
@@ -3813,7 +3813,7 @@ const CKI_PART1_DATA = [
       "Câu 147. Trận “Điện Biên Phủ trên không” là chiến thắng oanh liệt của quân và dân miền Bắc diễn ra ở đâu?",
     options: ["Lai Châu.", "Quảng Trị.", "Hà Nội.", "Đà Nẵng."],
     answer: 2,
-    explanation: "",
+    explanation: "“Điện Biên Phủ trên không” tháng 12/1972 diễn ra chủ yếu trên bầu trời Hà Nội và một số địa phương miền Bắc.",
   },
   {
     id: "cki_ss_148",
@@ -3828,7 +3828,7 @@ const CKI_PART1_DATA = [
       "Chiến dịch Phước Long.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Thắng lợi Tây Nguyên làm thay đổi nhanh cục diện, khiến Bộ Chính trị quyết tâm giải phóng miền Nam ngay trong năm 1975.",
   },
   {
     id: "cki_ss_149",
@@ -3843,7 +3843,7 @@ const CKI_PART1_DATA = [
       "Chiến dịch Phước Long.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Sau thắng lợi Huế - Đà Nẵng, thời cơ chiến lược chín muồi nên Bộ Chính trị quyết tâm giải phóng miền Nam trước tháng 5/1975.",
   },
   {
     id: "cki_ss_150",
@@ -3858,7 +3858,7 @@ const CKI_PART1_DATA = [
       "Từ 04/3/1975 đến 2/5/1975.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Đợt tổng tiến công mùa Xuân bắt đầu từ ngày 4/3 và kết thúc ngày 2/5/1975 theo mốc của câu hỏi.",
   },
   {
     id: "cki_ss_151",
@@ -3873,7 +3873,7 @@ const CKI_PART1_DATA = [
       "Độc lập, chủ quyền, hạnh phúc.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Điều 1 Hiệp định Paris yêu cầu Hoa Kỳ và các nước tôn trọng độc lập, chủ quyền và thống nhất của Việt Nam.",
   },
   {
     id: "cki_ss_152",
@@ -3888,7 +3888,7 @@ const CKI_PART1_DATA = [
       "Bao gồm tất cả các đáp án.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Thắng lợi năm 1975 tạo cú đánh lớn vào chủ nghĩa thực dân mới, cổ vũ phong trào giải phóng dân tộc.",
   },
   {
     id: "cki_ss_153",
@@ -3902,7 +3902,7 @@ const CKI_PART1_DATA = [
       "Bao gồm tất cả các đáp án.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Các phương án cùng nêu điều kiện cần cho cách mạng thắng lợi, nên lựa chọn bao gồm tất cả.",
   },
   {
     id: "cki_ss_154",
@@ -3917,7 +3917,7 @@ const CKI_PART1_DATA = [
       "Các mô hình xã hội chủ nghĩa đang thực thi ở các nước xã hội chủ nghĩa đã có những nhược điểm, sai lầm; hơn nữa, điều kiện, hoàn cảnh nước ta không hoàn toàn giống các nước đó nên khó cho ta vận dụng.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Miền Bắc đi lên chủ nghĩa xã hội từ nền sản xuất nhỏ, nông nghiệp lạc hậu và không trải qua giai đoạn tư bản chủ nghĩa.",
   },
   {
     id: "cki_ss_155",
@@ -3932,7 +3932,7 @@ const CKI_PART1_DATA = [
       "phát triển công nghiệp và thương mại.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Kế hoạch ba năm 1955-1957 ưu tiên khôi phục sản xuất, nhất là nông nghiệp, đồng thời tiến hành cải cách ruộng đất.",
   },
   {
     id: "cki_ss_156",
@@ -3947,7 +3947,7 @@ const CKI_PART1_DATA = [
       "Miền Nam là chiến trường, miền Bắc là hậu phương.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Trong kháng chiến chống Mỹ, miền Nam là tiền tuyến trực tiếp, còn miền Bắc là hậu phương lớn chi viện.",
   },
   {
     id: "cki_ss_157",
@@ -3962,7 +3962,7 @@ const CKI_PART1_DATA = [
       "Miền Bắc trở thành căn cứ địa và hậu phương cách mạng cả nước.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Kế hoạch năm năm 1961-1965 được xây dựng sau khi miền Bắc hoàn thành cải tạo xã hội chủ nghĩa giai đoạn 1958-1960.",
   },
   {
     id: "cki_ss_158",
@@ -3977,7 +3977,7 @@ const CKI_PART1_DATA = [
       "Thắng lợi của sự nghiệp đổi mới và từng bước quá độ lên chủ nghĩa xã hội.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Thắng lợi kháng chiến chống Pháp năm 1945-1954, đỉnh cao là Điện Biên Phủ, mở đầu sự tan rã của chủ nghĩa thực dân cũ.",
   },
   {
     id: "cki_ss_159",
@@ -3992,7 +3992,7 @@ const CKI_PART1_DATA = [
       "Thắng lợi của sự nghiệp đổi mới và từng bước quá độ lên chủ nghĩa xã hội.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Thắng lợi chống Mỹ năm 1975 kết thúc cách mạng dân tộc dân chủ trên cả nước, mở ra thời kỳ thống nhất đi lên chủ nghĩa xã hội.",
   },
   {
     id: "cki_ss_160",
@@ -4007,7 +4007,7 @@ const CKI_PART1_DATA = [
       "Thắng lợi của sự nghiệp đổi mới và từng bước quá độ lên chủ nghĩa xã hội.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Thắng lợi chống Mỹ thể hiện sức mạnh của ý chí độc lập dân tộc và sự chi viện của miền Bắc xã hội chủ nghĩa.",
   },
   {
     id: "cki_ss_161",
@@ -4022,7 +4022,7 @@ const CKI_PART1_DATA = [
       "Bao gồm tất cả các đáp án.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Các bài học về đường lối, đoàn kết, dựa vào nhân dân và kết hợp sức mạnh dân tộc với quốc tế đều xuyên suốt cách mạng.",
   },
   {
     id: "cki_ss_162",
@@ -4037,7 +4037,7 @@ const CKI_PART1_DATA = [
       "Trường Chinh.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Quốc hội thống nhất khóa VI bầu Tôn Đức Thắng làm Chủ tịch nước.",
   },
   {
     id: "cki_ss_163",
@@ -4052,7 +4052,7 @@ const CKI_PART1_DATA = [
       "Trường Chinh.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Quốc hội thống nhất khóa VI bầu Phạm Văn Đồng làm Thủ tướng Chính phủ.",
   },
   {
     id: "cki_ss_164",
@@ -4067,7 +4067,7 @@ const CKI_PART1_DATA = [
       "Tháng 12/1986.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Sau khi miền Nam được giải phóng tháng 4/1975, cách mạng xã hội chủ nghĩa được triển khai trên phạm vi cả nước.",
   },
   {
     id: "cki_ss_165",
@@ -4077,7 +4077,7 @@ const CKI_PART1_DATA = [
       "Câu 165. Hội nghị Hiệp thương chính trị giữa đoàn đại biểu miền Bắc và đoàn đại biểu miền Nam đã họp ở đâu?",
     options: ["Sài Gòn.", "Hà Nội.", "Huế.", "Đà Nẵng."],
     answer: 0,
-    explanation: "",
+    explanation: "Hội nghị hiệp thương chính trị Bắc - Nam tháng 11/1975 họp tại Sài Gòn để bàn thống nhất đất nước.",
   },
   {
     id: "cki_ss_166",
@@ -4092,7 +4092,7 @@ const CKI_PART1_DATA = [
       "Đẩy mạnh CNH, HDDH đất nước",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Ngày 3/5/1975, lực lượng Khmer Đỏ chiếm Thổ Chu và Phú Quốc, mở đầu các cuộc xâm lấn biên giới Tây Nam.",
   },
   {
     id: "cki_ss_167",
@@ -4107,7 +4107,7 @@ const CKI_PART1_DATA = [
       "thống nhất đất nước là yêu cầu tất yếu của cuộc kháng chiến chống đế quốc Mỹ và các thế lực phản động.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 24 xác định thống nhất đất nước là nguyện vọng nhân dân và quy luật khách quan của cách mạng.",
   },
   {
     id: "cki_ss_168",
@@ -4122,7 +4122,7 @@ const CKI_PART1_DATA = [
       "Đẩy mạnh CNH, HĐH đất nước.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Nghị quyết Trung ương 24 chủ trương hoàn thành thống nhất nhà nước, đồng thời đưa cả nước tiến lên chủ nghĩa xã hội.",
   },
   {
     id: "cki_ss_169",
@@ -4137,7 +4137,7 @@ const CKI_PART1_DATA = [
       "Tháng 12/2001, Hà Nội.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội VI họp tại Hà Nội tháng 12/1986 và khởi xướng đường lối đổi mới.",
   },
   {
     id: "cki_ss_170",
@@ -4147,7 +4147,7 @@ const CKI_PART1_DATA = [
       "Câu 170. Lần đầu tiên luật đầu tư nước ngoài được Quốc hội khóa VII thông qua có hiệu lực từ năm nào?",
     options: ["Năm 1988.", "Năm 1989.", "Năm 1990.", "Năm 1991."],
     answer: 0,
-    explanation: "",
+    explanation: "Luật Đầu tư nước ngoài được Quốc hội thông qua cuối năm 1987 và bắt đầu có hiệu lực năm 1988.",
   },
   {
     id: "cki_ss_171",
@@ -4157,7 +4157,7 @@ const CKI_PART1_DATA = [
       "Câu 171. Đại hội lần thứ VI (12/1986) đã rút ra bao nhiêu bài học?",
     options: ["4.", "2.", "3.", "5."],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội VI tổng kết thực tiễn và nêu bốn bài học lớn cho công cuộc đổi mới.",
   },
   {
     id: "cki_ss_172",
@@ -4172,7 +4172,7 @@ const CKI_PART1_DATA = [
       "đổi mới trước hết từ chính trị.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội VI đề ra đổi mới toàn diện, trước hết là đổi mới tư duy kinh tế và phương thức quản lý.",
   },
   {
     id: "cki_ss_173",
@@ -4187,7 +4187,7 @@ const CKI_PART1_DATA = [
       "Tháng 12/1991.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Việt Nam và Trung Quốc bình thường hóa quan hệ vào tháng 11/1991.",
   },
   {
     id: "cki_ss_174",
@@ -4197,7 +4197,7 @@ const CKI_PART1_DATA = [
       "Câu 174. Cương lĩnh xây dựng đất nước tại Đại hội lần thứ VII (6/1991) của Đảng đề ra bao nhiêu phương hướng?",
     options: ["7.", "4.", "5.", "6."],
     answer: 0,
-    explanation: "",
+    explanation: "Cương lĩnh năm 1991 nêu bảy phương hướng cơ bản để xây dựng chủ nghĩa xã hội.",
   },
   {
     id: "cki_ss_175",
@@ -4206,7 +4206,7 @@ const CKI_PART1_DATA = [
     question: "Câu 175. Đại hội lần thứ VI (12/1986) bầu ai làm Tổng Bí thư?",
     options: ["Nguyễn Văn Linh.", "Trường Chinh.", "Đỗ Mười.", "Lê Duẩn."],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội VI tháng 12/1986 bầu Nguyễn Văn Linh làm Tổng Bí thư.",
   },
   {
     id: "cki_ss_176",
@@ -4220,7 +4220,7 @@ const CKI_PART1_DATA = [
       "Tháng 3/1983, tại Thành phố Hồ Chí Minh.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội V họp tại Hà Nội tháng 3/1982.",
   },
   {
     id: "cki_ss_177",
@@ -4235,7 +4235,7 @@ const CKI_PART1_DATA = [
       "Đại hội lần thứ VI (12/1986).",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội V xác định nông nghiệp là mặt trận hàng đầu trong chặng đường đầu xây dựng chủ nghĩa xã hội.",
   },
   {
     id: "cki_ss_178",
@@ -4245,7 +4245,7 @@ const CKI_PART1_DATA = [
       "Câu 178. Nghị quyết số 10-NQ/TW của Bộ Chính trị về “Đổi mới quản lý kinh tế nông nghiệp” được ban hành năm nào?",
     options: ["Năm 1988.", "Năm 1989.", "Năm 1990.", "Năm 1991."],
     answer: 0,
-    explanation: "",
+    explanation: "Nghị quyết 10-NQ/TW về đổi mới quản lý kinh tế nông nghiệp được ban hành năm 1988.",
   },
   {
     id: "cki_ss_179",
@@ -4255,7 +4255,7 @@ const CKI_PART1_DATA = [
       "Câu 179. Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội được Đại hội lần thứ VII (6/1991) của Đảng đề ra bao nhiêu đặc trưng?",
     options: ["6.", "4.", "5.", "7."],
     answer: 0,
-    explanation: "",
+    explanation: "Cương lĩnh năm 1991 xác định sáu đặc trưng của xã hội xã hội chủ nghĩa ở Việt Nam.",
   },
   {
     id: "cki_ss_180",
@@ -4270,7 +4270,7 @@ const CKI_PART1_DATA = [
       "Phát triển không đều.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội VI diễn ra khi kinh tế - xã hội lâm vào khủng hoảng nghiêm trọng, buộc Đảng phải đổi mới đường lối.",
   },
   {
     id: "cki_ss_181",
@@ -4285,7 +4285,7 @@ const CKI_PART1_DATA = [
       "Hội nghị Trung ương 8 (3/1990).",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 6 khóa VI tháng 3/1989 chuyển cách diễn đạt sang khái niệm hệ thống chính trị.",
   },
   {
     id: "cki_ss_182",
@@ -4300,7 +4300,7 @@ const CKI_PART1_DATA = [
       "Tháng 6/2001, Hà Nội.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội VII diễn ra tại Hà Nội tháng 6/1991 và thông qua Cương lĩnh năm 1991.",
   },
   {
     id: "cki_ss_183",
@@ -4315,7 +4315,7 @@ const CKI_PART1_DATA = [
       "Hội nghị Bộ Chính trị (4/1988).",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 8 khóa V tháng 6/1985 quyết định xóa cơ chế giá - lương - tiền tập trung bao cấp.",
   },
   {
     id: "cki_ss_184",
@@ -4330,7 +4330,7 @@ const CKI_PART1_DATA = [
       "Kết luận của Bộ Chính trị về 3 quan điểm kinh tế 8/1986.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Chỉ thị 100 năm 1981 là chính sách khoán sản phẩm, không phải một trong ba quyết định thường được xác định là các bước đột phá tư duy kinh tế trước Đại hội VI.",
   },
   {
     id: "cki_ss_185",
@@ -4345,7 +4345,7 @@ const CKI_PART1_DATA = [
       "Chiến thắng trong cuộc kháng chiến chống Mỹ, thống nhất nước nhà về mặt nhà nước, khắc phục một phần hậu quả chiến tranh và thiên tai liên tiếp gây ra, hoàn thành đổi mới đất nước.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Giai đoạn 1975-1981 thống nhất nhà nước, bảo vệ biên giới và khắc phục một phần hậu quả chiến tranh, thiên tai.",
   },
   {
     id: "cki_ss_186",
@@ -4360,7 +4360,7 @@ const CKI_PART1_DATA = [
       "ổn định tình hình kinh tế - xã hội, phát triển đất nước phồn vinh và hạnh phúc.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Chiến lược đến năm 2000 đặt mục tiêu ổn định kinh tế - xã hội, ra khỏi khủng hoảng và vượt tình trạng nghèo, kém phát triển.",
   },
   {
     id: "cki_ss_187",
@@ -4370,7 +4370,7 @@ const CKI_PART1_DATA = [
       "Câu 187. Việt Nam và Campuchia ký Hiệp ước hòa bình, hữu nghị và hợp tác vào thời gian nào?",
     options: ["Năm 1979.", "Năm 1978.", "Năm 1980.", "Năm 1981."],
     answer: 0,
-    explanation: "",
+    explanation: "Việt Nam và Campuchia ký Hiệp ước hòa bình, hữu nghị và hợp tác năm 1979.",
   },
   {
     id: "cki_ss_188",
@@ -4385,7 +4385,7 @@ const CKI_PART1_DATA = [
       "Quân đội Sài Gòn.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Tháng 2/1979, quân Trung Quốc tiến công biên giới phía Bắc, buộc quân dân Việt Nam chiến đấu bảo vệ lãnh thổ.",
   },
   {
     id: "cki_ss_189",
@@ -4395,7 +4395,7 @@ const CKI_PART1_DATA = [
       "Câu 189. Hội nghị bất thường của Đảng họp ngày 14/7/1986 bầu ai làm Tổng Bí thư?",
     options: ["Trường Chinh.", "Hà Huy Tập.", "Nguyễn Văn Linh.", "Lê Duẩn."],
     answer: 0,
-    explanation: "",
+    explanation: "Sau khi Lê Duẩn qua đời, Hội nghị bất thường ngày 14/7/1986 bầu Trường Chinh làm Tổng Bí thư.",
   },
   {
     id: "cki_ss_190",
@@ -4410,7 +4410,7 @@ const CKI_PART1_DATA = [
       "Đại hội lần thứ VII (7/1991).",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội VI tháng 12/1986 chính thức đề ra đường lối đổi mới toàn diện.",
   },
   {
     id: "cki_ss_191",
@@ -4425,7 +4425,7 @@ const CKI_PART1_DATA = [
       "hoàn thành thống nhất nước nhà, tiến nhanh, tiến mạnh, tiến vững chắc lên chủ nghĩa xã hội.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội V đặt mục tiêu trước mắt là ổn định tình hình và từng bước cải thiện đời sống vật chất, tinh thần.",
   },
   {
     id: "cki_ss_192",
@@ -4440,7 +4440,7 @@ const CKI_PART1_DATA = [
       "Chủ quan, nóng vội trong phát triển nền kinh tế thị trường.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Tư duy chủ quan, nóng vội và đặt mục tiêu vượt quá khả năng thực tế là nguyên nhân sâu xa của khủng hoảng trước đổi mới.",
   },
   {
     id: "cki_ss_193",
@@ -4455,7 +4455,7 @@ const CKI_PART1_DATA = [
       "Cải tiến công tác phân phối, lưu thông.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Chỉ thị 100 năm 1981 khoán sản phẩm đến nhóm và người lao động trong hợp tác xã nông nghiệp.",
   },
   {
     id: "cki_ss_194",
@@ -4470,7 +4470,7 @@ const CKI_PART1_DATA = [
       "Nhà nước Cộng hòa xã hội Chủ nghĩa Việt Nam là Nhà nước của giai cấp công - nông.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Hiến pháp năm 1980 xác định Nhà nước Cộng hòa Xã hội Chủ nghĩa Việt Nam là nhà nước chuyên chính vô sản.",
   },
   {
     id: "cki_ss_195",
@@ -4485,7 +4485,7 @@ const CKI_PART1_DATA = [
       "Nhà nước thực hiện chế độ bao cấp đối với mọi đơn vị cấp dưới.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 8 khóa V đổi mới giá - lương - tiền, được xem là bước đột phá thứ hai về tư duy kinh tế.",
   },
   {
     id: "cki_ss_196",
@@ -4494,13 +4494,13 @@ const CKI_PART1_DATA = [
     question:
       "Câu 196. Đại hội lần thứ VI (12/1986) đã chỉ ra những khuyết điểm là",
     options: [
-      "Đảng phải luôn xuất phát từ thực tế, tôn trọng và hành động theo quy luật khách quan.",
+      "Đảng có lúc không xuất phát từ thực tế, chưa tôn trọng và hành động đúng quy luật khách quan.",
       "Đảng phải luôn quan tâm đến nguyện vọng của nhân dân.",
       "Đảng phải tăng cường công tác lãnh đạo của mình về tự phê bình và phê bình.",
       "Đảng phải nhạy bén với quá trình hội nhập kinh tế quốc tế.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội VI chỉ rõ có lúc Đảng không xuất phát từ thực tế và chưa tôn trọng quy luật khách quan.",
   },
   {
     id: "cki_ss_197",
@@ -4515,7 +4515,7 @@ const CKI_PART1_DATA = [
       "Đổi mới quản lý kinh tế.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội VI xác lập chính sách phát triển nền kinh tế nhiều thành phần, thay cho cơ chế chỉ huy tập trung.",
   },
   {
     id: "cki_ss_198",
@@ -4529,7 +4529,7 @@ const CKI_PART1_DATA = [
       "ưu tiên phát triển kinh tế nhà nước.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Quyết định Hội đồng Bộ trưởng ngày 14/11/1987 tăng quyền tự chủ sản xuất, kinh doanh cho doanh nghiệp.",
   },
   {
     id: "cki_ss_199",
@@ -4543,7 +4543,7 @@ const CKI_PART1_DATA = [
       "bỏ qua việc giảm bội chi ngân sách, tập trung vào tăng trưởng kinh tế.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội VI khởi xướng đổi mới nhưng chưa giải quyết triệt để khủng hoảng phân phối và lưu thông.",
   },
   {
     id: "cki_ss_200",
@@ -4558,7 +4558,7 @@ const CKI_PART1_DATA = [
       "chỗ dựa vững chắc, cơ sở nền tảng.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội VII xác định chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh là nền tảng tư tưởng, kim chỉ nam cho hành động.",
   },
   {
     id: "cki_ss_201",
@@ -4573,7 +4573,7 @@ const CKI_PART1_DATA = [
       "về xác định đúng vai trò của nông nghiệp là mặt trận hàng đầu.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Phương châm đổi mới của Đại hội VI là nhìn thẳng, đánh giá đúng và nói rõ sự thật để sửa sai.",
   },
   {
     id: "cki_ss_202",
@@ -4588,7 +4588,7 @@ const CKI_PART1_DATA = [
       "Đại hội đại biểu Đảng toàn quốc lần thứ VIII (6/1996).",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội được thông qua tại Đại hội VII năm 1991.",
   },
   {
     id: "cki_ss_203",
@@ -4603,7 +4603,7 @@ const CKI_PART1_DATA = [
       "Đại hội đại biểu Đảng toàn quốc lần thứ IX (4/2001).",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Đại hội VII năm 1991 lần đầu chính thức khẳng định tư tưởng Hồ Chí Minh cùng chủ nghĩa Mác - Lênin là nền tảng tư tưởng.",
   },
   {
     id: "cki_ss_204",
@@ -4618,7 +4618,7 @@ const CKI_PART1_DATA = [
       "Phân định rõ và thực hiện đúng cơ chế: Đảng lãnh đạo, Nhà nước quản lý, nhân dân làm chủ.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Đổi mới hệ thống chính trị làm rõ cơ chế Đảng lãnh đạo, Nhà nước quản lý và nhân dân làm chủ.",
   },
   {
     id: "cki_ss_205",
@@ -4633,7 +4633,7 @@ const CKI_PART1_DATA = [
       "Đại hội đại biểu Đảng toàn quốc lần thứ IX (4/2001).",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Đại hội VIII năm 1996 đánh giá đất nước đã ra khỏi khủng hoảng kinh tế - xã hội nhưng kết quả chưa vững chắc.",
   },
   {
     id: "cki_ss_206",
@@ -4643,7 +4643,7 @@ const CKI_PART1_DATA = [
       "Câu 206. Đại hội đại biểu Đảng toàn quốc lần thứ VIII xác định sự nghiệp CNH, HĐH sẽ cơ bản hoàn thành vào năm nào?",
     options: ["Năm 2010.", "Năm 2015.", "Năm 2020.", "Năm 2030."],
     answer: 2,
-    explanation: "",
+    explanation: "Đại hội VIII đặt mục tiêu cơ bản hoàn thành công nghiệp hóa, hiện đại hóa vào năm 2020.",
   },
   {
     id: "cki_ss_207",
@@ -4658,7 +4658,7 @@ const CKI_PART1_DATA = [
       "Bao gồm tất cả các đáp án.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Đất nước đã vượt khủng hoảng, tích lũy kinh nghiệm đổi mới và có điều kiện phát triển mới; các phương án đều nêu tiền đề thuận lợi.",
   },
   {
     id: "cki_ss_208",
@@ -4673,7 +4673,7 @@ const CKI_PART1_DATA = [
       "tăng trưởng kinh tế gắn liền với tiến bộ và công bằng xã hội trong từng bước phát triển.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Đại hội IX xác định đại đoàn kết toàn dân tộc trên nền tảng liên minh công nhân - nông dân - trí thức là động lực chủ yếu.",
   },
   {
     id: "cki_ss_209",
@@ -4688,7 +4688,7 @@ const CKI_PART1_DATA = [
       "Đại hội đại biểu Đảng toàn quốc lần thứ IX (4/2001).",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Nhận định về thế kỷ XX là thế kỷ đấu tranh giành độc lập, thống nhất và xây dựng chủ nghĩa xã hội được nêu tại Đại hội IX.",
   },
   {
     id: "cki_ss_210",
@@ -4703,7 +4703,7 @@ const CKI_PART1_DATA = [
       "Đại hội đại biểu Đảng toàn quốc lần thứ IX (4/2001).",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Dự báo về những thắng lợi xây dựng và bảo vệ Tổ quốc trong thế kỷ XXI được nêu tại Đại hội IX năm 2001.",
   },
   {
     id: "cki_ss_211",
@@ -4712,13 +4712,13 @@ const CKI_PART1_DATA = [
     question:
       "Câu 211. Việt Nam chính thức trở thành thành viên thứ 150 của Tổ chức Thương mại thế giới (WTO) thời gian nào?",
     options: [
-      "Tháng 11/2006.",
+      "Tháng 1/2007.",
       "Tháng 11/2007.",
       "Tháng 11/2008.",
       "Tháng 11/2009.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "WTO chấp thuận Việt Nam gia nhập tháng 11/2006; tư cách thành viên thứ 150 có hiệu lực ngày 11/1/2007.",
   },
   {
     id: "cki_ss_212",
@@ -4733,7 +4733,7 @@ const CKI_PART1_DATA = [
       "Đại hội đại biểu toàn quốc lần thứ XIII (1/2021).",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Đại hội XI năm 2011 xác định Việt Nam là bạn, đối tác tin cậy và thành viên có trách nhiệm của cộng đồng quốc tế.",
   },
   {
     id: "cki_ss_213",
@@ -4748,7 +4748,7 @@ const CKI_PART1_DATA = [
       "Đại hội đại biểu toàn quốc lần thứ XIII (1/2021).",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Ba đột phá chiến lược về thể chế, nguồn nhân lực và hạ tầng được thông qua tại Đại hội XI.",
   },
   {
     id: "cki_ss_214",
@@ -4763,7 +4763,7 @@ const CKI_PART1_DATA = [
       "“Ngày nay, đất nước ta đã tự hào sánh vai các cường quốc năm châu”.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội XIII đánh giá Việt Nam chưa bao giờ có cơ đồ, tiềm lực, vị thế và uy tín quốc tế như hiện nay.",
   },
   {
     id: "cki_ss_215",
@@ -4778,7 +4778,7 @@ const CKI_PART1_DATA = [
       "Cương lĩnh tháng 2/1930, Chính cương của Đảng Lao động Việt Nam, Cương lĩnh xây dựng đất nước thời kì quá độ lên chủ nghĩa xã hội (bổ sung sửa đổi năm 2011).",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Các văn kiện nền tảng được nêu gồm Cương lĩnh tháng 2/1930, Luận cương tháng 10/1930, Chính cương năm 1951 và Cương lĩnh 1991, bổ sung năm 2011.",
   },
 
   // ================= BÀI TẬP TRẮC NGHIỆM CHƯƠNG 2-I (65 CÂU) =================
@@ -4795,7 +4795,7 @@ const CKI_PART1_DATA = [
       "Cải thiện đời sống cho nhân dân",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Khẩu hiệu đặt dân tộc và Tổ quốc lên trên hết phản ánh yêu cầu cấp bách là bảo vệ nền độc lập sau Cách mạng Tháng Tám.",
   },
   {
     id: "cki_c21_02",
@@ -4804,7 +4804,7 @@ const CKI_PART1_DATA = [
     question: "2. Quốc hội đầu tiên của nước ta được bầu vào thời gian nào?",
     options: ["6/1/1945", "6/1/1946", "6/1/1947", "3/11/1946"],
     answer: 1,
-    explanation: "",
+    explanation: "Cuộc tổng tuyển cử bầu Quốc hội đầu tiên diễn ra ngày 6/1/1946.",
   },
   {
     id: "cki_c21_03",
@@ -4819,7 +4819,7 @@ const CKI_PART1_DATA = [
       "Về sự thách thức của những người đứng đầu nhà nước VNDCCH non trẻ.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "“Ngàn cân treo sợi tóc” khái quát nhiều khó khăn đồng thời về kinh tế, chính trị và xã hội trong năm đầu độc lập.",
   },
   {
     id: "cki_c21_04",
@@ -4834,7 +4834,7 @@ const CKI_PART1_DATA = [
       "Chống giặc ngoại xâm",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Chỉ thị Kháng chiến kiến quốc đặt việc củng cố chính quyền cách mạng làm nhiệm vụ trọng tâm để giữ vững thành quả độc lập.",
   },
   {
     id: "cki_c21_05",
@@ -4844,7 +4844,7 @@ const CKI_PART1_DATA = [
       "5. “Độc lập về chính trị, nhân nhượng về kinh tế” là chủ trương Đảng đề ra nhằm đối phó với kẻ thù nào trong giai đoạn 1945-1946?",
     options: ["Nhật", "Pháp", "Tưởng", "Anh"],
     answer: 1,
-    explanation: "",
+    explanation: "“Độc lập về chính trị, nhân nhượng về kinh tế” là sách lược hòa hoãn với Pháp trong Hiệp định Sơ bộ năm 1946.",
   },
   {
     id: "cki_c21_06",
@@ -4859,7 +4859,7 @@ const CKI_PART1_DATA = [
       "Chính trị, quân sự, binh vận",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Ba mũi phối hợp chính trị, quân sự và binh vận tạo sức ép đồng thời lên đối phương.",
   },
   {
     id: "cki_c21_07",
@@ -4874,7 +4874,7 @@ const CKI_PART1_DATA = [
       "Địa chủ phong kiến phản động và can thiệp Mỹ",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Chính cương năm 1951 xác định đối tượng gồm thực dân Pháp, lực lượng can thiệp Mỹ và phong kiến phản động.",
   },
   {
     id: "cki_c21_08",
@@ -4889,7 +4889,7 @@ const CKI_PART1_DATA = [
       "Cả a,b,c đều đúng",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Chỉ thị Toàn dân kháng chiến, Lời kêu gọi toàn quốc kháng chiến và Kháng chiến nhất định thắng lợi cùng thể hiện đường lối kháng chiến.",
   },
   {
     id: "cki_c21_09",
@@ -4904,7 +4904,7 @@ const CKI_PART1_DATA = [
       "Nửa phong kiến nửa thuộc địa",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Chính cương năm 1951 mô tả xã hội Việt Nam có ba tính chất: dân chủ nhân dân, một phần thuộc địa và nửa phong kiến.",
   },
   {
     id: "cki_c21_10",
@@ -4919,7 +4919,7 @@ const CKI_PART1_DATA = [
       "ĐHĐB III (9/1960)",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Nghị quyết Trung ương 15 năm 1959 xác định phương hướng đấu tranh, mở đường cho cách mạng miền Nam phát triển.",
   },
   {
     id: "cki_c21_11",
@@ -4934,7 +4934,7 @@ const CKI_PART1_DATA = [
       "Mục đích kháng chiến",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Toàn dân, toàn diện, lâu dài, tự lực cánh sinh là những phương châm tiến hành kháng chiến.",
   },
   {
     id: "cki_c21_12",
@@ -4949,7 +4949,7 @@ const CKI_PART1_DATA = [
       "Giữ vai trò quyết định nhất, bảo vệ căn cứ địa cả nước, hậu thuẫn cho CMDTDCND ở miền Nam nhanh chóng giành thắng lợi, thực hiện hoà bình thống nhất nước nhà.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Đại hội III xác định miền Bắc giữ vai trò quyết định nhất đối với cách mạng cả nước và chi viện cho miền Nam.",
   },
   {
     id: "cki_c21_13",
@@ -4964,7 +4964,7 @@ const CKI_PART1_DATA = [
       "Quân đội Anh",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Bốn chiến lược là chiến tranh đơn phương, chiến tranh đặc biệt, chiến tranh cục bộ và Việt Nam hóa chiến tranh.",
   },
   {
     id: "cki_c21_14",
@@ -4974,7 +4974,7 @@ const CKI_PART1_DATA = [
       "14. Lời kêu gọi toàn quốc kháng chiến (Hồ Chí Minh) đã được phát đi trên sóng radio ở phạm vi toàn quốc vào thời gian nào?",
     options: ["19/12/1946", "20/12/1946", "22/12/1946", "25/12/1946"],
     answer: 1,
-    explanation: "",
+    explanation: "Ba vùng chiến lược gồm thành thị, nông thôn đồng bằng và rừng núi.",
   },
   {
     id: "cki_c21_15",
@@ -4989,7 +4989,7 @@ const CKI_PART1_DATA = [
       "Chiến dịch Điện Biên Phủ (1954)",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Việt Nam hóa chiến tranh dựa chủ yếu vào quân đội Sài Gòn để người Việt đánh người Việt, có Mỹ chỉ huy và hỗ trợ.",
   },
   {
     id: "cki_c21_16",
@@ -4999,7 +4999,7 @@ const CKI_PART1_DATA = [
       "16. Mỹ đã chính thức can thiệp vào cuộc chiến tranh Việt Nam ở thời gian nào?",
     options: ["1950", "1951", "1952", "1953"],
     answer: 0,
-    explanation: "",
+    explanation: "Chỉ thị Kháng chiến kiến quốc xác định thực dân Pháp là kẻ thù chính sau khi Pháp tái xâm lược Nam Bộ.",
   },
   {
     id: "cki_c21_17",
@@ -5014,7 +5014,7 @@ const CKI_PART1_DATA = [
       "Hội những người nghiên cứu chủ nghĩa Mác ở Đông Dương",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Lời kêu gọi toàn quốc kháng chiến được phát trên Đài Tiếng nói Việt Nam vào tối 20/12/1946.",
   },
   {
     id: "cki_c21_18",
@@ -5029,7 +5029,7 @@ const CKI_PART1_DATA = [
       "Hiệp định Thượng Hải",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Chiến dịch Biên giới Thu - Đông 1950 giúp ta giành quyền chủ động trên chiến trường chính Bắc Bộ.",
   },
   {
     id: "cki_c21_19",
@@ -5039,7 +5039,7 @@ const CKI_PART1_DATA = [
       '19. “Bây giờ chúng ta có thể nhìn thấy rõ chiến thắng (ở Việt Nam) giống như nhìn thấy ánh sáng cuối đường hầm". Đây là câu nói của ai?',
     options: ["Hồ Chí Minh", "Võ Nguyên Giáp", "Salan", "Navarre"],
     answer: 3,
-    explanation: "",
+    explanation: "Năm 1950, Mỹ bắt đầu viện trợ cho Pháp và chính quyền Bảo Đại, can dự ngày càng sâu vào chiến tranh.",
   },
   {
     id: "cki_c21_20",
@@ -5054,7 +5054,7 @@ const CKI_PART1_DATA = [
       "Một Đảng lãnh đạo hai cuộc cách mạng khác nhau, ở hai miền đất nước có 2 chế độ chính trị khác nhau",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Đại hội II năm 1951 đưa Đảng ra hoạt động công khai ở Việt Nam với tên Đảng Lao động Việt Nam.",
   },
   {
     id: "cki_c21_21",
@@ -5069,7 +5069,7 @@ const CKI_PART1_DATA = [
       "Chiến tranh Việt Nam hoá",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Chiến thắng Điện Biên Phủ dẫn tới Hội nghị Genève và hiệp định chấm dứt chiến tranh năm 1954.",
   },
   {
     id: "cki_c21_22",
@@ -5084,7 +5084,7 @@ const CKI_PART1_DATA = [
       "Chiến tranh Việt Nam hoá",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Câu nói về “ánh sáng cuối đường hầm” thường được dẫn là nhận định của tướng Pháp Henri Navarre.",
   },
   {
     id: "cki_c21_23",
@@ -5093,7 +5093,7 @@ const CKI_PART1_DATA = [
     question: "23. Vĩ tuyến 17 thuộc tỉnh nào sau đây?",
     options: ["Quảng Bình", "Quảng Trị", "Thừa Thiên Huế", "Đà Nẵng"],
     answer: 1,
-    explanation: "",
+    explanation: "Sau tháng 7/1954, Đảng lãnh đạo cách mạng ở hai miền với nhiệm vụ và chế độ chính trị khác nhau.",
   },
   {
     id: "cki_c21_24",
@@ -5108,7 +5108,7 @@ const CKI_PART1_DATA = [
       "Thêm bạn bớt thù",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Đạo luật 10/59 gắn với đàn áp trong thời kỳ chiến tranh đơn phương ở miền Nam.",
   },
   {
     id: "cki_c21_25",
@@ -5118,7 +5118,7 @@ const CKI_PART1_DATA = [
       "25. Đảng Cộng sản Đông Dương đã ra thông cáo tự ý giải tán vào thời gian nào?",
     options: ["06/01/1945", "11/11/1945", "19/05/1945", "06/03/946"],
     answer: 1,
-    explanation: "",
+    explanation: "Ấp chiến lược là thủ đoạn điển hình của chiến tranh đặc biệt nhằm kiểm soát dân cư và tách dân khỏi cách mạng.",
   },
   {
     id: "cki_c21_26",
@@ -5133,7 +5133,7 @@ const CKI_PART1_DATA = [
       "Đế quốc Mỹ",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Vĩ tuyến 17 gần sông Bến Hải, thuộc tỉnh Quảng Trị.",
   },
   {
     id: "cki_c21_27",
@@ -5143,7 +5143,7 @@ const CKI_PART1_DATA = [
       '27. Hoàn thành nhận định sau: “Chúng ta cần ....để xây dựng nước nhà, cho nên chúng ta đã ép lòng mà nhân nhượng để giữ " (Hồ Chí Minh)?',
     options: ["Thời gian", "Hoà bình", "Lực lượng", "Độc lập"],
     answer: 1,
-    explanation: "",
+    explanation: "“Thêm bạn bớt thù” thể hiện sách lược tranh thủ lực lượng có thể tranh thủ và hạn chế đối thủ.",
   },
   {
     id: "cki_c21_28",
@@ -5152,8 +5152,8 @@ const CKI_PART1_DATA = [
     question:
       '28. Phương châm tác chiến: "Tích cực, chủ động, cơ động và linh hoạt; đánh ăn chắc, tiến ăn chắc, chắc thắng thì đánh cho kì thắng, không chắc thắng thì kiên quyết không đánh" đã được Đảng ta sử dụng trong giai đoạn nào?',
     options: ["1945-1946", "1946-1948", "1947-1951", "1951-1954"],
-    answer: 1,
-    explanation: "",
+    answer: 3,
+    explanation: "Phương châm “đánh chắc, tiến chắc” gắn với chiến dịch Điện Biên Phủ năm 1954, thuộc giai đoạn 1951-1954.",
   },
   {
     id: "cki_c21_29",
@@ -5168,7 +5168,7 @@ const CKI_PART1_DATA = [
       "Sự kết hợp các hình thức đấu tranh khéo léo, lợi dụng thiên thời- địa lợi- nhân hoà",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Chính cương năm 1951 xác định lực lượng cách mạng rộng rãi, có công nhân, nông dân, các tầng lớp tiểu tư sản và tư sản dân tộc.",
   },
   {
     id: "cki_c21_30",
@@ -5183,7 +5183,7 @@ const CKI_PART1_DATA = [
       "Ngày 23-9-1945",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Ngày 23/9/1945, Pháp nổ súng ở Sài Gòn, mở đầu cuộc xâm lược lần thứ hai.",
   },
   {
     id: "cki_c21_31",
@@ -5193,7 +5193,7 @@ const CKI_PART1_DATA = [
       "31. Trưởng phái đoàn Việt Nam Dân chủ Cộng hòa tham dự hội nghị Fontainebleau là ai?",
     options: ["Hồ Chí Minh", "Võ Nguyên Giáp", "Phạm Văn Đồng", "Lê Duẩn"],
     answer: 2,
-    explanation: "",
+    explanation: "Phạm Văn Đồng dẫn đầu phái đoàn Việt Nam Dân chủ Cộng hòa tại Hội nghị Fontainebleau năm 1946.",
   },
   {
     id: "cki_c21_32",
@@ -5208,7 +5208,7 @@ const CKI_PART1_DATA = [
       "Ngày 10-9-1945",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Chính phủ lâm thời họp phiên đầu tiên ngày 3/9/1945 để xác định các nhiệm vụ cấp bách.",
   },
   {
     id: "cki_c21_33",
@@ -5223,7 +5223,7 @@ const CKI_PART1_DATA = [
       "Thành đồng Tổ quốc",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Hồ Chí Minh tặng đồng bào Nam Bộ danh hiệu “Thành đồng Tổ quốc” để ghi nhận tinh thần kháng chiến.",
   },
   {
     id: "cki_c21_34",
@@ -5238,7 +5238,7 @@ const CKI_PART1_DATA = [
       "Ngày 23-9-1946",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Chỉ thị Kháng chiến kiến quốc được ban hành ngày 25/11/1945.",
   },
   {
     id: "cki_c21_35",
@@ -5253,7 +5253,7 @@ const CKI_PART1_DATA = [
       "Tất cả đáp án đều đúng",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Đường lối toàn dân huy động mọi tầng lớp, mọi lực lượng và hoạt động trên các mặt trận, nên các phương án đều đúng.",
   },
   {
     id: "cki_c21_36",
@@ -5262,13 +5262,13 @@ const CKI_PART1_DATA = [
     question:
       "36. Hiệp định Sơ bộ ngày 06-03-1946 được kí giữa 2 Chính phủ Việt Nam Dân chủ Cộng hòa và Pháp nhằm mục đích gì?",
     options: [
-      "Thông qua Pháp đuổi hết quân Tưởng và Nhật về nước",
+      "Cho quân Pháp ra miền Bắc thay quân Tưởng rút về nước",
       "Buộc Pháp phải công nhận nền độc lập của Việt Nam",
       "Tranh thủ sự ủng hộ của Pháp để chống lại Tưởng",
       "Để lập lại hòa bình ở miền Bắc Việt Nam",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Hiệp định Sơ bộ cho phép quân Pháp ra miền Bắc thay quân Tưởng rút về; Nhật đã đầu hàng từ trước và không thuộc thỏa thuận này.",
   },
   {
     id: "cki_c21_37",
@@ -5283,7 +5283,7 @@ const CKI_PART1_DATA = [
       "Khi Đảng chủ đích tập trung lực lượng đánh quân Anh và Nhật",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Hiệp ước Hoa - Pháp ngày 28/2/1946 khiến quân Tưởng rút, buộc ta hòa hoãn với Pháp để tránh thế bị kẹp giữa hai đối thủ.",
   },
   {
     id: "cki_c21_38",
@@ -5297,7 +5297,7 @@ const CKI_PART1_DATA = [
       "Hải Phòng",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Pháp mở cuộc xâm lược lần thứ hai tại Sài Gòn - Chợ Lớn ngày 23/9/1945.",
   },
   {
     id: "cki_c21_39",
@@ -5307,7 +5307,7 @@ const CKI_PART1_DATA = [
       "39. Có bao nhiêu nhiệm vụ được Đảng ta nêu ra trong Chỉ thị Kháng chiến Kiến quốc (1945)?",
     options: ["2", "3", "4", "5"],
     answer: 2,
-    explanation: "",
+    explanation: "Chỉ thị đề ra bốn nhiệm vụ lớn: củng cố chính quyền, chống thực dân Pháp, bài trừ nội phản và cải thiện đời sống nhân dân.",
   },
   {
     id: "cki_c21_40",
@@ -5322,7 +5322,7 @@ const CKI_PART1_DATA = [
       "Nhân dân đoàn kết, tin tưởng vào sự lãnh đạo của Đảng, của Chủ tịch Hồ Chí Minh",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Sau cách mạng, thuận lợi căn bản là nước Việt Nam độc lập, tự do với chính quyền cách mạng của nhân dân.",
   },
   {
     id: "cki_c21_41",
@@ -5337,7 +5337,7 @@ const CKI_PART1_DATA = [
       "Liên Xô ủng hộ lập trường độc lập của Việt Nam",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Liên Xô chưa công nhận hay ủng hộ chính thức nền độc lập của Việt Nam lúc đó; đây không phải thuận lợi trong nước.",
   },
   {
     id: "cki_c21_42",
@@ -5352,7 +5352,7 @@ const CKI_PART1_DATA = [
       "Quân Nhật",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "“Diệt Cộng, cầm Hồ” là khẩu hiệu chống phá của quân Tưởng khi kéo vào miền Bắc sau năm 1945.",
   },
   {
     id: "cki_c21_43",
@@ -5367,7 +5367,7 @@ const CKI_PART1_DATA = [
       "Diệt giặc đói, giặc dốt, giặc ngoại xâm",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Chính phủ xác định phải giải quyết đồng thời nạn đói, nạn dốt và nguy cơ xâm lược.",
   },
   {
     id: "cki_c21_44",
@@ -5376,13 +5376,13 @@ const CKI_PART1_DATA = [
     question:
       "44. Chỉ thị Kháng chiến kiến quốc (25/11/1945) của Ban Chấp hành Trung ương Đảng xác định, mục tiêu phải nêu cao của CMVN là:",
     options: [
-      "Dân tộc giải phóng",
+      "Dân tộc là trên hết, Tổ quốc là trên hết",
       "Bảo vệ thành quả của cách mạng Tháng Tám",
       "Đập tan âm mưu xâm lược của thực dân Pháp",
       "Chống Pháp ở Nam Bộ, chống quân đội Tưởng Giới Thạch ở miền Bắc",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Chỉ thị nêu khẩu hiệu “Dân tộc là trên hết, Tổ quốc là trên hết” để đặt nhiệm vụ bảo vệ độc lập lên trước.",
   },
   {
     id: "cki_c21_45",
@@ -5397,7 +5397,7 @@ const CKI_PART1_DATA = [
       "Là ngày Ban Chấp hành Trung ương Đảng ra chỉ thị Kháng chiến kiến quốc",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Ngày 6/1/1946, cử tri cả nước lần đầu trực tiếp bầu Quốc hội của nước Việt Nam Dân chủ Cộng hòa.",
   },
   {
     id: "cki_c21_46",
@@ -5412,7 +5412,7 @@ const CKI_PART1_DATA = [
       "Tất cả các đáp án trên",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Đảng vừa hòa hoãn với Tưởng, vừa nhân nhượng có nguyên tắc với Pháp và tranh thủ các lực lượng khác, nên cả ba phương án đều đúng.",
   },
   {
     id: "cki_c21_47",
@@ -5427,7 +5427,7 @@ const CKI_PART1_DATA = [
       "Đánh cả Pháp và Tưởng",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Từ tháng 9/1945 đến tháng 3/1946, ta tạm hòa với Tưởng để tập trung đối phó Pháp ở Nam Bộ.",
   },
   {
     id: "cki_c21_48",
@@ -5442,7 +5442,7 @@ const CKI_PART1_DATA = [
       "Hòa với Pháp",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Sau Hiệp định Sơ bộ tháng 3/1946, Đảng chuyển sang hòa hoãn với Pháp để đẩy quân Tưởng về nước và tranh thủ thời gian.",
   },
   {
     id: "cki_c21_49",
@@ -5457,7 +5457,7 @@ const CKI_PART1_DATA = [
       "Chỉ thị “Nhật - Pháp bắn nhau và hành động của chúng ta”",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Chỉ thị “Hòa để tiến” ngày 9/3/1946 giải thích chủ trương ký Hiệp định Sơ bộ và tranh thủ hòa hoãn.",
   },
   {
     id: "cki_c21_50",
@@ -5472,7 +5472,7 @@ const CKI_PART1_DATA = [
       "Trường Chinh",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Trong thời gian Hồ Chí Minh sang Pháp năm 1946, Huỳnh Thúc Kháng giữ quyền Chủ tịch nước.",
   },
   {
     id: "cki_c21_51",
@@ -5487,7 +5487,7 @@ const CKI_PART1_DATA = [
       "Hội nghị Ban Bí thư",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Hội nghị Quân sự toàn quốc lần thứ nhất tháng 10/1946 nhận định chiến tranh với Pháp khó tránh khỏi.",
   },
   {
     id: "cki_c21_52",
@@ -5502,7 +5502,7 @@ const CKI_PART1_DATA = [
       "Tính chất dựa vào sức mình là chính",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Mỗi người dân và địa phương đều tham gia kháng chiến, thể hiện tính chất toàn dân.",
   },
   {
     id: "cki_c21_53",
@@ -5512,7 +5512,7 @@ const CKI_PART1_DATA = [
       "53. Khi cuộc kháng chiến toàn quốc chống thực dân Pháp bùng nổ, sự chiến đấu của quân và dân địa phương nào là điển hình cho tinh thần “Quyết tử cho Tổ quốc quyết sinh”?",
     options: ["Hà Nội", "Sài Gòn", "Đà Nẵng", "Quảng Nam"],
     answer: 0,
-    explanation: "",
+    explanation: "Quân dân Hà Nội chiến đấu kiên cường khi kháng chiến toàn quốc bùng nổ, gắn với khẩu hiệu “Quyết tử cho Tổ quốc quyết sinh”.",
   },
   {
     id: "cki_c21_54",
@@ -5527,7 +5527,7 @@ const CKI_PART1_DATA = [
       "Chiến dịch Điện Biên Phủ 1954",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Chiến dịch Việt Bắc Thu - Đông 1947 bảo vệ an toàn căn cứ địa, cơ quan đầu não và đánh bại ý đồ đánh nhanh thắng nhanh.",
   },
   {
     id: "cki_c21_55",
@@ -5542,7 +5542,7 @@ const CKI_PART1_DATA = [
       "Chiến dịch Điện Biên Phủ (1954)",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Chiến dịch Biên giới Thu - Đông 1950 là chiến dịch tiến công quy mô lớn đầu tiên do ta chủ động mở.",
   },
   {
     id: "cki_c21_56",
@@ -5557,7 +5557,7 @@ const CKI_PART1_DATA = [
       "Giam chân địch trên tuyến biên giới Việt - Trung",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Mục tiêu chiến dịch là tiêu diệt sinh lực địch, khai thông biên giới và củng cố căn cứ Việt Bắc, không phải giam chân địch.",
   },
   {
     id: "cki_c21_57",
@@ -5572,7 +5572,7 @@ const CKI_PART1_DATA = [
       "Nông dân và lao động trí óc",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Chính cương xác định công nhân, nông dân và lao động trí thức là nền tảng của động lực cách mạng.",
   },
   {
     id: "cki_c21_58",
@@ -5587,7 +5587,7 @@ const CKI_PART1_DATA = [
       "Đại hội lần thứ IV (12/1976)",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Đại hội II năm 1951 vừa củng cố đường lối kháng chiến vừa quyết định Đảng ra hoạt động công khai.",
   },
   {
     id: "cki_c21_59",
@@ -5602,7 +5602,7 @@ const CKI_PART1_DATA = [
       "Đồng chí Lê Đức Anh",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Võ Nguyên Giáp là Tư lệnh kiêm Bí thư Đảng ủy chiến dịch Điện Biên Phủ.",
   },
   {
     id: "cki_c21_60",
@@ -5617,7 +5617,7 @@ const CKI_PART1_DATA = [
       "Sử dụng các phương tiện, vũ khí hiện đại",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Kế hoạch Nava có ưu thế ban đầu là tập trung lực lượng cơ động mạnh và phương tiện chiến tranh lớn.",
   },
   {
     id: "cki_c21_61",
@@ -5632,7 +5632,7 @@ const CKI_PART1_DATA = [
       "Chiến dịch Điện Biên Phủ (1954)",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "“Tất cả cho tiền tuyến, tất cả để chiến thắng” là khẩu hiệu huy động lực lượng cho chiến dịch Điện Biên Phủ.",
   },
   {
     id: "cki_c21_62",
@@ -5647,7 +5647,7 @@ const CKI_PART1_DATA = [
       "Tất cả các đáp án trên",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Điện Biên Phủ được mô tả vừa là tập đoàn cứ điểm mạnh, vừa là pháo đài bất khả xâm phạm theo tính toán của Pháp.",
   },
   {
     id: "cki_c21_63",
@@ -5662,7 +5662,7 @@ const CKI_PART1_DATA = [
       "Đông xuân 1953 - 1954",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Phương châm tác chiến Đông - Xuân 1953-1954 là chủ động, cơ động, linh hoạt; tại Điện Biên Phủ được điều chỉnh thành đánh chắc, tiến chắc.",
   },
   {
     id: "cki_c21_64",
@@ -5677,7 +5677,7 @@ const CKI_PART1_DATA = [
       "Nhân dân ba nước Đông Dương đoàn kết chiến đấu",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Sự lãnh đạo đúng đắn của Đảng thống nhất mục tiêu, đường lối và tổ chức lực lượng trong kháng chiến.",
   },
   {
     id: "cki_c21_65",
@@ -5692,7 +5692,7 @@ const CKI_PART1_DATA = [
       "Lực lượng vũ trang 3 thứ quân sớm được xây dựng và không ngừng lớn mạnh",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Đoàn kết Việt - Lào - Campuchia là nhân tố quốc tế khách quan, không phải nguyên nhân chủ quan nội tại của thắng lợi.",
   },
 ];
 
@@ -5706,7 +5706,7 @@ const CKI_PART2_DATA = [
       "1. Toàn bộ quân đội viễn chinh Pháp và tay sai đã rút khỏi miền Bắc vào thời gian nào?",
     options: ["10/10/1954", "16/05/1955", "13/09/1954", "21/07/1954"],
     answer: 1,
-    explanation: "",
+    explanation: "Quân Pháp và lực lượng tay sai rút khỏi miền Bắc hoàn toàn vào ngày 16/5/1955.",
   },
   {
     id: "cki_c22_02",
@@ -5721,7 +5721,7 @@ const CKI_PART2_DATA = [
       "Thực hiện thống nhất, hoàn thành độc lập và dân chủ",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Sau Genève, nhiệm vụ trước mắt ở miền Bắc là hàn gắn hậu quả chiến tranh và khôi phục kinh tế.",
   },
   {
     id: "cki_c22_03",
@@ -5736,7 +5736,7 @@ const CKI_PART2_DATA = [
       "Cải cách ruộng đất",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Nông nghiệp được ưu tiên vì chiến tranh gây thiệt hại lớn, sản xuất nông nghiệp là cơ sở khôi phục đời sống.",
   },
   {
     id: "cki_c22_04",
@@ -5751,7 +5751,7 @@ const CKI_PART2_DATA = [
       "Chính trị, quân sự, binh vận",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Ba mũi giáp công là quân sự, chính trị và binh vận.",
   },
   {
     id: "cki_c22_05",
@@ -5766,7 +5766,7 @@ const CKI_PART2_DATA = [
       "ĐHĐB III (9/1960)",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Nghị quyết Trung ương 15 năm 1959 mở đường cho cách mạng miền Nam.",
   },
   {
     id: "cki_c22_06",
@@ -5781,7 +5781,7 @@ const CKI_PART2_DATA = [
       "Kháng chiến tự lực cánh sinh",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Kháng chiến toàn diện có nghĩa là đấu tranh trên các mặt trận quân sự, chính trị, kinh tế và văn hóa.",
   },
   {
     id: "cki_c22_07",
@@ -5796,7 +5796,7 @@ const CKI_PART2_DATA = [
       "12/1986 tại ĐHĐBTQ lần thứ VI",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Tên Đảng Lao động Việt Nam được quyết định tại Đại hội II tháng 2/1951.",
   },
   {
     id: "cki_c22_08",
@@ -5811,7 +5811,7 @@ const CKI_PART2_DATA = [
       "Chế độ Mỹ - Diệm",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 6 tháng 7/1954 xác định đế quốc Mỹ là kẻ thù chính.",
   },
   {
     id: "cki_c22_09",
@@ -5820,7 +5820,7 @@ const CKI_PART2_DATA = [
     question: "9. Ai đã được bầu làm Tổng bí thư tại ĐHĐBTQ lần thứ II (1951)?",
     options: ["Trường Chinh", "Lê Hồng Phong", "Nguyễn Ái Quốc", "Trần Phú"],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội II năm 1951 bầu Trường Chinh làm Tổng Bí thư.",
   },
   {
     id: "cki_c22_10",
@@ -5835,7 +5835,7 @@ const CKI_PART2_DATA = [
       "Giữ vai trò quyết định nhất, bảo vệ căn cứ địa cả nước, hậu thuẫn cho CMDTDCND ở miền Nam nhanh chóng giành thắng lợi, thực hiện hoà bình thống nhất nước nhà.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Đại hội III giao miền Bắc vai trò quyết định nhất và nhiệm vụ hậu phương cho cách mạng miền Nam.",
   },
   {
     id: "cki_c22_11",
@@ -5845,7 +5845,7 @@ const CKI_PART2_DATA = [
       "11. Mỹ đã áp dụng ở miền Nam Việt Nam bao nhiêu chiến lược chiến tranh (1954-1975)?",
     options: ["2 chiến lược", "3 chiến lược", "4 chiến lược", "5 chiến lược"],
     answer: 2,
-    explanation: "",
+    explanation: "Có bốn chiến lược chiến tranh của Mỹ: đơn phương, đặc biệt, cục bộ và Việt Nam hóa.",
   },
   {
     id: "cki_c22_12",
@@ -5860,7 +5860,7 @@ const CKI_PART2_DATA = [
       "Kinh tế- văn hoá- chính trị",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Ba vùng chiến lược là đô thị, nông thôn đồng bằng và rừng núi.",
   },
   {
     id: "cki_c22_13",
@@ -5874,7 +5874,7 @@ const CKI_PART2_DATA = [
       "Cả a, b,c đều sai",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Việt Nam hóa chiến tranh dùng quân đội Sài Gòn làm lực lượng chủ yếu, với Mỹ hỗ trợ và chỉ huy.",
   },
   {
     id: "cki_c22_14",
@@ -5889,7 +5889,7 @@ const CKI_PART2_DATA = [
       "Một Đảng lãnh đạo hai cuộc cách mạng khác nhau, ở hai miền đất nước có 2 chế độ chính trị khác nhau",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Sau 1954, một Đảng lãnh đạo hai nhiệm vụ cách mạng khác nhau ở hai miền có chế độ chính trị khác nhau.",
   },
   {
     id: "cki_c22_15",
@@ -5904,7 +5904,7 @@ const CKI_PART2_DATA = [
       "Ấp chiến lược là quốc sách của chúng ta”",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Tuyên bố của Ngô Đình Diệm thể hiện sự lệ thuộc vào Mỹ và ý đồ duy trì chia cắt tại vĩ tuyến 17.",
   },
   {
     id: "cki_c22_16",
@@ -5919,7 +5919,7 @@ const CKI_PART2_DATA = [
       "Tổng tiến công và nổi dậy của cách mạng Việt Nam",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Lê Duẩn dự thảo Đề cương đường lối cách mạng Việt Nam ở miền Nam vào tháng 8/1956.",
   },
   {
     id: "cki_c22_17",
@@ -5934,7 +5934,7 @@ const CKI_PART2_DATA = [
       "Chiến tranh Việt Nam hoá",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đạo luật 10/59 gắn với chiến lược chiến tranh đơn phương và đàn áp cách mạng miền Nam.",
   },
   {
     id: "cki_c22_18",
@@ -5949,7 +5949,7 @@ const CKI_PART2_DATA = [
       "Ngày 03/02/1960",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Mặt trận Dân tộc Giải phóng miền Nam thành lập ngày 20/12/1960.",
   },
   {
     id: "cki_c22_19",
@@ -5959,7 +5959,7 @@ const CKI_PART2_DATA = [
       "19. Ai là Chủ tịch đầu tiên của Mặt trận Dân tộc giải phóng miền Nam Việt Nam?",
     options: ["Hồ Chí Minh", "Lê Duẩn", "Trường Chinh", "Nguyễn Hữu Thọ"],
     answer: 3,
-    explanation: "",
+    explanation: "Nguyễn Hữu Thọ được bầu làm Chủ tịch đầu tiên của Mặt trận.",
   },
   {
     id: "cki_c22_20",
@@ -5974,7 +5974,7 @@ const CKI_PART2_DATA = [
       "Miền Bắc là hậu phương, miền Nam là tiền tuyến",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Đại hội III xác định phải tiến hành đồng thời cách mạng xã hội chủ nghĩa ở miền Bắc và cách mạng dân tộc dân chủ ở miền Nam.",
   },
   {
     id: "cki_c22_21",
@@ -5989,7 +5989,7 @@ const CKI_PART2_DATA = [
       "Lời kêu gọi đồng bào và cán bộ, chiến sĩ cả nước",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Lời kêu gọi ngày 22/7/1954 về thống nhất đất nước được ban hành dưới tên “Lời kêu gọi đồng bào và cán bộ, chiến sĩ cả nước”.",
   },
   {
     id: "cki_c22_22",
@@ -6004,7 +6004,7 @@ const CKI_PART2_DATA = [
       "HN lần thứ 9 năm 1963",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 11 và 12 năm 1965 đề ra đường lối kháng chiến chống Mỹ trong tình hình chiến tranh mở rộng.",
   },
   {
     id: "cki_c22_23",
@@ -6019,7 +6019,7 @@ const CKI_PART2_DATA = [
       "Dùng quân viễn chinh và chư hầu tham chiến tại Việt Nam",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Ngày 10/8/1961 đánh dấu việc Mỹ bắt đầu phun rải chất độc hóa học ở miền Nam Việt Nam.",
   },
   {
     id: "cki_c22_24",
@@ -6034,7 +6034,7 @@ const CKI_PART2_DATA = [
       "Chiến tranh Việt Nam hoá",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Ấp chiến lược là công cụ kiểm soát dân cư, đặc trưng của chiến tranh đặc biệt.",
   },
   {
     id: "cki_c22_25",
@@ -6043,7 +6043,7 @@ const CKI_PART2_DATA = [
     question: "25. Vĩ tuyến 17 thuộc tỉnh nào sau đây?",
     options: ["Quảng Bình", "Quảng Trị", "Thừa Thiên Huế", "Đà Nẵng"],
     answer: 1,
-    explanation: "",
+    explanation: "Vĩ tuyến 17 đi qua khu vực sông Bến Hải, tỉnh Quảng Trị.",
   },
   {
     id: "cki_c22_26",
@@ -6058,7 +6058,7 @@ const CKI_PART2_DATA = [
       "HNTW 15 (1959)",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 6 tháng 7/1954 xác định Mỹ là kẻ thù chính.",
   },
   {
     id: "cki_c22_27",
@@ -6073,7 +6073,7 @@ const CKI_PART2_DATA = [
       "Chiến dịch Điện Biên Phủ",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đồng Khởi đưa cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công rộng khắp.",
   },
   {
     id: "cki_c22_28",
@@ -6083,7 +6083,7 @@ const CKI_PART2_DATA = [
       "28. Chiến thuật “Trực thăng vận” và “Thiết xa vận” được Mỹ áp dụng trong giai đoạn nào ở miền Nam Việt Nam?",
     options: ["1954-1960", "1961-1965", "1965-1968", "1969-1975"],
     answer: 1,
-    explanation: "",
+    explanation: "Trực thăng vận và thiết xa vận là chiến thuật của chiến tranh đặc biệt giai đoạn 1961-1965.",
   },
   {
     id: "cki_c22_29",
@@ -6098,7 +6098,7 @@ const CKI_PART2_DATA = [
       "“Tất cả vì miền Nam thương yêu. Tất cả vì miền Nam ruột thịt”",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Câu thơ về đánh Mỹ và chính quyền Sài Gòn nằm trong lời chúc mừng năm mới của Hồ Chí Minh đầu năm 1969.",
   },
   {
     id: "cki_c22_30",
@@ -6108,7 +6108,7 @@ const CKI_PART2_DATA = [
       "30. Các lực lượng vũ trang ở miền Nam được thống nhất với tên gọi Quân giải phóng miền Nam Việt Nam vào thời gian nào?",
     options: ["15/02/1961", "02/01/1963", "01/11/1963", "20/12/1960"],
     answer: 0,
-    explanation: "",
+    explanation: "Các lực lượng vũ trang miền Nam thống nhất thành Quân giải phóng miền Nam ngày 15/2/1961.",
   },
   {
     id: "cki_c22_31",
@@ -6123,7 +6123,7 @@ const CKI_PART2_DATA = [
       'Chiến lược toàn cầu “Phản ứng linh hoạt"',
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Chiến tranh cục bộ khác biệt ở việc Mỹ đưa quân viễn chinh và quân đồng minh vào làm lực lượng chiến đấu trực tiếp chủ yếu.",
   },
   {
     id: "cki_c22_32",
@@ -6138,7 +6138,7 @@ const CKI_PART2_DATA = [
       "Chiến tranh Việt Nam hoá",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Từ năm 1965 đến 1968, Mỹ tiến hành chiến lược chiến tranh cục bộ ở miền Nam.",
   },
   {
     id: "cki_c22_33",
@@ -6153,7 +6153,7 @@ const CKI_PART2_DATA = [
       "Miền Nam là tiền tuyến lớn, miền Bắc là hậu phương lớn",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Miền Nam là tiền tuyến lớn trực tiếp chiến đấu, miền Bắc là hậu phương lớn chi viện.",
   },
   {
     id: "cki_c22_34",
@@ -6168,7 +6168,7 @@ const CKI_PART2_DATA = [
       "Kế hoạch Staley- Taylor (1961-1963)",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Sự kiện Vịnh Bắc Bộ tháng 8/1964 được Mỹ viện dẫn để mở rộng chiến tranh phá hoại ra miền Bắc.",
   },
   {
     id: "cki_c22_35",
@@ -6183,7 +6183,7 @@ const CKI_PART2_DATA = [
       "Chiến dịch Điện Biên Phủ",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Tổng tiến công và nổi dậy Tết Mậu Thân 1968 làm lung lay ý chí Mỹ và khiến chiến lược chiến tranh cục bộ thất bại.",
   },
   {
     id: "cki_c22_36",
@@ -6198,7 +6198,7 @@ const CKI_PART2_DATA = [
       "30/12/1969-15/01/1970",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Cuộc chiến bảo vệ Thành cổ Quảng Trị kéo dài từ 28/6 đến 16/9/1972.",
   },
   {
     id: "cki_c22_37",
@@ -6213,7 +6213,7 @@ const CKI_PART2_DATA = [
       "Chính cương của Đảng Lao động Việt Nam (1951)",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Hồ Chí Minh nêu khẩu hiệu trong lời kêu gọi ngày 17/7/1966.",
   },
   {
     id: "cki_c22_38",
@@ -6228,7 +6228,7 @@ const CKI_PART2_DATA = [
       "Chiến dịch Hồ Chí Minh (1975)",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Phong trào Đồng Khởi năm 1960 làm phá sản chiến tranh đơn phương của Mỹ ở miền Nam.",
   },
   {
     id: "cki_c22_39",
@@ -6243,7 +6243,7 @@ const CKI_PART2_DATA = [
       "Chiến tranh Việt Nam hoá",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Xây chính quyền Sài Gòn, quân đội và bình định nông thôn là các trụ cột của chiến tranh đặc biệt.",
   },
   {
     id: "cki_c22_40",
@@ -6258,7 +6258,7 @@ const CKI_PART2_DATA = [
       "“Đánh nhanh, thắng nhanh",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Mùa khô 1965-1966, Mỹ chủ trương “tìm diệt” lực lượng cách mạng và “bình định” nông thôn.",
   },
   {
     id: "cki_c22_41",
@@ -6273,7 +6273,7 @@ const CKI_PART2_DATA = [
       "Dân bám ấp; Bộ đội bám dân; Du kích bám địch; Dân bám đất",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "“Bốn bám” yêu cầu cán bộ, đảng viên, nhân dân và lực lượng vũ trang bám sát cơ sở, địa bàn và đối phương.",
   },
   {
     id: "cki_c22_42",
@@ -6283,7 +6283,7 @@ const CKI_PART2_DATA = [
       "42. Chính phủ cách mạng lâm thời Cộng hòa miền Nam Việt Nam được thành lập vào thời gian nào?",
     options: ["13/05/1968", "30/10/1968", "24/7/1969", "06/06/1969"],
     answer: 3,
-    explanation: "",
+    explanation: "Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam thành lập ngày 6/6/1969.",
   },
   {
     id: "cki_c22_43",
@@ -6298,7 +6298,7 @@ const CKI_PART2_DATA = [
       "Chiến dịch Hồ Chí Minh (1975)",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Mậu Thân 1968 mở đầu bước ngoặt làm Mỹ và chính quyền Sài Gòn đi tới thất bại chiến lược.",
   },
   {
     id: "cki_c22_44",
@@ -6313,7 +6313,7 @@ const CKI_PART2_DATA = [
       "Binh lính Mỹ",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Quân đội Sài Gòn là lực lượng xương sống trong chiến lược Việt Nam hóa chiến tranh.",
   },
   {
     id: "cki_c22_45",
@@ -6323,7 +6323,7 @@ const CKI_PART2_DATA = [
       "45. Chính phủ Mỹ tuyên bố ngừng mọi hoạt động phá hoại miền Bắc và trở lại bàn đàm phán ở Paris vào thời gian nào?",
     options: ["30/12/1972", "15/01/1973", "16/09/1972", "23/09/1969"],
     answer: 1,
-    explanation: "",
+    explanation: "Mỹ tuyên bố ngừng phá hoại miền Bắc và trở lại đàm phán ngày 15/1/1973.",
   },
   {
     id: "cki_c22_46",
@@ -6338,7 +6338,7 @@ const CKI_PART2_DATA = [
       "18/12/1972-30/12/1972",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Chiến thắng “Điện Biên Phủ trên không” diễn ra từ 18 đến 30/12/1972, chủ yếu trên bầu trời Hà Nội.",
   },
   {
     id: "cki_c22_47",
@@ -6347,7 +6347,7 @@ const CKI_PART2_DATA = [
     question: "47. Chiến dịch Hồ Chí Minh đã toàn thắng vào thời gian nào?",
     options: ["07/05/1954", "30/08/1945", "30/04/1975", "30/12/1972"],
     answer: 2,
-    explanation: "",
+    explanation: "Chiến dịch Hồ Chí Minh kết thúc ngày 30/4/1975.",
   },
   {
     id: "cki_c22_48",
@@ -6357,7 +6357,7 @@ const CKI_PART2_DATA = [
       "48. Ai đã làm Trưởng đoàn của Phái đoàn Việt Nam tham dự HN Geneva (1954)?",
     options: ["Hồ Chí Minh", "Võ Nguyên Giáp", "Trường Chinh", "Phạm Văn Đồng"],
     answer: 3,
-    explanation: "",
+    explanation: "Phạm Văn Đồng dẫn đầu phái đoàn Việt Nam tại Hội nghị Genève năm 1954.",
   },
   {
     id: "cki_c22_49",
@@ -6372,7 +6372,7 @@ const CKI_PART2_DATA = [
       "“Táo bạo, bất ngờ, quyết chiến và toàn thắng",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Mệnh lệnh “Thần tốc, thần tốc hơn nữa...” được phát trong cuộc Tổng tiến công mùa Xuân 1975 để thúc đẩy tiến quân.",
   },
   {
     id: "cki_c22_50",
@@ -6386,7 +6386,7 @@ const CKI_PART2_DATA = [
       "Hiệp định Mỹ- Việt",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Hiệp định Paris năm 1973 quy định Mỹ rút quân khỏi Việt Nam.",
   },
   {
     id: "cki_c22_51",
@@ -6401,7 +6401,7 @@ const CKI_PART2_DATA = [
       "“Cho dù phải hi sinh tất cả, quyết không chịu mất nước, không chịu làm nô lệ”",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 11 và 12 thống nhất khẩu hiệu huy động cả nước đánh thắng Mỹ xâm lược.",
   },
   {
     id: "cki_c22_52",
@@ -6416,7 +6416,7 @@ const CKI_PART2_DATA = [
       "Kinh tế- văn hoá- chính trị",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Ba vùng chiến lược gồm đô thị, miền núi và nông thôn đồng bằng.",
   },
   {
     id: "cki_c22_53",
@@ -6426,7 +6426,7 @@ const CKI_PART2_DATA = [
       "53. Mỹ đã áp dụng ở miền Nam Việt Nam bao nhiêu chiến lược chiến tranh (1954-1975)?",
     options: ["2 chiến lược", "3 chiến lược", "4 chiến lược", "5 chiến lược"],
     answer: 2,
-    explanation: "",
+    explanation: "Mỹ áp dụng bốn chiến lược chiến tranh ở miền Nam từ 1954 đến 1975.",
   },
   {
     id: "cki_c22_54",
@@ -6440,7 +6440,7 @@ const CKI_PART2_DATA = [
       "Cả a, b,c đều sai",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Việt Nam hóa chiến tranh chuyển gánh nặng chiến đấu cho quân đội Sài Gòn, tức dùng người Việt đánh người Việt.",
   },
   {
     id: "cki_c22_55",
@@ -6454,7 +6454,7 @@ const CKI_PART2_DATA = [
       "Hiệp định Mỹ- Việt",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Theo Hiệp định Paris, Mỹ rút lực lượng quân sự trực tiếp khỏi Việt Nam.",
   },
   {
     id: "cki_c22_56",
@@ -6469,7 +6469,7 @@ const CKI_PART2_DATA = [
       "HNTW 15 (1959)",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 6 tháng 7/1954 xác định đế quốc Mỹ là kẻ thù chính.",
   },
   {
     id: "cki_c22_57",
@@ -6478,7 +6478,7 @@ const CKI_PART2_DATA = [
     question: "57. Chiến dịch Hồ Chí Minh đã toàn thắng vào thời gian nào?",
     options: ["07/05/1954", "30/08/1945", "30/04/1975", "30/12/1972"],
     answer: 2,
-    explanation: "",
+    explanation: "Chiến dịch Hồ Chí Minh toàn thắng ngày 30/4/1975.",
   },
   {
     id: "cki_c22_58",
@@ -6488,7 +6488,7 @@ const CKI_PART2_DATA = [
       "58. Chuyển cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công là nội dung của giai đoạn nào?",
     options: ["1954-1960", "1961-1965", "1965-1968", "1969-1975"],
     answer: 0,
-    explanation: "",
+    explanation: "Giai đoạn 1954-1960 là thời kỳ cách mạng miền Nam chuyển dần từ giữ gìn lực lượng sang thế tiến công.",
   },
   {
     id: "cki_c22_59",
@@ -6498,7 +6498,7 @@ const CKI_PART2_DATA = [
       "59. Đồng chí nào là người dự thảo Đường lối cách mạng miền Nam (8/1956)?",
     options: ["Phạm Hùng", "Lê Đức Thọ", "Phạm Văn Đồng", "Lê Duẩn"],
     answer: 3,
-    explanation: "",
+    explanation: "Lê Duẩn dự thảo Đề cương cách mạng miền Nam năm 1956.",
   },
   {
     id: "cki_c22_60",
@@ -6513,7 +6513,7 @@ const CKI_PART2_DATA = [
       "Chiến thắng Vạn Tường",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Phong trào Đồng Khởi đánh dấu bước chuyển từ giữ gìn lực lượng sang tiến công.",
   },
   {
     id: "cki_c22_61",
@@ -6528,7 +6528,7 @@ const CKI_PART2_DATA = [
       "Đại hội đại biểu lần thứ V (3/1982)",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Đại hội III năm 1960 được gọi là Đại hội xây dựng chủ nghĩa xã hội ở miền Bắc và đấu tranh hòa bình thống nhất nước nhà.",
   },
   {
     id: "cki_c22_62",
@@ -6538,7 +6538,7 @@ const CKI_PART2_DATA = [
       "62. Ai là Chủ tịch đầu tiên của Mặt trận Dân tộc giải phóng miền Nam Việt Nam?",
     options: ["Lê Duẩn", "Nguyễn Văn Linh", "Phạm Văn Đồng", "Nguyễn Hữu Thọ"],
     answer: 3,
-    explanation: "",
+    explanation: "Nguyễn Hữu Thọ là Chủ tịch đầu tiên của Mặt trận Dân tộc Giải phóng miền Nam.",
   },
   {
     id: "cki_c22_63",
@@ -6548,7 +6548,7 @@ const CKI_PART2_DATA = [
       "63. Giai đoạn nào dưới đây, cách mạng miền Nam thực hiện đưa đấu tranh vũ trang phát triển lên song song với đấu tranh chính trị, tiến công địch trên cả ba vùng chiến lược: đô thị, nông thôn đồng bằng và nông thôn rùng núi?",
     options: ["1954-1960", "1961-1965", "1965-1968", "1969-1973"],
     answer: 1,
-    explanation: "",
+    explanation: "Giai đoạn 1961-1965 đưa đấu tranh vũ trang phát triển song song với đấu tranh chính trị trên các vùng chiến lược.",
   },
   {
     id: "cki_c22_64",
@@ -6558,7 +6558,7 @@ const CKI_PART2_DATA = [
       "64. Giai đoạn nào dưới đây, cuộc đấu tranh của nhân dân miền Nam chuyển từ khởi nghĩa từng phần sang chiến tranh cách mạng?",
     options: ["1954-1960", "1961-1965", "1965-1968", "1969-1973"],
     answer: 1,
-    explanation: "",
+    explanation: "Trong giai đoạn 1961-1965, đấu tranh từng phần phát triển thành chiến tranh cách mạng ở miền Nam.",
   },
   {
     id: "cki_c22_65",
@@ -6573,7 +6573,7 @@ const CKI_PART2_DATA = [
       "Thóc không thiếu một cân, quân không thiếu một người",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 11 và 12 năm 1965 nêu khẩu hiệu chung “Tất cả để đánh thắng giặc Mỹ xâm lược”.",
   },
   {
     id: "cki_c22_66",
@@ -6583,7 +6583,7 @@ const CKI_PART2_DATA = [
       "66. Trong thời kỳ kháng chiến chống Mỹ, cứu nước, “Ba sẵn sàng” là phong trào của lực lượng nào?",
     options: ["Thanh niên", "Phụ nữ", "Công nhân", "Học sinh"],
     answer: 0,
-    explanation: "",
+    explanation: "“Ba sẵn sàng” là phong trào hành động cách mạng của thanh niên miền Bắc.",
   },
   {
     id: "cki_c22_67",
@@ -6598,7 +6598,7 @@ const CKI_PART2_DATA = [
       "Tổng tiến công và nổi dậy tết Mậu thân 1968",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Chiến thắng Vạn Tường tháng 8/1965 cổ vũ phong trào tìm Mỹ mà đánh, lùng ngụy mà diệt.",
   },
   {
     id: "cki_c22_68",
@@ -6613,7 +6613,7 @@ const CKI_PART2_DATA = [
       "Hiệp định Pari được ký kết",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Hiệp định Paris được ký năm 1973, không phải là ý nghĩa trực tiếp của cuộc Tổng tiến công Mậu Thân 1968.",
   },
   {
     id: "cki_c22_69",
@@ -6628,7 +6628,7 @@ const CKI_PART2_DATA = [
       "Tổng tiến công và nổi dậy Tết Mậu Thân (1968)",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Mậu Thân 1968 là chủ trương táo bạo nhằm đánh vào ý chí xâm lược và buộc Mỹ xuống thang chiến tranh.",
   },
   {
     id: "cki_c22_70",
@@ -6638,7 +6638,7 @@ const CKI_PART2_DATA = [
       "70. Chính phủ cách mạng lâm thời Cộng hòa miền Nam Việt Nam được thành lập vào thời gian nào?",
     options: ["21/7/1954", "20/12/1960", "6/6/1969", "27/1/1973"],
     answer: 2,
-    explanation: "",
+    explanation: "Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam thành lập ngày 6/6/1969.",
   },
   {
     id: "cki_c22_71",
@@ -6653,7 +6653,7 @@ const CKI_PART2_DATA = [
       "Từ 18 đến 30/12/1973",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Chiến thắng “Điện Biên Phủ trên không” diễn ra từ ngày 18 đến 30/12/1972.",
   },
   {
     id: "cki_c22_72",
@@ -6662,7 +6662,7 @@ const CKI_PART2_DATA = [
     question: "72. “Xương sống của chiến lược “Việt Nam hóa chiến tranh là:",
     options: ["Ngụy quân", "Vũ khí", "Đô la", "Cố vấn quân sự Mỹ"],
     answer: 0,
-    explanation: "",
+    explanation: "Quân đội Sài Gòn là lực lượng chủ yếu của chiến lược Việt Nam hóa chiến tranh.",
   },
   {
     id: "cki_c22_73",
@@ -6677,7 +6677,7 @@ const CKI_PART2_DATA = [
       "Cuộc Tổng tiến công và nổi dậy Xuân 1975.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Cuộc Tiến công chiến lược Xuân - Hè 1972 làm Mỹ tăng cường trở lại vai trò trực tiếp, thường gọi là “Mỹ hóa” chiến tranh.",
   },
   {
     id: "cki_c22_74",
@@ -6692,7 +6692,7 @@ const CKI_PART2_DATA = [
       "Hiệp định Paris về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam (1973)",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Hiệp định Paris buộc Mỹ rút quân, tạo điều kiện để cách mạng tiến tới đánh đổ chính quyền Sài Gòn.",
   },
   {
     id: "cki_c22_75",
@@ -6707,7 +6707,7 @@ const CKI_PART2_DATA = [
       "Hoa Kỳ rút hết quân viễn chinh và quân các nước đồng minh",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Điều khoản buộc Hoa Kỳ rút hết quân viễn chinh và quân đồng minh loại bỏ lực lượng can thiệp trực tiếp.",
   },
 
   // ================= BÀI TẬP TRẮC NGHIỆM CHƯƠNG 3 (75 CÂU) =================
@@ -6723,7 +6723,7 @@ const CKI_PART2_DATA = [
       "Tất cả các đáp án trên",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Sau 30/4/1975, đất nước hòa bình, độc lập, thống nhất và bước vào thời kỳ quá độ lên chủ nghĩa xã hội; các phương án đều đúng.",
   },
   {
     id: "cki_c3_02",
@@ -6738,7 +6738,7 @@ const CKI_PART2_DATA = [
       "Củng cố quốc phòng an ninh",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Sau chiến tranh, thống nhất đất nước về mặt nhà nước là yêu cầu cấp thiết để có một chính quyền chung cho cả nước.",
   },
   {
     id: "cki_c3_03",
@@ -6752,7 +6752,7 @@ const CKI_PART2_DATA = [
       "Tiếp tục làm nghĩa vụ quốc tế với Lào và Campuchia",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Miền Bắc tập trung khắc phục hậu quả chiến tranh, khôi phục sản xuất và ổn định đời sống kinh tế - văn hóa.",
   },
   {
     id: "cki_c3_04",
@@ -6766,7 +6766,7 @@ const CKI_PART2_DATA = [
       "Hậu quả nặng nề của chiến tranh",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Chiến tranh kéo dài gây thiệt hại nặng về người, cơ sở vật chất và kinh tế, tạo khó khăn nền tảng cho công cuộc tái thiết.",
   },
   {
     id: "cki_c3_05",
@@ -6781,7 +6781,7 @@ const CKI_PART2_DATA = [
       "24/6-03/7/1976",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Hội nghị Hiệp thương Chính trị Bắc - Nam diễn ra từ ngày 15 đến 21/11/1975.",
   },
   {
     id: "cki_c3_06",
@@ -6791,7 +6791,7 @@ const CKI_PART2_DATA = [
       "6. Hội nghị Hiệp thương Chính trị của hai đoàn đại biểu Bắc- Nam đã họp ở đâu?",
     options: ["Sài Gòn", "Huế", "Hà Nội", "Quảng Trị"],
     answer: 0,
-    explanation: "",
+    explanation: "Hai đoàn đại biểu hiệp thương tại Sài Gòn để thống nhất chủ trương và tiến tới thống nhất nhà nước.",
   },
   {
     id: "cki_c3_07",
@@ -6801,7 +6801,7 @@ const CKI_PART2_DATA = [
       "7. Cuộc tổng tuyển cử bầu Quốc hội chung của nước Việt Nam thống nhất được tiến hành vào thời gian nào dưới đây?",
     options: ["27/10/1975", "21/11/1975", "03/01/1976", "25/04/1976"],
     answer: 3,
-    explanation: "",
+    explanation: "Cuộc tổng tuyển cử chung của cả nước được tổ chức ngày 25/4/1976.",
   },
   {
     id: "cki_c3_08",
@@ -6816,7 +6816,7 @@ const CKI_PART2_DATA = [
       "Hội nghị Trung ương 7 (7/1994)",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 6 khóa IV tháng 8/1979 khuyến khích sản xuất “bung ra”, mở đầu một bước tìm tòi đổi mới kinh tế.",
   },
   {
     id: "cki_c3_09",
@@ -6826,7 +6826,7 @@ const CKI_PART2_DATA = [
       "9. Đại hội V (1982) đã coi lĩnh vực nào là mặt trận hàng đầu trong chặng đường đầu tiên thực hiện Công nghiệp hóa xã hội chủ nghĩa?",
     options: ["Công nghiệp", "Nông nghiệp", "Xây dựng", "Dịch vụ"],
     answer: 1,
-    explanation: "",
+    explanation: "Đại hội V xác định nông nghiệp là mặt trận hàng đầu vì lương thực và sản xuất nông nghiệp là nhu cầu cấp bách.",
   },
   {
     id: "cki_c3_10",
@@ -6841,7 +6841,7 @@ const CKI_PART2_DATA = [
       "Hội nghị Bộ Chính trị khóa V (8/1986)",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 8 khóa V tháng 6/1985 chủ trương xóa bỏ cơ chế tập trung quan liêu bao cấp trong giá - lương - tiền.",
   },
   {
     id: "cki_c3_11",
@@ -6856,7 +6856,7 @@ const CKI_PART2_DATA = [
       "Nông nghiệp, lâm nghiệp, ngư nghiệp",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Ba chương trình của Đại hội VI tập trung vào lương thực - thực phẩm, hàng tiêu dùng và hàng xuất khẩu.",
   },
   {
     id: "cki_c3_12",
@@ -6871,7 +6871,7 @@ const CKI_PART2_DATA = [
       "Đại hội Đại biểu toàn quốc lần thứ VI (1986)",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Đại hội VI năm 1986 khởi xướng đường lối đổi mới toàn diện để tháo gỡ khủng hoảng.",
   },
   {
     id: "cki_c3_13",
@@ -6885,7 +6885,7 @@ const CKI_PART2_DATA = [
       "Nghị quyết 05 về Đổi mới, phát triển kinh tế xã hội nông thôn (10/6/1993)",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "“Khoán 10” là Nghị quyết 10-NQ/TW về đổi mới quản lý kinh tế nông nghiệp, ban hành ngày 5/4/1988.",
   },
   {
     id: "cki_c3_14",
@@ -6895,7 +6895,7 @@ const CKI_PART2_DATA = [
       "14. Cương lĩnh năm 1991 đã chỉ ra bao nhiêu đặc trưng cơ bản của xã hội xã hội chủ nghĩa ở Việt Nam?",
     options: ["4 đặc trưng", "5 đặc trưng", "6 đặc trưng", "7 đặc trưng"],
     answer: 2,
-    explanation: "",
+    explanation: "Cương lĩnh năm 1991 nêu sáu đặc trưng của xã hội xã hội chủ nghĩa ở Việt Nam.",
   },
   {
     id: "cki_c3_15",
@@ -6910,7 +6910,7 @@ const CKI_PART2_DATA = [
       "Đại hội của Trí tuệ - đổi mới - dân chủ - kỷ cương - đoàn kết",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Đại hội VII được ghi nhớ với tinh thần trí tuệ, đổi mới, dân chủ, kỷ cương và đoàn kết.",
   },
   {
     id: "cki_c3_16",
@@ -6925,7 +6925,7 @@ const CKI_PART2_DATA = [
       "Đại hội Đại biểu toàn quốc lần thứ XI (2011)",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Đại hội IX năm 2001 mở đầu thế kỷ XXI trong bối cảnh khoa học - công nghệ, kinh tế tri thức và toàn cầu hóa phát triển mạnh.",
   },
   {
     id: "cki_c3_17",
@@ -6940,7 +6940,7 @@ const CKI_PART2_DATA = [
       "Cho phép Đảng viên làm kinh tế tư nhân",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội X nhấn mạnh xây dựng, chỉnh đốn Đảng là nhiệm vụ then chốt, gắn với yêu cầu nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng.",
   },
   {
     id: "cki_c3_18",
@@ -6955,7 +6955,7 @@ const CKI_PART2_DATA = [
       "Hội nghị Trung ương 8 (7/2003)",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Chiến lược bảo vệ Tổ quốc trong tình hình mới được thông qua tại Hội nghị Trung ương 8 khóa IX năm 2003.",
   },
   {
     id: "cki_c3_19",
@@ -6969,7 +6969,7 @@ const CKI_PART2_DATA = [
       "Đổi mới phải vì lợi ích của nhân dân, dựa vào nhân dân, xuất phát từ thực tiễn, nhạy bén với cái mới, phát huy vai trò và sự chủ động của nhân dân.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Chủ đề Đại hội X kết hợp xây dựng Đảng, phát huy sức mạnh toàn dân, đẩy mạnh đổi mới và đưa đất nước ra khỏi kém phát triển.",
   },
   {
     id: "cki_c3_20",
@@ -6979,7 +6979,7 @@ const CKI_PART2_DATA = [
       "20. Cương lĩnh năm 2011 đã chỉ ra bao nhiêu phương hướng cơ bản xây dựng chủ nghĩa xã hội ở nước ta?",
     options: ["5", "6", "7", "8"],
     answer: 3,
-    explanation: "",
+    explanation: "Cương lĩnh bổ sung năm 2011 xác định tám phương hướng cơ bản xây dựng chủ nghĩa xã hội.",
   },
   {
     id: "cki_c3_21",
@@ -6994,7 +6994,7 @@ const CKI_PART2_DATA = [
       "Phát triển kinh tế",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Cương lĩnh xác định phát triển kinh tế là nhiệm vụ trung tâm, gắn với công nghiệp hóa, hiện đại hóa.",
   },
   {
     id: "cki_c3_22",
@@ -7009,7 +7009,7 @@ const CKI_PART2_DATA = [
       "Phát triển nguồn nhân lực gắn với khoa học, công nghệ",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Chiến lược 2011-2020 yêu cầu phát triển nhanh nhưng phải gắn với bền vững.",
   },
   {
     id: "cki_c3_23",
@@ -7023,7 +7023,7 @@ const CKI_PART2_DATA = [
       "Cả a,b,c đều đúng.",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Chủ đề Đại hội XII bao quát xây dựng Đảng, phát huy sức mạnh dân tộc, đổi mới, bảo vệ Tổ quốc và mục tiêu công nghiệp hóa.",
   },
   {
     id: "cki_c3_24",
@@ -7038,7 +7038,7 @@ const CKI_PART2_DATA = [
       "Năm đặc trưng cơ bản",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Tinh gọn bộ máy và phòng, chống tham nhũng thuộc sáu nhiệm vụ trọng tâm của Đại hội XII.",
   },
   {
     id: "cki_c3_25",
@@ -7053,7 +7053,7 @@ const CKI_PART2_DATA = [
       "Hoàn thiện đồng bộ hệ thống pháp luật, cơ chế, chính sách nhằm phát huy quyền làm chủ của nhân dân.",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Đột phá chiến lược thứ ba của Đại hội XIII là xây dựng hệ thống kết cấu hạ tầng đồng bộ, hiện đại.",
   },
   {
     id: "cki_c3_26",
@@ -7067,7 +7067,7 @@ const CKI_PART2_DATA = [
       "ĐHĐB lần thứ VI của Đảng diễn ra vào tháng 12/2006 tại Hà Nội",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội VI tổ chức tại Hà Nội tháng 12/1986.",
   },
   {
     id: "cki_c3_27",
@@ -7076,7 +7076,7 @@ const CKI_PART2_DATA = [
     question: "27. Tổng bí thư Trung ương Đảng khóa VII là ai?",
     options: ["Hồ Chí Minh", "Nguyễn Văn Linh", "Đỗ Mười", "Lê Duẩn"],
     answer: 2,
-    explanation: "",
+    explanation: "Đỗ Mười được bầu làm Tổng Bí thư tại Đại hội VII năm 1991.",
   },
   {
     id: "cki_c3_28",
@@ -7091,7 +7091,7 @@ const CKI_PART2_DATA = [
       "Nguyễn Hữu Thọ",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Kỳ họp đầu tiên của Quốc hội thống nhất bầu Phạm Văn Đồng làm Thủ tướng.",
   },
   {
     id: "cki_c3_29",
@@ -7101,7 +7101,7 @@ const CKI_PART2_DATA = [
       "29. Tại ĐH lần thứ VI (12-1986), Đảng khẳng định tăng cường tình hữu nghị và hợp tác toàn diện với nước nào?",
     options: ["Trung Quốc", "Liên Xô", "Ấn Độ", "Hàn Quốc"],
     answer: 1,
-    explanation: "",
+    explanation: "Đại hội VI nhấn mạnh củng cố hữu nghị và hợp tác toàn diện với Liên Xô.",
   },
   {
     id: "cki_c3_30",
@@ -7116,7 +7116,7 @@ const CKI_PART2_DATA = [
       "Hội nghị lần thứ 10 (5/1986)",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 8 khóa V năm 1985 quyết định đổi cơ chế giá - lương - tiền và hạch toán kinh doanh.",
   },
   {
     id: "cki_c3_31",
@@ -7131,7 +7131,7 @@ const CKI_PART2_DATA = [
       "HNTW 8 (3/1990)",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 6 khóa VI tháng 3/1989 dùng khái niệm hệ thống chính trị thay cho chuyên chính vô sản.",
   },
   {
     id: "cki_c3_32",
@@ -7141,7 +7141,7 @@ const CKI_PART2_DATA = [
       "32. Đồng chí nào đã được bầu làm Tổng bí thư của Đại hội VI (12/1986)?",
     options: ["Võ Nguyên Giáp", "Đỗ Mười", "Lê Duẩn", "Nguyễn Văn Linh"],
     answer: 3,
-    explanation: "",
+    explanation: "Đại hội VI bầu Nguyễn Văn Linh làm Tổng Bí thư.",
   },
   {
     id: "cki_c3_33",
@@ -7150,13 +7150,13 @@ const CKI_PART2_DATA = [
     question:
       "33. Đâu là bối cảnh diễn ra Đại hội lần thứ VI của Đảng (12/1986)?",
     options: [
-      "Khủng hoảng xã hội trầm trọng",
+      "Khủng hoảng kinh tế - xã hội trầm trọng",
       "Đất nước mới vừa kết thúc chiến tranh",
       "Tình hình phát triển chậm, không đồng đều",
       "Chia cắt 2 miền Nam – Bắc",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội VI diễn ra giữa cuộc khủng hoảng kinh tế - xã hội trầm trọng, tạo sức ép phải đổi mới đường lối.",
   },
   {
     id: "cki_c3_34",
@@ -7171,7 +7171,7 @@ const CKI_PART2_DATA = [
       "Củng cố độc lập dân tộc và xây dựng chủ nghĩa xã hội ở nước ta là quá trình thực hiện dân giàu, nước mạnh, tiến lên hiện đại trong một xã hội nhân dân làm chủ, nhân ái.",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Chiến lược đến năm 2000 đặt mục tiêu ra khỏi khủng hoảng, ổn định kinh tế - xã hội và khắc phục tình trạng nghèo, kém phát triển.",
   },
   {
     id: "cki_c3_35",
@@ -7186,7 +7186,7 @@ const CKI_PART2_DATA = [
       "Ra khỏi khủng hoảng, ổn định tình hình kinh tế-xã hội, phấn đấu vượt qua tình trạng nước nghèo và kém phát triển.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Chiến lược coi độc lập dân tộc, chủ nghĩa xã hội, đời sống nhân dân và quyền làm chủ là định hướng phát triển.",
   },
   {
     id: "cki_c3_36",
@@ -7201,7 +7201,7 @@ const CKI_PART2_DATA = [
       "Thực hiện Ba Chương trình kinh tế lớn",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Đại hội VI yêu cầu nhìn thẳng, đánh giá đúng và nói rõ sự thật để nhận diện nguyên nhân và sửa sai.",
   },
   {
     id: "cki_c3_37",
@@ -7216,7 +7216,7 @@ const CKI_PART2_DATA = [
       "Cả hai đáp án đều sai",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Đại hội VI thừa nhận những sai lầm trong chủ trương, cơ chế quản lý và tổ chức thực hiện, nên cả hai nhận định đều đúng.",
   },
   {
     id: "cki_c3_38",
@@ -7230,7 +7230,7 @@ const CKI_PART2_DATA = [
       "Sự dao động về tư tưởng chính trị, giảm sút niềm tin vào con đường xã hội chủ nghĩa",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội VI chưa có giải pháp hữu hiệu để giải quyết tình trạng rối ren trong phân phối và lưu thông.",
   },
   {
     id: "cki_c3_39",
@@ -7245,7 +7245,7 @@ const CKI_PART2_DATA = [
       "HNTW 8 (3/1990)",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 6 tháng 8/1979 là bước đột phá đầu tiên, tạo điều kiện để sản xuất được mở rộng.",
   },
   {
     id: "cki_c3_40",
@@ -7260,7 +7260,7 @@ const CKI_PART2_DATA = [
       "Ưu tiên phát triển công nghiệp nặng, song song với công nghiệp nhẹ và nông nghiệp",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Bước đột phá năm 1979 bắt đầu sửa các sai lầm trong quản lý kinh tế và cải tạo xã hội chủ nghĩa.",
   },
   {
     id: "cki_c3_41",
@@ -7275,7 +7275,7 @@ const CKI_PART2_DATA = [
       "Tập đoàn Pôn Pốt cho quân đổ bộ và chiếm đóng đảo Thổ Chu và Phú Quốc của Việt Nam",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Ngày 3/5/1975, lực lượng Khmer Đỏ đổ bộ chiếm Thổ Chu và Phú Quốc, mở đầu xung đột biên giới Tây Nam.",
   },
   {
     id: "cki_c3_42",
@@ -7290,7 +7290,7 @@ const CKI_PART2_DATA = [
       "Từ ngày 26/12/1978 đến ngày 18/02/1979",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Quân tình nguyện Việt Nam phối hợp với lực lượng Campuchia từ cuối tháng 12/1978 đến khi Phnom Penh được giải phóng ngày 7/1/1979.",
   },
   {
     id: "cki_c3_43",
@@ -7305,7 +7305,7 @@ const CKI_PART2_DATA = [
       "Ngày 17/02/1979",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Hiệp ước hòa bình, hữu nghị và hợp tác Việt Nam - Campuchia được ký ngày 18/2/1979.",
   },
   {
     id: "cki_c3_44",
@@ -7320,7 +7320,7 @@ const CKI_PART2_DATA = [
       "Trung Quốc ủng hộ Campuchia trong vấn đề phía Tây Nam.",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Ngày 17/2/1979, quân Trung Quốc mở cuộc tiến công đồng loạt dọc biên giới phía Bắc Việt Nam.",
   },
   {
     id: "cki_c3_45",
@@ -7335,7 +7335,7 @@ const CKI_PART2_DATA = [
       "Ngày 05/03/1979",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Trung Quốc tuyên bố rút quân ngày 5/3/1979, sau khi phát động chiến tranh biên giới.",
   },
   {
     id: "cki_c3_46",
@@ -7350,7 +7350,7 @@ const CKI_PART2_DATA = [
       "HNTW 8 (3/1990)",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 8 khóa V tháng 6/1985 quyết định đổi mới cơ chế giá, lương và tiền.",
   },
   {
     id: "cki_c3_47",
@@ -7365,7 +7365,7 @@ const CKI_PART2_DATA = [
       "Ưu tiên phát triển công nghiệp nặng, song song với công nghiệp nhẹ và nông nghiệp",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Bước đột phá thứ hai xóa bỏ cơ chế giá - lương - tiền bao cấp, chuyển sang hạch toán kinh doanh.",
   },
   {
     id: "cki_c3_48",
@@ -7380,7 +7380,7 @@ const CKI_PART2_DATA = [
       "Hội nghị Bộ Chính trị khóa V (8/1986)",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Bước đột phá thứ ba được thảo luận tại Hội nghị Bộ Chính trị khóa V tháng 8/1986.",
   },
   {
     id: "cki_c3_49",
@@ -7395,7 +7395,7 @@ const CKI_PART2_DATA = [
       "Không có đáp án nào đúng",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Hội nghị tháng 8/1986 đổi mới tư duy về cơ cấu sản xuất, cải tạo xã hội chủ nghĩa và cơ chế quản lý.",
   },
   {
     id: "cki_c3_50",
@@ -7403,13 +7403,13 @@ const CKI_PART2_DATA = [
     chapter: "Bài tập trắc nghiệm Chương 3 (CKI)",
     question: "50. Chủ đề của Đại hội ĐBTQ lần thứ VII (1991) là gì?",
     options: [
-      "“Đại hội của trí tuệ - đổi mới - phát triển - dân chủ - kỷ cương - đoàn kết”",
+      "“Đại hội của trí tuệ - đổi mới - dân chủ - kỷ cương - đoàn kết”",
       '“Đại hội của trí tuệ- phát triển- dân chủ- - kỷ cương - đoàn kết"',
       '“Đại hội của sáng tạo- phát triển- dân chủ- đoàn kết- kỷ cương"',
       '“Đại hội của sáng tạo- trí tuệ- phát triển- dân chủ- đoàn kết- kỷ cương"',
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội VII được gọi là Đại hội của trí tuệ, đổi mới, dân chủ, kỷ cương và đoàn kết.",
   },
   {
     id: "cki_c3_51",
@@ -7424,7 +7424,7 @@ const CKI_PART2_DATA = [
       "Nền tảng tư tưởng, kim chỉ nam",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Đại hội VII khẳng định chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh là nền tảng tư tưởng, kim chỉ nam cho hành động.",
   },
   {
     id: "cki_c3_52",
@@ -7439,7 +7439,7 @@ const CKI_PART2_DATA = [
       "Sai lầm trong xác định đưa Nông nghiệp làm mặt trận hàng đầu",
     ],
     answer: 0,
-    explanation: "",
+    explanation: "Đảng xác định sai lầm trong chủ trương, chỉ đạo chiến lược và tổ chức thực hiện là nguyên nhân sâu xa của khủng hoảng.",
   },
   {
     id: "cki_c3_53",
@@ -7454,7 +7454,7 @@ const CKI_PART2_DATA = [
       "Dân làm gốc",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Bài học “Dân là gốc” đặt nhân dân ở vị trí trung tâm, vừa là chủ thể vừa là mục tiêu của phát triển.",
   },
   {
     id: "cki_c3_54",
@@ -7469,7 +7469,7 @@ const CKI_PART2_DATA = [
       "Đại hội lần thứ VI (1986)",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Đại hội IV năm 1976 quyết định đổi tên Đảng Lao động Việt Nam thành Đảng Cộng sản Việt Nam.",
   },
   {
     id: "cki_c3_55",
@@ -7479,7 +7479,7 @@ const CKI_PART2_DATA = [
       "55. Đại hội ĐBTQ lần thứ IV (1976) của Đảng đã xác định CMVN trong giai đoạn mới có mấy đặc điểm?",
     options: ["3", "4", "5", "6"],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội IV nêu ba đặc điểm lớn khi cả nước bước vào thời kỳ quá độ lên chủ nghĩa xã hội.",
   },
   {
     id: "cki_c3_56",
@@ -7489,7 +7489,7 @@ const CKI_PART2_DATA = [
       "56. Đến ngày 20/9/1977, Việt Nam trở thành hội viên thứ bao nhiêu của Liên Hợp Quốc?",
     options: ["110", "150", "149", "160"],
     answer: 2,
-    explanation: "",
+    explanation: "Việt Nam gia nhập Liên Hợp Quốc ngày 20/9/1977 với tư cách thành viên thứ 149.",
   },
   {
     id: "cki_c3_57",
@@ -7499,7 +7499,7 @@ const CKI_PART2_DATA = [
       "57. Chỉ thị 100 CT/TW của Ban Bí thư trung ương Đảng về khoán sản phẩm đến nhóm và người lao động trong hợp tác xã được ban hành năm nào?",
     options: ["1980", "1981", "1988", "1989"],
     answer: 1,
-    explanation: "",
+    explanation: "Chỉ thị 100-CT/TW về khoán sản phẩm đến nhóm và người lao động được ban hành năm 1981.",
   },
   {
     id: "cki_c3_58",
@@ -7514,7 +7514,7 @@ const CKI_PART2_DATA = [
       "Đại hội XII (2016)",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Đại hội VIII năm 1996 mở đầu thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước.",
   },
   {
     id: "cki_c3_59",
@@ -7529,7 +7529,7 @@ const CKI_PART2_DATA = [
       "HN lần thứ 8 (1980)",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Chủ trương để sản xuất “bung ra” được nêu tại Hội nghị Trung ương 6 tháng 8/1979.",
   },
   {
     id: "cki_c3_60",
@@ -7544,7 +7544,7 @@ const CKI_PART2_DATA = [
       "HNTW 8 (1990)",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Khái niệm hệ thống chính trị được sử dụng từ Hội nghị Trung ương 6 khóa VI năm 1989.",
   },
   {
     id: "cki_c3_61",
@@ -7553,7 +7553,7 @@ const CKI_PART2_DATA = [
     question: "61. Tổng bí thư được bầu tại Đại hội VI là ai?",
     options: ["Lê Duẩn", "Trường Chinh", "Võ Nguyên Giáp", "Nguyễn Văn Linh"],
     answer: 3,
-    explanation: "",
+    explanation: "Nguyễn Văn Linh được bầu làm Tổng Bí thư tại Đại hội VI năm 1986.",
   },
   {
     id: "cki_c3_62",
@@ -7568,7 +7568,7 @@ const CKI_PART2_DATA = [
       "HN lần thứ 10 (1986)",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Hội nghị Trung ương 8 khóa V năm 1985 quyết định xóa cơ chế bao cấp, chuyển sang hạch toán kinh doanh.",
   },
   {
     id: "cki_c3_63",
@@ -7578,7 +7578,7 @@ const CKI_PART2_DATA = [
       "63. Tại ĐH VI (1986), Đảng đã xác định mối quan hệ hợp tác toàn diện với quốc gia nào dưới đây?",
     options: ["Liên Xô", "Trung Quốc", "Ấn Độ", "Mỹ"],
     answer: 0,
-    explanation: "",
+    explanation: "Đại hội VI xác định tăng cường quan hệ hữu nghị và hợp tác toàn diện với Liên Xô.",
   },
   {
     id: "cki_c3_64",
@@ -7588,7 +7588,7 @@ const CKI_PART2_DATA = [
       "64. Hội nghị bất thường của Đảng ngày 14/7/1986 đã bầu đồng chí nào là Tổng bí thư?",
     options: ["Tôn Đức Thắng", "Trường Chinh", "Nguyễn Văn Linh", "Lê Duẩn"],
     answer: 1,
-    explanation: "",
+    explanation: "Hội nghị bất thường ngày 14/7/1986 bầu Trường Chinh làm Tổng Bí thư sau khi Lê Duẩn qua đời.",
   },
   {
     id: "cki_c3_65",
@@ -7602,7 +7602,7 @@ const CKI_PART2_DATA = [
       "Tôn Đức Thắng",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Tôn Đức Thắng là Chủ tịch nước của nước Việt Nam thống nhất sau năm 1976.",
   },
   {
     id: "cki_c3_66",
@@ -7617,7 +7617,7 @@ const CKI_PART2_DATA = [
       "Do sai lầm trong quá trình thực hiện Công nghiệp hóa - Hiện đại hóa đất nước",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Khủng hoảng trước đổi mới bắt nguồn chủ yếu từ sai lầm trong đường lối, chính sách và tổ chức thực hiện.",
   },
   {
     id: "cki_c3_67",
@@ -7632,7 +7632,7 @@ const CKI_PART2_DATA = [
       "Đại đoàn kết toàn dân tộc",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Chiến lược đến năm 2000 coi con người vừa là mục tiêu vừa là động lực quan trọng của phát triển.",
   },
   {
     id: "cki_c3_68",
@@ -7647,7 +7647,7 @@ const CKI_PART2_DATA = [
       "Chủ trương xóa bỏ cơ chế tập trung quan liêu bao cấp trong giá và lương",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Đột phá thứ hai tập trung xóa bao cấp trong giá và lương, hướng tới hạch toán kinh doanh.",
   },
   {
     id: "cki_c3_69",
@@ -7662,7 +7662,7 @@ const CKI_PART2_DATA = [
       "Thực hiện 3 chương trình kinh tế lớn: Lương thực-thực phẩm, hàng tiêu dùng và hàng xuất khẩu",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Đại hội VI đặt trọng tâm vào ba chương trình lương thực - thực phẩm, hàng tiêu dùng và hàng xuất khẩu.",
   },
   {
     id: "cki_c3_70",
@@ -7677,7 +7677,7 @@ const CKI_PART2_DATA = [
       "ĐHĐBTQ lần thứ 9 (2001)",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Đại hội VII năm 1991 xác lập chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng.",
   },
   {
     id: "cki_c3_71",
@@ -7692,7 +7692,7 @@ const CKI_PART2_DATA = [
       "Tài nguyên thiên nhiên",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Đại hội IX xác định đại đoàn kết toàn dân tộc là động lực chủ yếu phát triển đất nước.",
   },
   {
     id: "cki_c3_72",
@@ -7707,7 +7707,7 @@ const CKI_PART2_DATA = [
       "Đưa nước ta ra khỏi tình trạng kém phát triển, tạo nền tảng đến năm 2020, nước ta cơ bản trở thành một nước công nghiệp theo hướng hiện đại",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Chiến lược 2001-2010 nhằm đưa Việt Nam ra khỏi tình trạng kém phát triển và tạo nền tảng công nghiệp hóa vào năm 2020.",
   },
   {
     id: "cki_c3_73",
@@ -7722,7 +7722,7 @@ const CKI_PART2_DATA = [
       "Do đổi mới là một sự nghiệp to lớn, toàn diện, lâu dài, rất khó khăn, phức tạp, chưa có tiền lệ trong lịch sử",
     ],
     answer: 3,
-    explanation: "",
+    explanation: "Đổi mới toàn diện, lâu dài và chưa có tiền lệ nên những khó khăn, hạn chế mang cả yếu tố khách quan.",
   },
   {
     id: "cki_c3_74",
@@ -7737,7 +7737,7 @@ const CKI_PART2_DATA = [
       "Tăng cường xây dựng chỉnh đốn Đảng, phát huy bản chất giai cấp công nhân của Đảng",
     ],
     answer: 2,
-    explanation: "",
+    explanation: "Đại hội XIII xem đại đoàn kết là nguồn sức mạnh để khơi dậy yêu nước, tự cường và khát vọng phát triển.",
   },
   {
     id: "cki_c3_75",
@@ -7752,7 +7752,7 @@ const CKI_PART2_DATA = [
       "Công nghiệp và dịch vụ",
     ],
     answer: 1,
-    explanation: "",
+    explanation: "Hiện tượng “xé rào”, bù giá vào lương xuất hiện ở các doanh nghiệp công nghiệp khi tìm cách vượt cơ chế bao cấp.",
   },
 ];
 

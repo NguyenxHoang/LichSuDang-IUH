@@ -23,6 +23,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const quizScreen = document.getElementById("quiz-screen");
   const resultScreen = document.getElementById("result-screen");
   const btnHome = document.getElementById("btn-home");
+  const defaultPageTitle = document.title;
 
   const partTabs = document.querySelectorAll(".part-tab");
   const fileListEl = document.getElementById("file-list");
@@ -111,6 +112,10 @@ document.addEventListener("DOMContentLoaded", () => {
     const pool = getPoolQuestions();
     selectedFilesCountEl.textContent = selectedChapters.size;
     availableQuestionsCountEl.textContent = pool.length;
+    document.title = selectedChapters.size === 1 &&
+      Array.from(selectedChapters).some(chapter => chapter.includes("Chương 2-I"))
+      ? "Dung xinh hihi"
+      : defaultPageTitle;
 
     if (pool.length >= 20) {
       examCountInput.max = pool.length;
