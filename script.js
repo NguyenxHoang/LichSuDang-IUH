@@ -25,6 +25,19 @@ document.addEventListener("DOMContentLoaded", () => {
   const btnHome = document.getElementById("btn-home");
   const defaultPageTitle = document.title;
 
+  function updatePageTitle() {
+    const [selectedChapter] = selectedChapters;
+    const isOnlyChapterTwoPartOne = selectedChapters.size === 1 &&
+      (selectedChapter === "Nội dung ôn tập Chương 2-I (GKI)" ||
+        selectedChapter === "Bài tập trắc nghiệm Chương 2-I (CKI)");
+    const isTakingQuiz = !quizScreen.classList.contains("hidden") &&
+      resultScreen.classList.contains("hidden");
+
+    document.title = isTakingQuiz && isOnlyChapterTwoPartOne
+      ? "Dung xinh hihi"
+      : defaultPageTitle;
+  }
+
   const partTabs = document.querySelectorAll(".part-tab");
   const fileListEl = document.getElementById("file-list");
   const selectedFilesCountEl = document.getElementById("selected-files-count");
@@ -112,10 +125,6 @@ document.addEventListener("DOMContentLoaded", () => {
     const pool = getPoolQuestions();
     selectedFilesCountEl.textContent = selectedChapters.size;
     availableQuestionsCountEl.textContent = pool.length;
-    document.title = selectedChapters.size === 1 &&
-      Array.from(selectedChapters).some(chapter => chapter.includes("Chương 2-I"))
-      ? "Dung xinh hihi"
-      : defaultPageTitle;
 
     if (pool.length >= 20) {
       examCountInput.max = pool.length;
@@ -268,6 +277,7 @@ document.addEventListener("DOMContentLoaded", () => {
     resultScreen.classList.add("hidden");
     quizScreen.classList.remove("hidden");
     btnHome.classList.remove("hidden");
+    updatePageTitle();
 
     document.getElementById("badge-mode").textContent =
       quizMode === "exam" ? `Thi thử (${activeQuestions.length} câu)` : `Ôn tập (${activeQuestions.length} câu)`;
@@ -453,6 +463,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     quizScreen.classList.add("hidden");
     resultScreen.classList.remove("hidden");
+    updatePageTitle();
 
     document.getElementById("result-score").textContent = score;
     document.getElementById("result-correct").textContent = `${correctCount} / ${total}`;
@@ -539,6 +550,7 @@ document.addEventListener("DOMContentLoaded", () => {
     resultScreen.classList.add("hidden");
     setupScreen.classList.remove("hidden");
     btnHome.classList.add("hidden");
+    updatePageTitle();
   }
 
   btnHome.addEventListener("click", () => {
