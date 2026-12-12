@@ -524,7 +524,7 @@ const GKI_DATA = [
       "Chủ nghĩa thực dân.",
       "Chủ nghĩa phát-xít.",
     ],
-    answer: 1,
+    answer: 2,
     explanation: "",
   },
   {
@@ -832,7 +832,7 @@ const GKI_DATA = [
       "Bạo lực cách mạng của quần chúng.",
       "Đấu tranh ngoại giao.",
     ],
-    answer: 2,
+    answer: 1,
     explanation: "",
   },
   {
@@ -1316,7 +1316,7 @@ const GKI_DATA = [
       "Ủy ban Khởi nghĩa toàn quốc.",
       "Hội nghị Ban Thường vụ Trung ương Đảng.",
     ],
-    answer: 1,
+    answer: 3,
     explanation: "",
   },
   {
@@ -1494,7 +1494,7 @@ const GKI_DATA = [
       "Phương pháp tổng kết thực tiễn lịch sử",
       "Phương pháp vận dụng lý luận vào thực tiễn",
     ],
-    answer: 1,
+    answer: 3,
     explanation: "",
   },
   {
@@ -1615,7 +1615,7 @@ const GKI_DATA = [
       "Từ chế độ phong kiến thuần túy chuyển sang phong kiến nửa thuộc địa",
       "Từ một nước phong kiến độc lập, tự chủ chuyển thành một nước thuộc địa",
     ],
-    answer: 2,
+    answer: 1,
     explanation: "",
   },
   {
@@ -1669,7 +1669,7 @@ const GKI_DATA = [
     question:
       "Câu 11: Phong trào Đông Du (1905-1908) thuộc khuynh hướng cứu nước nào sau đây?",
     options: ["Phong kiến", "Tư sản", "Vô sản", "Dân chủ tư sản"],
-    answer: 3,
+    answer: 1,
     explanation: "",
   },
   {
